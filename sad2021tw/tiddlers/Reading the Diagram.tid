@@ -1,0 +1,34 @@
+created: 20261103120004000
+description: Context shapes content and form, and a form, once it exists, can push back and change the context.
+modified: 20261103150000000
+tags: [[From Ideology to Ecology]] [[Form, Content, Context]]
+title: Reading the Diagram
+type: text/vnd.tiddlywiki
+
+Part of [[From Ideology to Ecology]].
+
+At any single moment, the three words sit inside each other. Start with context. It's large: the place, the people, the materials, the time. Inside it, you build a fence around what you have to work with. That's the content. Then, through interpretation, you narrow it again to a form, the kind of form that should exist for that thing in that place. Context shapes content, and content shapes form. [[Christopher Alexander]] described this as a problem space made of forces pushing and pulling on each other: materials, cost, energy, use. A good form balances all of them. (More on Alexander in [[Fit, Not Sign]].)
+
+But the pressure doesn't only run inward. A form can also push back out. When [[Devin Halladay]] and I first drew this diagram in 2019, we kept finding forms that didn't fit their problem space at all. Some were strange enough that they left their content and context behind and started creating new ones. A form can become content. A form can even become context.
+
+Modernism shows both directions. European modernists after the First World War rejected Victorian ornament and embraced new industry and technology. Their context and their beliefs produced a deliberately new form. Then that form was stripped of its postwar ideology, turned into a corporate style, and became the standard for what good design looks like everywhere. The form became the context that later designers worked inside.
+
+It also split. Herman Miller still sells [[the Eameses'|The Eameses]] designs, but the Eames motto was "the best for the most for the least," and the chairs are now luxury objects. The form stayed and the ideology flipped. IKEA arguably kept the ideology, good things that many people can afford, and dropped the durability.
+
+So over time the diagram isn't a set of still circles, or a simple loop. It's a spiral. Context shapes content and form, and the form, once it exists, changes the context for whatever comes next.
+
+Each of the three words also lines up with a way of making meaning. Form leans on symbol, meaning by agreement. Content leans on icon, meaning by resemblance. Context leans on index, meaning by physical connection. That alignment is my own reading, drawn from Charles Morris and [[Charles Sanders Peirce]]. (See [[Symbol, Icon, Index]].)
+
+!! Where this started
+
+* [[Form <> Content <> Context]] (2021): "Form CAN BECOME a context; Form CAN BECOME content."
+* [[FutureCone]]: another diagram drawn with [[Devin Halladay]].
+
+!! To check
+
+* Diagrams TK.
+* Blauvelt already maps the three phases onto Morris's syntax, semantics and pragmatics (see [[Towards Relational Design]]). The Peirce alignment (symbol, icon, index) looks like the part that is yours.
+
+See also [[Form <> Content <> Context]], [[Encrustation]]
+
+Next: [[One Form, Many Places]]
