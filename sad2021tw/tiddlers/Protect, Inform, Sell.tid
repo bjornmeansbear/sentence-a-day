@@ -1,0 +1,48 @@
+created: 20261104150200000
+description: The three jobs of a package, and how they pull against each other.
+modified: 20261104150200000
+tags: Principle Packaging
+title: Protect, Inform, Sell
+type: text/vnd.tiddlywiki
+
+The three main aims of [[primary packaging|Primary, Secondary, Tertiary Packaging]].
+
+!! Protect
+
+The package protects the product, and the person who buys it. It stops theft, tampering, impact, shock, crushing. It keeps out pathogens and dirt and grime, or just keeps the thing dry. It is the clothes, or the armor, around the thing you actually want the buyer to get. Sometimes a small thing comes in a big box only so it is harder to steal.
+
+DRM is packaging "protection" too. In that case it protects the publisher.
+
+Protection is the job I rank first. In 2015 I wrote:
+
+<<<
+The main goals of packaging are to protect, inform, and sell — Protection to me being the most important. From a sustainability point of view, this one also is useful since idiotic contemporary packaging is often necessary to protect things from theft which are now easy to steal because they’re sold in a giant store where no one can easily pay attention to every place… anyway, maybe that’s not the most sustainable commerce system?
+<<< [[A Conversation Around Open Source, Sustainability, Aesthetics, + Design]]
+
+!! Inform
+
+The package tells you about the product, the company behind it, the group of things it belongs with, and any danger to your health or safety. Nutrition labels. Warnings. Depending on the kind of product and where it is sold, a lot of this is set from outside.
+
+!! Sell
+
+A package is a billboard for what is inside. It has to entice a person to buy it over everything around it. It shows off the product's best features. It builds loyalty to the brand. It has to stand out on a shelf.
+
+My slides said 70% of purchasing decisions get made in the store. That number goes back to a 1990s study for POPAI, the point-of-purchase advertising trade group, and it is looser than it sounds: it counted any purchase not planned down to the brand ([[Supermarket News|https://www.supermarketnews.com/grocery-operations/polls-apart]]). A 2008 OgilvyAction study put brand decisions made at the shelf closer to 40% ([[RetailWire|https://retailwire.com/discussion/survey-says-fewer-brand-decisions-made-at-the-shelf/]]). Either way, the shelf does a lot of the selling.
+
+Packaging decisions are often branding decisions. A progressive or innovative brand might want progressive or innovative packaging. A new way to package a mundane product can carry a brand forward.
+
+* Bon Ami printed its label straight onto the paper that winds into the can. The type ran at an angle around the can and became part of the look. It has since gone back to a separate label.
+* [[Ikea]] flat-packs everything and draws its instructions without words. Smaller boxes ship cheaper, and wordless instructions print once for every country.
+* Tiffany made one blue its brand. The box is the branding, so it doesn't need much else on it.
+
+!! The jobs pull against each other
+
+The [[CD Longbox]] solved a selling problem and made a waste problem. Everything is connected. A decision that helps one job might hurt another. It is always your job to see those externalities and weigh them against each other.
+
+Some packages do two jobs with one move. The potato sack in the talk decomposes at the same rate as the potatoes inside it. It protects them, and its own rot tells you how old they are. And it doesn't last longer than they do ([[Ephemerality]]).
+
+When the jobs pile up too high, see [[Packaging as Boundary]]. When the selling moves online, see [[Is the website the package?]]. Part of [[Intro to Sustainable Packaging]]. More on [[Packaging]].
+
+!! To check
+
+* Who made the potato sack? The slide image (`potatopack.jpg` in the repo) is a render labeled "Potato, Rosamunda, Sweden."
