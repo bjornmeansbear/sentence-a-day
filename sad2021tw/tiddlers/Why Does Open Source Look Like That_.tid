@@ -1,0 +1,33 @@
+created: 20261103120020000
+description: Judging libre tools by mainstream polish is a category error; a libre form is good when it makes its values usable.
+modified: 20261103150000000
+tags: [[From Ideology to Ecology]] [[Form, Content, Context]] [[The Libre Designer]]
+title: Why Does Open Source Look Like That?
+type: text/vnd.tiddlywiki
+
+Part of [[From Ideology to Ecology]].
+
+Libre and open-source tools often look rough: mismatched icons, default fonts, interfaces built by committee. The usual verdict is that they need a designer, and that they look worse than the mainstream tools they're compared to.
+
+That verdict judges the form of one thing by the ideology of a different context. Mainstream polish, the corporate modernism of [[One Form, One Consumer]], has become the default standard of good form. So libre tools get measured against values that aren't theirs. That is a category error. Even calling them "free replacements" uses the mainstream as the yardstick. The point of a libre tool isn't to copy Photoshop for free. It's to do its own job by its own values.
+
+This isn't relativism. Using Alexander's idea of fit (see [[Fit, Not Sign]]), a libre form is good when it makes its values usable, and bad when it works against the values it claims. Three tools show the range:
+
+* ''[[TiddlyWiki]]'' fits. It's a single, self-contained HTML file that you fully own, that runs anywhere and edits itself. It looks clunky next to commercial apps, but its form carries out its ideology: ownership, portability, transparency.
+* ''[[Inkscape]]'' fits. It's different from Illustrator, but legible. It's built on SVG, an open format, and for years it offered features Illustrator lacked, which made it worth choosing on its own merits rather than because it was free.
+* ''[[GIMP]]'' misfits, and on its own terms. It isn't bad because it isn't Photoshop. It's bad because its opaque interface and off-putting name push people away. If the ideology is share-and-share-alike, the form should invite people in.
+
+The same category error shows up in furniture history. That part continues in [[A Tradition of Forks]].
+
+!! Where this started
+
+* [[A Conversation Around Open Source, Sustainability, Aesthetics, + Design]] (2015): Karen Shea calls GIMP terrible and tries Inkscape. I gave the GNU logos credit for "an absence of aesthetic self-consciousness." The 2026 reading is harder on GIMP.
+* [[The Libre Designer More Thoughts]] (2022): "All Design is Ideological / Shouldn't our design tools be ideological too?"
+
+!! To check
+
+* Fact-check the Inkscape feature claims.
+
+See also [[The Libre Designer]], [[The Libre Designer More Thoughts]], [[Open Source]], [[Good Formalism]]
+
+Next: [[A Tradition of Forks]]
