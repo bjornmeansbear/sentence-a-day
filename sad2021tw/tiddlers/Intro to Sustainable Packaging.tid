@@ -1,0 +1,38 @@
+created: 20261104150000000
+description: A 2019 talk on what packaging design is, and how it changes when you care about sustainability.
+modified: 20261104150000000
+tags: Lecture Packaging
+title: Intro to Sustainable Packaging
+type: text/vnd.tiddlywiki
+url: https://github.com/bjornmeansbear/sustainable-packaging
+year: 2019
+
+A general introduction to package design, with some sustainability at the end. I gave it in early 2019. The slides, the script and the image list are in the repo.
+
+Packaging is about more than the boxes things come in, and more than putting pretty labels on things. You have to think about aesthetics and style, sure. You also have to think about the materials; how the thing is sold; who it is for; why it is necessary; what it really is. Then logistics: how does it get shipped or delivered? Is it sold in a store? Online? How do people open it? What is it like to find, buy and open this thing? Good packaging design is where all of that meets.
+
+That takes a systems approach. Try to see all the bits and pieces of a project at the outset, then design accordingly. Draw the boundary far out, and look for connections and consequences and synergies inside it. [[Everything Is Connected]].
+
+You don't have to be an expert in all of it. You have to know which questions to ask, who to ask, and what to do with the answers. That goes for design in general: printers, web developers, politicians, nuclear scientists, authors, activists, psychologists, whoever.
+
+!! The pieces
+
+# [[Primary, Secondary, Tertiary Packaging]]
+# [[Protect, Inform, Sell]]
+# [[CD Longbox]]
+# [[Is the website the package?]]
+# [[Packaging as Boundary]]
+# [[The Banana as Package]]
+# [[The most sustainable package is no package]]
+
+!! Where sustainability comes in
+
+My main interest is sustainability, which I mean as design that aids in [[the welfare of all life]]. If you care about reducing impact, about reusing and recycling, about regenerating life instead of eradicating it, you think a bit differently about packaging. You still have to protect the thing and sell it. You might use different measures, or different analogies, to judge how well you did.
+
+!! Before and after
+
+Four years earlier I worked through the same three jobs over email: [[A Conversation Around Open Source, Sustainability, Aesthetics, + Design]]. Later writing on materials ([[Tetra Pak]], [[Resin Identification Code]] and others) is gathered on [[Packaging]].
+
+!! Left in the repo
+
+The image list (about 100 public-domain images, mostly Internet Archive Book Images on Flickr), the color palette and the font credits. They belong to the slides.

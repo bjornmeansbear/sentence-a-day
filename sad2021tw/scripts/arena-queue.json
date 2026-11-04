@@ -1,0 +1,27 @@
+{
+  "about": "Are.na changes waiting to be made. Run: python3 sad2021tw/scripts/arena-queue.py (dry run) or --apply. Each item gets a 'done' date once it has been made, so running again skips it.",
+  "connect": [
+    {"block": 3930717,  "title": "Tomorrow Machine (all.jpg)", "to": ["circular-economy-uq6c2kdhqg4"], "why": "packaging that breaks down with the food: the biological cycle"},
+    {"block": 6309292,  "title": "Clever Little Bag by PUMA and FuseProject", "to": ["circular-economy-uq6c2kdhqg4"], "why": "less material, a reusable bag"},
+    {"block": 6877835,  "title": "PUMA's new packaging and distribution system", "to": ["circular-economy-uq6c2kdhqg4"], "why": "same project, Puma's own numbers"},
+    {"block": 9244820,  "title": "Supplier Guide - the packaging cookbook", "to": ["circular-economy-uq6c2kdhqg4"], "why": "materials research (Guacamole Airplane)"},
+    {"block": 21271659, "title": "Guacamole Airplane - Packaging Experts (Lumi)", "to": ["circular-economy-uq6c2kdhqg4"], "why": "mycelium, seaweed, bioplastic"},
+    {"block": 21288506, "title": "Founder Ian Montgomery / Guacamole Airplane (podcast)", "to": ["circular-economy-uq6c2kdhqg4"], "why": "same studio"},
+    {"block": 12894122, "title": "method | ocean plastic", "to": ["circular-economy-uq6c2kdhqg4"], "why": "recovered plastic, or greenwashing? worth a note either way"},
+    {"block": 4648051,  "title": "Amazon's incredible, vanishing cardboard box (CNN, 2019)", "to": ["circular-economy-uq6c2kdhqg4"], "why": "waste in the shipping layer"},
+    {"block": 26039545, "title": "This Chilean start-up is revolutionizing reusable packaging (Algramo)", "to": ["packaging-3dfpkpullxe"], "why": "reusable packaging"},
+    {"block": 26039549, "title": "Home - Algramo", "to": ["packaging-3dfpkpullxe"], "why": "reusable packaging"},
+    {"block": 26067833, "title": "Amazon eliminated plastic packaging at one of its warehouses (Verge, 2023)", "to": ["packaging-3dfpkpullxe"], "why": "follows the 2009 Frustration-Free story"},
+    {"block": 26039473, "title": "Materiom", "to": ["packaging-3dfpkpullxe"], "why": "open recipes for biomaterials"},
+    {"block": 31033092, "title": "CleanHub", "to": ["packaging-3dfpkpullxe"], "why": "plastic pollution collection"}
+  ],
+  "add": [
+    {"url": "https://jie.yale.edu/why-shrink-wrap-cucumber-complete-guide-environmental-packaging", "title": "Why Shrink-Wrap a Cucumber? (Miller and Aldridge, 2012)", "description": "A guide to packaging materials and what each one costs the planet.", "to": ["packaging-3dfpkpullxe"]},
+    {"url": "https://www.frontiersin.org/articles/10.3389/fsufs.2022.750199/full", "title": "To Wrap or to Not Wrap Cucumbers? (2022)", "description": "The wrap comes out ahead even if it saves only about 1% of cucumbers at retail.", "to": ["packaging-3dfpkpullxe", "circular-economy-uq6c2kdhqg4"]},
+    {"url": "https://www.trendhunter.com/trends/this-too-shall-pass", "title": "Tomorrow Machine: This Too Shall Pass", "description": "Rice in beeswax, olive oil in caramelized sugar, a smoothie in agar.", "to": ["packaging-3dfpkpullxe", "circular-economy-uq6c2kdhqg4"]},
+    {"url": "https://www.triplepundit.com/story/2011/logitechs-plain-brown-box-saves-money-makes-impact/81511", "title": "Logitech's plain brown box (TriplePundit, 2011)", "description": "No plastic, easy opening, cheaper.", "to": ["packaging-3dfpkpullxe"]},
+    {"url": "https://press.aboutamazon.com/2009/11/amazon-launches-frustration-free-packaging-certification-program", "title": "Amazon launches Frustration-Free Packaging certification (2009)", "description": "Logitech joins the program.", "to": ["packaging-3dfpkpullxe"]},
+    {"url": "https://m.csmonitor.com/1992/0320/20122.html", "title": "Debate Over CD Packaging Intensifies (Christian Science Monitor, 1992)", "description": "The industry agrees to drop the longbox after April 1993.", "to": ["packaging-3dfpkpullxe"]},
+    {"url": "https://www.supermarketnews.com/grocery-operations/polls-apart", "title": "Polls Apart (Supermarket News)", "description": "Where the '70% of decisions are made in store' figure comes from, and why it is looser than it sounds.", "to": ["packaging-3dfpkpullxe"]}
+  ]
+}
