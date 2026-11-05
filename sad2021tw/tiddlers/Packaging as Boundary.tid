@@ -1,6 +1,6 @@
 created: 20261104150300000
 description: A package sits between the product and everything outside it. When the outside changes, so must the package.
-modified: 20261104150300000
+modified: 20261104170000000
 tags: Principle Packaging
 title: Packaging as Boundary
 type: text/vnd.tiddlywiki
@@ -11,7 +11,7 @@ Packaging is a boundary between the product and its externalities: regulatory, w
 
 If the externalities change, so must the packaging.
 
-California's SB 343 is one: a change in the law that changes what a plastic tub may print on its bottom ([[Resin Identification Code]], [[Recyclable, but really?]]).
+California's [[SB 343|https://plasticsrecycling.org/resources/sb-343-accurate-recycling-labels-california-labeling-guidance-for-plastic-packaging/]] is one: a change in the law that changes what a plastic tub may print on its bottom ([[Resin Identification Code]], [[Recyclable, but really?]]).
 
 A package becomes a system when the perspectives of others are included and its whole life cycle is considered. So if you are designing packaging, what you are really designing are processes. Design the systems. Don't just decorate the product. That is the least important part.
 

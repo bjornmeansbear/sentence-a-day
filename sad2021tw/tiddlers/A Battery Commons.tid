@@ -1,0 +1,32 @@
+created: 20261104230000000
+description: To electrify everything we need a lot more batteries. What if we shared them, and shared how they work?
+modified: 20261104230000000
+tags: Questions NewDesignCommons [[Renewable Energy]] [[Big Ideas]]
+title: A Battery Commons
+type: text/vnd.tiddlywiki
+
+To move forward, we need to electrify everything. That means we need a lot more batteries. And we need them to be swappable, from one thing to another thing to another thing.
+
+!! So far (unfinished, just holding these)
+
+# ''More batteries.'' Electrifying everything means batteries in far more things.
+# ''Shared batteries.'' Most things aren't being used at the same time. It's brilliant when you live in a family of tools that all share the same handful of batteries. How can batteries be more modular, adaptable, swappable?
+# ''A commons, in two senses.''
+#* Literal: swappable batteries as a utility we rent access to, or a commons we share. Socialized ownership of power. Renewable power charges the batteries, people use them for what they need, and they share and recharge them together.
+#* Intellectual: something that works more like [[Open Source]]. Open standards for how battery packs work, how they link together, how they come apart quickly and easily, so the same packs give different kinds of power in different scenarios without needing tons of different kinds of batteries.
+#* There are standards already. A Tesla pack is built up from the same small cylindrical lithium-ion cells that some tool batteries and portable charging bricks are made from. That's modularity built on a standard system. But it isn't open, and each maker's pack talks to its tool in its own protocol.
+# ''Bring the power to the work.'' Cords are annoying, and a corded thing only works near a plug. That doesn't mean everything needs its own battery. Bigger battery banks that are easy to move could go alongside your projects, to wherever power is needed.
+# ''Other kinds of storage, at many scales.'' What other kinds of batteries and energy storage are there ([[Gravity Battery]])? How can many scales of it be easy, cheap, accessible?
+
+!! Questions
+
+* If a sheep field can be run as a commons, can a neighborhood battery work the same way?
+* Can [[Elinor Ostrom]]'s ideas ([[Ostrom’s 8 rules]]) and [[David Bollier]]'s analysis apply to these other resources in useful, interesting ways?
+
+!! An example
+
+[[Will Holman]] at [[Open Works]] has been thinking about how to attach any battery from one tool to any other tool. That's one intervention that can also be open source. It opens up who can borrow whose things and who can share whose things, and it moves materials, resources and the power itself to other places and devices.
+
+It's both practical and intellectual. Maybe a way to think about how we move forward as an electrified society, and what [[Energy Security]] looks like when the storage is shared.
+
+See [[The Commons]], [[How to decarbonize the grid and electrify everything]].
