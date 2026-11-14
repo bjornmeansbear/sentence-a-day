@@ -1,0 +1,23 @@
+created: 20261114050000000
+description: Why the solar house down the street goes dark in an outage: grid-tie inverters follow the grid's rhythm, grid-forming ones set it.
+modified: 20261114060000000
+tags: Definition [[Renewable Energy]] [[Electrification for Designers]] Solar
+title: Grid-Tie vs. Grid-Forming
+type: text/vnd.tiddlywiki
+
+When the power goes out, the house down the street with solar panels on the roof usually goes dark too. That surprises people. The sun is still out, so why don't the panels keep the house running?
+
+Most home solar is grid-tie. Its inverter listens for the grid's rhythm, the steady 60 cycles a second coming down the wires, and plays along with it. Engineers call this grid-following. With no grid there's no rhythm to follow, so the inverter shuts off. That's on purpose. Line workers fixing the outage need the wires to be dead.
+
+A grid-forming inverter sets the rhythm itself. With a battery behind it, it can run a house, or a neighborhood microgrid, when the grid is down. In a band, a grid-tie inverter plays along with the drummer. A grid-forming one is the drummer.
+
+The big grid used to get its rhythm from the spinning turbines in coal, gas and hydro plants. As more power comes from solar and batteries, which have nothing spinning, the grid needs more of them to do the drumming.
+
+See [[Electric Stack]], [[MPPT]].
+
+!! Sources
+
+* [[EnergySage, "Do solar panels work during a power outage?"|https://www.energysage.com/solar/do-solar-panels-work-during-a-power-outage/]] (grid-tied panels shut down in an outage; "anti-islanding" protects line workers)
+* [[U.S. Energy Information Administration, Today in Energy|https://www.eia.gov/todayinenergy/detail.php?id=3990]] (North American grids run in a narrow band around 60 cycles per second)
+* [[U.S. Department of Energy, "Solar Integration: Inverters and Grid Services Basics"|https://www.energy.gov/eere/solar/solar-integration-inverters-and-grid-services-basics]] (grid-following inverters need a signal from the grid; grid-forming inverters make their own; spinning turbines resist changes in frequency)
+* [[Canary Media, "What's the trick to keep grids humming along on solar, wind and batteries alone?"|https://www.canarymedia.com/articles/clean-energy/whats-the-trick-to-keep-grids-humming-along-on-solar-wind-and-batteries-alone]] (the same idea with a conductor and orchestra; grid-forming inverters running microgrids and isolated systems)

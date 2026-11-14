@@ -1,6 +1,6 @@
 created: 20261104230000000
 description: To electrify everything we need a lot more batteries. What if we shared them, and shared how they work?
-modified: 20261104230000000
+modified: 20261114070000000
 tags: Questions NewDesignCommons [[Renewable Energy]] [[Big Ideas]]
 title: A Battery Commons
 type: text/vnd.tiddlywiki
@@ -11,10 +11,11 @@ To move forward, we need to electrify everything. That means we need a lot more 
 
 # ''More batteries.'' Electrifying everything means batteries in far more things.
 # ''Shared batteries.'' Most things aren't being used at the same time. It's brilliant when you live in a family of tools that all share the same handful of batteries. How can batteries be more modular, adaptable, swappable?
+# ''Take one apart.'' Inside a cordless drill there's a lithium-ion battery pack, a brushless motor, and a small board where a microcontroller runs the motor. Inside an e-bike there's a battery, a motor, and a controller that reads the throttle or the pedals and pulls the right amount of power from the battery. Same parts, different sizes. Often the same cells, too. Most tool packs are built from 18650 or 21700 cylinders, and the 21700 was designed for electric car packs. What keeps one brand's battery out of another brand's tool is the housing, the latch and the electronics. Packs and tools communicate electronically ([[BMS]]), and makers approve only their own pairings. Some already share. More than 40 tool makers have joined the Cordless Alliance System and run their tools on the same battery.
 # ''A commons, in two senses.''
 #* Literal: swappable batteries as a utility we rent access to, or a commons we share. Socialized ownership of power. Renewable power charges the batteries, people use them for what they need, and they share and recharge them together.
 #* Intellectual: something that works more like [[Open Source]]. Open standards for how battery packs work, how they link together, how they come apart quickly and easily, so the same packs give different kinds of power in different scenarios without needing tons of different kinds of batteries.
-#* There are standards already. A Tesla pack is built up from the same small cylindrical lithium-ion cells that some tool batteries and portable charging bricks are made from. That's modularity built on a standard system. But it isn't open, and each maker's pack talks to its tool in its own protocol.
+#* There are standards already. The Tesla Model 3 pack is built from 2170 cells, the same small cylinders (also called 21700s) that many tool batteries are made from. That's modularity built on a standard system. But it isn't open. Packs and tools talk to each other electronically, and each maker approves only its own.
 # ''Bring the power to the work.'' Cords are annoying, and a corded thing only works near a plug. That doesn't mean everything needs its own battery. Bigger battery banks that are easy to move could go alongside your projects, to wherever power is needed.
 # ''Other kinds of storage, at many scales.'' What other kinds of batteries and energy storage are there ([[Gravity Battery]])? How can many scales of it be easy, cheap, accessible?
 
@@ -29,4 +30,14 @@ To move forward, we need to electrify everything. That means we need a lot more 
 
 It's both practical and intellectual. Maybe a way to think about how we move forward as an electrified society, and what [[Energy Security]] looks like when the storage is shared.
 
-See [[The Commons]], [[How to decarbonize the grid and electrify everything]].
+See [[The Commons]], [[How to decarbonize the grid and electrify everything]], [[Electrification for Designers]].
+
+!! Sources
+
+* [[Texas Instruments, brushless DC motor reference design for cordless power tools (TIDUCL0)|https://www.ti.com/document-viewer/lit/html/TIDUCL0/system-description-x463]] (lithium-ion packs; brushless motors; a microcontroller runs the control algorithm)
+* [[Lectric eBikes, "What's Really Inside Your Lectric eBike?"|https://lectricebikes.com/blogs/blog/whats-really-inside-your-lectric-ebike]] (the controller reads your input and draws power from the battery). Lectric sells e-bikes.
+* [[Battery Design, "Power Tools"|https://www.batterydesign.net/system/power-tools/]] (most cordless tool packs are built around 18650 or 21700 cells)
+* [[Battery Power Tips, "18650, 21700, 30700, 4680 and other Li-ions: what's the difference?"|https://www.batterypowertips.com/18650-21700-30700-4680-and-other-li-ions-whats-the-difference-faq/]] (the 21700 was designed to replace the 18650 in EV packs)
+* [[Electrek, "Tesla Model 3 battery cells: rare data on energy density and cobalt" (2018)|https://electrek.co/2018/05/03/tesla-model-3-battery-cells-rare-data-energy-density-cobalt/]] (the Model 3 pack is built around 2170 cells made with Panasonic)
+* [[SlashGear, "Are Bosch and Milwaukee 12V batteries interchangeable?"|https://www.slashgear.com/2240172/are-bosch-milwaukee-12v-batteries-interchangeable/]] (tools and packs communicate electronically; both makers say to use only their own batteries)
+* [[Metabo, "CAS – Cordless Alliance System"|https://www.metabo.com/com/en/solutions/cas-cordless-alliance-system]] ("more than 40 leading manufacturers" share one battery system)

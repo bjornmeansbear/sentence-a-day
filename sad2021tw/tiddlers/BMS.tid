@@ -1,0 +1,17 @@
+created: 20261114043500000
+description: The battery management system: the small computer inside a battery pack that keeps its cells from overcharging, overheating, or draining too far.
+modified: 20261114060000000
+tags: Definition [[Renewable Energy]] [[Electrification for Designers]]
+title: BMS
+type: text/vnd.tiddlywiki
+
+Your phone says 73%. Something inside the battery measured that. It's the battery management system, a small circuit board and chip that sits in lithium battery packs, from a phone to a drill battery to a car.
+
+A pack is made of many small cells wired together. The BMS watches each one: its voltage, its temperature, how much current goes in and out. It stops charging when the cells are full and cuts power before they drain too far, because pushing a lithium cell past its limits wears it out early and can lead to overheating and fire. It also keeps the cells evenly filled, so one weak cell doesn't drag the whole pack down.
+
+In the [[Electric Stack]], the BMS is the layer that lets everything else trust the battery. Chargers, inverters and apps all ask it what the battery can do right now.
+
+!! Sources
+
+* [[Battery University, "BU-908: Battery Management System (BMS)"|https://batteryuniversity.com/article/bu-908-battery-management-system-bms]] (cell voltage, temperature and current monitoring; preventing overcharge and deep discharge; showing state of charge)
+* [[MathWorks, "What Is a Battery Management System?"|https://www.mathworks.com/discovery/battery-management-system.html]] (safe voltage limits and thermal runaway; cell balancing)

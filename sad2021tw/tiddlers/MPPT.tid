@@ -1,0 +1,16 @@
+created: 20261114045000000
+description: Maximum power point tracking: electronics that keep "shifting gears" so a solar panel gives its most power as the sun, shade and heat change.
+modified: 20261114060000000
+tags: Definition [[Renewable Energy]] [[Electrification for Designers]] Solar
+title: MPPT
+type: text/vnd.tiddlywiki
+
+On a bike, the same legs make more speed in the right gear. Too low a gear and you spin without going anywhere. Too high and you can barely push the pedals. A solar panel has the same problem. It makes the most power at one particular mix of voltage and current, and that sweet spot moves every time a cloud passes, the panel heats up, or the sun gets lower.
+
+Maximum power point tracking is the electronics that keep shifting gears for the panel. A controller in the inverter or the charge controller keeps adjusting the panel's voltage to stay at the sweet spot. Cheaper controllers skip this. They connect the panel straight to the battery and pull it down to the battery's voltage. They lose the most power when the panels are cool or the light is dim, where tracking can harvest 10 to 40 percent more.
+
+In the [[Electric Stack]], MPPT sits between the panels and everything else. It's a big part of why the same roof of panels can produce different amounts of power depending on the box it's wired into.
+
+!! Sources
+
+* [[Victron Energy, "Which solar charge controller: PWM or MPPT?" (2014)|https://www.victronenergy.com/blog/2014/07/21/which-solar-charge-controller-pwm-or-mppt/]] (PWM pulls the array down to battery voltage; MPPT adjusts input voltage for maximum power; 10–40% advantage below 45°C cell temperature or in very low light). Victron makes both kinds of controller.
