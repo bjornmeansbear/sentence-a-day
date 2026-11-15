@@ -1,11 +1,11 @@
 created: 20261114051500000
 description: Thousands of home batteries, cars and smart thermostats, linked by software so they act like one power plant when the grid runs short.
-modified: 20261114060000000
+modified: 20261114080000000
 tags: Definition [[Renewable Energy]] [[Electrification for Designers]]
 title: Virtual Power Plant
 type: text/vnd.tiddlywiki
 
-On the hottest afternoon of the summer, every air conditioner in the region turns on at once. The grid runs short. The usual fix is a "peaker" plant, often gas-fired, that runs only a few hours at a time, when demand is highest.
+On the hottest afternoon of the summer, every air conditioner in the region turns on at once. The grid runs short. The usual fix is a "[[peaker|Peaking Power Plants]]" plant, often gas-fired, that runs only a few hours at a time, when demand is highest.
 
 A virtual power plant does the same job without the plant. Software links thousands of things people already own: home batteries, rooftop solar, electric cars and their chargers, smart thermostats. When the grid runs short, it asks all of them at once. Batteries send power back out. Thermostats let the house warm up a little. Each one gives a little. Together they add up. One in Southern California provides 85 megawatts. The owners usually get paid for taking part.
 
@@ -13,7 +13,7 @@ There's no building. The plant is spread across garages and basements, and it on
 
 A virtual power plant is easier to build when people already think of the batteries in their garages as partly everyone's, because we're all in this together. That's the intellectual side of [[A Battery Commons]]. The commons idea itself is mostly about physical batteries you can swap between tools and repair. A virtual power plant comes at sharing from the other side. It treats physical infrastructure like digital infrastructure, with every battery a node on a network.
 
-See [[Peak vs. Average Load]], [[Electric Stack]].
+See [[Peak vs. Average Load]], [[Electric Stack]], [[Peaking Power Plants]].
 
 !! Sources
 
