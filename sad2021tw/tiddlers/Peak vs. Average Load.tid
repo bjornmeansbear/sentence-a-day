@@ -1,19 +1,19 @@
 created: 20261114061500000
 description: The average is how much energy you use. The peak is the most you use at once, and the wires and plants have to be built for the peak.
-modified: 20261114061500000
+modified: 20261114080000000
 tags: Definition [[Renewable Energy]] [[Electrification for Designers]]
 title: Peak vs. Average Load
 type: text/vnd.tiddlywiki
 
 An average U.S. home bought 10,791 kilowatt-hours of electricity in 2022. Spread across every hour of the year, that's about 1.2 kilowatts. Nobody uses power evenly, though. At six in the evening the oven is on, the dryer is running, the air conditioner kicks in, and the car gets plugged in. A typical home car charger alone draws 7.2 kilowatts, six times the average.
 
-The average is how much energy you use. The peak is the most you use at once. Wires, breaker panels, transformers and power plants all have to be built for the peak, the same way a highway gets sized for rush hour. Some power plants exist only for the peak and sit unused most of the time.
+The average is how much energy you use. The peak is the most you use at once. Wires, breaker panels, transformers and power plants all have to be built for the peak, the same way a highway gets sized for rush hour. Some [[power plants|Peaking Power Plants]] exist only for the peak and sit unused most of the time.
 
 Electrifying everything raises the peaks. Heat pumps all work hardest on the same cold morning, and more regions will see their highest demand move to winter. Cars all get plugged in when people get home from work. One Stanford study found that if charging stays mostly at home at night, electric cars alone could raise peak demand in the western U.S. by up to 25% by 2035. So when things run matters as much as how much they use. Moving the car's charging out of the evening rush costs nothing in total energy and takes a lot of strain off the wires.
 
 The goal is to spread use outside the peaks wherever and whenever possible, so demand stays flatter. Where the quiet hours fall depends on the grid. If every car on the block is set to start charging at 11 p.m., when rates drop, that makes a new rush on the neighborhood's wires. Where there's a lot of solar, the quiet hours can be midday.
 
-See [[Virtual Power Plant]], [[Electric Stack]].
+See [[Virtual Power Plant]], [[Electric Stack]], [[Peaking Power Plants]], [[Solar ≠ For End of Day]], [[Base Load]], [[Nuclear and Coal are Obsolete]].
 
 !! Sources
 

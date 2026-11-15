@@ -1,6 +1,6 @@
 created: 20261114042037000
 description: Like a web stack, but for energy: the hardware and software you get your power with.
-modified: 20261114042037000
+modified: 20261114080000000
 tags: Definition [[Renewable Energy]] [[Electrification for Designers]]
 title: Electric Stack
 type: text/vnd.tiddlywiki
@@ -10,6 +10,8 @@ A web stack is everything you run a website on: the servers, the hosting, the la
 In a house it might be solar panels on the roof, an inverter that turns their DC into the AC your outlets use, a battery in the garage, the breaker panel, and the things that use the power (a heat pump, an induction stove, an EV charger). An app sits on top and decides when the battery charges and when the car pulls from it.
 
 Like a web stack, each layer can be swapped without rebuilding the others. You can add a battery to an old solar setup, or move the house from a gas furnace to a heat pump and keep everything else. Most electrification decisions are choices about one layer of the stack.
+
+See [[Solar.LowTechMagazine.com]], [[Kris De Decker]].
 
 !! Sources
 

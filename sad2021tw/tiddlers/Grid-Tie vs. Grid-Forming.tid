@@ -1,6 +1,6 @@
 created: 20261114050000000
 description: Why the solar house down the street goes dark in an outage: grid-tie inverters follow the grid's rhythm, grid-forming ones set it.
-modified: 20261114060000000
+modified: 20261114080000000
 tags: Definition [[Renewable Energy]] [[Electrification for Designers]] Solar
 title: Grid-Tie vs. Grid-Forming
 type: text/vnd.tiddlywiki
@@ -13,7 +13,7 @@ A grid-forming inverter sets the rhythm itself. With a battery behind it, it can
 
 The big grid used to get its rhythm from the spinning turbines in coal, gas and hydro plants. As more power comes from solar and batteries, which have nothing spinning, the grid needs more of them to do the drumming.
 
-See [[Electric Stack]], [[MPPT]].
+See [[Electric Stack]], [[MPPT]], [[Solar]].
 
 !! Sources
 

@@ -1,6 +1,6 @@
 created: 20261114045000000
 description: Maximum power point tracking: electronics that keep "shifting gears" so a solar panel gives its most power as the sun, shade and heat change.
-modified: 20261114060000000
+modified: 20261114080000000
 tags: Definition [[Renewable Energy]] [[Electrification for Designers]] Solar
 title: MPPT
 type: text/vnd.tiddlywiki
@@ -10,6 +10,8 @@ On a bike, the same legs make more speed in the right gear. Too low a gear and y
 Maximum power point tracking is the electronics that keep shifting gears for the panel. A controller in the inverter or the charge controller keeps adjusting the panel's voltage to stay at the sweet spot. Cheaper controllers skip this. They connect the panel straight to the battery and pull it down to the battery's voltage. They lose the most power when the panels are cool or the light is dim, where tracking can harvest 10 to 40 percent more.
 
 In the [[Electric Stack]], MPPT sits between the panels and everything else. It's a big part of why the same roof of panels can produce different amounts of power depending on the box it's wired into.
+
+See [[Solar]], [[Grid-Tie vs. Grid-Forming]].
 
 !! Sources
 
