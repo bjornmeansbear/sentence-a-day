@@ -122,6 +122,21 @@ To connect a new pair, add the tiddler's title to `connections.json` and run `py
 
 `LinkExplorer` ignores a field value of the form `[[label|address]]`, so the case study does not show up as a missing page under Outbound.
 
+### Links to the library: the `library` field
+
+A book, album or person that's also in the library (library.wjerk.shop) carries a `library` field, which prints as a "Library" row in the top matter, right after "Case study":
+
+```
+library: [[On my shelf at library.wjerk.shop|https://library.wjerk.shop/book/how-buildings-learn-what-happens-after-they-re-built]]
+library: [[2 books at library.wjerk.shop|https://library.wjerk.shop/?author=Stewart%20Brand]]
+```
+
+Two editions on the shelf get one link each, labeled by year. Like `casestudy`, the field is never typed by hand: `sad2021tw/scripts/library-links.py` matches the library's catalog (`~/Code/library/src/lib/data/library.json`) against the wiki and sets it. A book matches a tiddler tagged Source, Book or Album by ISBN (`isbn`, `isbn-13` or `isbn-10`), or failing that by title, with an author surname in common when both name one. A tiddler matched by title alone that has no ISBN gets the library's in its `isbn` field, so the match is certain from then on; with two editions on the shelf, the newer one's. The script lists the rest, books with no ISBN on either side, for checking. A person matches a tiddler tagged Author or People Doing People Things by name.
+
+The same run writes `~/Code/library/data/bjornpaedia.json`, each library book's published page here, which the library's sync turns into a "My notes on bjornpaedia" link on the book. Only pages live in `~/Code/bjornpaedia/static/` go in, so a `private` or `hide` tiddler is never linked to from the library.
+
+Run it after a new source tiddler or a library sync: `python3 sad2021tw/scripts/library-links.py` (add `--dry-run` to preview), then publish the wiki and commit `data/bjornpaedia.json` in the library repo. Both this script and `case-study-links.py` write through `sad2021tw/scripts/tidfields.py`, which uses the dev server when it's running and the .tid files when it isn't.
+
 ### Conventions for quote and source tiddlers
 
 - A quote tiddler is titled with the quote (or a short form of it), tagged `Quote`, with the author in the `author` field as `[[Name]]`, any link in `url`, and a `year` when known. The body is the quote in a `<<<` block, with the source work after the closing `<<<`.
