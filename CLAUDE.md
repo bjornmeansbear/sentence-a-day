@@ -63,7 +63,7 @@ System tiddlers (configuration, UI state) have filenames starting with `$__`. Co
 - `sad2021tw/plugins/` — custom TiddlyWiki plugins
 - `sad2021tw/tiddlywiki.info` — wiki configuration (plugins, themes, build targets)
 - `build.sh` — the build script (cleans and rebuilds `sad2021tw/output/`); `dev.sh` — local preview of that output
-- `sad2021tw/scripts/` — helpers that read or write tiddlers: `case-study-links.py` (links to a.wjerk.shop case studies), `mm-harvest.py` (a month of Are.na into an MM issue draft), `canonical-audit.py` (near-duplicate titles), `link-check.py` (broken internal links, run by `build.sh`), `arena-queue.py` (makes the Are.na connections and new blocks listed in `arena-queue.json`; dry run unless `--apply`)
+- `sad2021tw/scripts/` — helpers that read or write tiddlers: `case-study-links.py` (links to a.wjerk.shop case studies), `library-links.py` (links books and authors to library.wjerk.shop, and the library back here), `tidfields.py` (the field-writing both of those share), `mm-harvest.py` (a month of Are.na into an MM issue draft), `canonical-audit.py` (near-duplicate titles), `link-check.py` (broken internal links, run by `build.sh`), `arena-queue.py` (makes the Are.na connections and new blocks listed in `arena-queue.json`; dry run unless `--apply`)
 - `publish.sh` — builds and syncs output into the separate `~/Code/bjornpaedia` deploy repo
 - Root `.md`/`.txt` files — earlier writing archive (2019–2022)
 - `otherIdeas/` — standalone essay drafts

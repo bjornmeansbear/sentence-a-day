@@ -40,17 +40,12 @@ TIDDLYWIKI_CUSTOMIZATIONS.md):
 import json
 import os
 import re
-import subprocess
 import sys
-import urllib.error
-import urllib.parse
-import urllib.request
-from datetime import datetime, timezone
+
+from tidfields import read_tid, server_running, server_titles_with_field, set_in_file, set_via_server, tiddler_files
 
 WJERK = os.path.expanduser("~/Code/a.wjerk.shop")
-TIDDLERS = os.path.join(os.path.dirname(__file__), "..", "tiddlers")
 SITE = "https://a.wjerk.shop"
-API = "http://127.0.0.1:8080/recipes/default/tiddlers/"
 FIELD = "casestudy"
 DRY = "--dry-run" in sys.argv
 
@@ -91,114 +86,17 @@ def wanted_links():
     return {title: ", ".join(links) for title, links in out.items()}
 
 
-def server_running():
-    return subprocess.run(["pgrep", "-f", "tiddlywiki sad2021tw"], capture_output=True).returncode == 0
-
-
-def now():
-    return datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S") + "000"
-
-
-# --- writing through the running server ------------------------------------
-
-def server_request(title, tiddler=None):
-    """GET a tiddler from the server, or PUT one back when `tiddler` is given."""
-    req = urllib.request.Request(
-        API + urllib.parse.quote(title, safe=""),
-        data=json.dumps(tiddler).encode() if tiddler else None,
-        method="PUT" if tiddler else "GET",
-        headers={"Content-Type": "application/json", "X-Requested-With": "TiddlyWiki"})
-    with urllib.request.urlopen(req, timeout=10) as resp:
-        return json.load(resp) if not tiddler else None
-
-
-def server_titles_with_field():
-    # the "skinny" list is every tiddler's fields without its text
-    every = json.load(urllib.request.urlopen(API.rstrip("/") + ".json", timeout=20))
-    return [t["title"] for t in every if t.get(FIELD)]
-
-
-def set_via_server(title, value):
-    """Set the field to `value`, or remove it when `value` is None."""
-    try:
-        tid = server_request(title)
-    except urllib.error.HTTPError as err:
-        if err.code == 404:
-            return "missing"
-        raise  # anything else is a real problem, not a wrong title
-    fields = tid.setdefault("fields", {})
-    if fields.get(FIELD) == value:
-        return "same"
-    if not DRY:
-        if value is None:
-            del fields[FIELD]
-        else:
-            fields[FIELD] = value
-        tid["modified"] = now()
-        tid.pop("revision", None)
-        tid.pop("bag", None)
-        server_request(title, tid)
-    return "set"
-
-
-# --- writing the .tid files directly ---------------------------------------
-
-def read_tid(path):
-    """A .tid file as (header lines, everything after them, its line ending).
-
-    newline="" stops Python translating line endings, and surrogateescape
-    carries any odd bytes through untouched, so writing the file back changes
-    only the header lines we meant to change. (Many of the imported tiddlers
-    have Windows line endings; see TIDDLYWIKI_CUSTOMIZATIONS.md.)
-    """
-    raw = open(path, encoding="utf-8", errors="surrogateescape", newline="").read()
-    eol = "\r\n" if "\r\n" in raw else "\n"
-    head, sep, body = raw.partition(eol + eol)
-    return head.split(eol), sep + body, eol
-
-
-def tiddler_files():
-    """{title: path} for every .tid file, read once."""
-    found = {}
-    for name in os.listdir(TIDDLERS):
-        if name.endswith(".tid"):
-            path = os.path.join(TIDDLERS, name)
-            for line in read_tid(path)[0]:
-                if line.startswith("title: "):
-                    found[line[len("title: "):]] = path
-    return found
-
-
-def set_in_file(path, value):
-    """Set the field to `value`, or remove it when `value` is None."""
-    if path is None:
-        return "missing"
-    lines, rest, eol = read_tid(path)
-    wanted = None if value is None else f"{FIELD}: {value}"
-    current = next((l for l in lines if l.startswith(FIELD + ": ")), None)
-    if current == wanted:
-        return "same"
-    lines = [l for l in lines if not l.startswith((FIELD + ": ", "modified: "))]
-    lines += [f"modified: {now()}"] + ([wanted] if wanted else [])
-    if not DRY:
-        # TiddlyWiki writes header fields in alphabetical order; keep to that
-        # so its next save of this tiddler does not reshuffle the file.
-        with open(path, "w", encoding="utf-8", errors="surrogateescape", newline="") as fh:
-            fh.write(eol.join(sorted(lines)) + rest)
-    return "set"
-
-
 if __name__ == "__main__":
     links = wanted_links()
     live = server_running()
     print(f"{len(links)} tiddlers named in connections.json; writing via the {'running server' if live else 'tiddler files'}"
           + (" (dry run)" if DRY else ""))
     if live:
-        write = set_via_server
-        linked_now = server_titles_with_field()
+        write = lambda title, value: set_via_server(title, value, FIELD, DRY)
+        linked_now = server_titles_with_field(FIELD)
     else:
         files = tiddler_files()
-        write = lambda title, value: set_in_file(files.get(title), value)
+        write = lambda title, value: set_in_file(files.get(title), value, FIELD, DRY)
         linked_now = [t for t, path in files.items() if any(l.startswith(FIELD + ": ") for l in read_tid(path)[0])]
     notes = {"set": "linked", "missing": "NO SUCH TIDDLER - fix the title in connections.json"}
     for title, value in sorted(links.items()):
