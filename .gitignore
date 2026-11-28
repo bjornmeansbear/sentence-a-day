@@ -11,3 +11,7 @@ essayExperiment/PartneredCourseOutline.md
 sad2021tw/tiddlers/$__StoryList*.tid
 
 __pycache__/
+
+# Bjook output: rebuilt by `bjook build`, published via `bjook site --out ~/Code/bjornmeansbook`
+books/*/build/
+books/*/snapshots/

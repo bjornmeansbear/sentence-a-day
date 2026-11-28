@@ -1,0 +1,4 @@
+/* This paper's overrides, applied after bjook's paper.css. */
+
+/* Long web addresses in the drafts run past their column; let them break. */
+article { overflow-wrap: break-word; }

@@ -1,0 +1,24 @@
+# One principle per line, as the manifesto lists them.
+
+00-manifesto.md
+01-agility.md
+02-change.md
+03-constraint.md
+04-cycles.md
+05-diversity.md
+06-durability.md
+07-education.md
+08-elegance.md
+09-entropy.md
+11-flexibility.md
+12-knowledge.md
+13-meaning.md
+14-momentum.md
+15-quality.md
+16-services.md
+17-solutions.md
+18-systems.md
+19-thrift.md
+20-time.md
+21-wealth.md
+99-flux.md

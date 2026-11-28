@@ -1,0 +1,14 @@
+# One poem file per line, top to bottom. # in front leaves one out.
+
+01-january.md
+02-february.md
+03-march.md
+04-april.md
+05-may.md
+06-june.md
+07-july.md
+08-august.md
+09-september.md
+10-october.md
+11-november.md
+12-december.md
