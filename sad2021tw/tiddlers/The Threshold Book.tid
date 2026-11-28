@@ -1,0 +1,16 @@
+casestudy: [[A Carbon Sequestering Book at a.wjerk.shop|https://a.wjerk.shop/case-study-carbon-sequestering-book]]
+created: 20261128082435000
+modified: 20261128082505000
+tags: [[A Book That Draws Down Carbon]]
+title: The Threshold Book
+type: text/vnd.tiddlywiki
+
+The book is illegible while atmospheric CO₂ is too high. It only becomes readable once //everyone// has drawn carbon down. The book doesn't sequester anything. It waits.
+
+* The threshold could be 350 ppm (the “safe” line, and 350.org's name). It's about 420+ now. You'd print a book today that nobody can read until the world gets back there.
+* Real starting point: colorimetric CO₂ indicators. These are pH dyes that change color with CO₂. They're used in hospital breath detectors (end-tidal CO₂) and in food-packaging freshness indicators, and they reverse like Visionaire's ink. But they respond to percent-level CO₂. Telling 420 ppm from 350 ppm is the unsolved part. [verify]
+* Complications that help the piece: indoor air runs 600–1,000+ ppm, so like //The Outside Book// it can only be read outdoors. Exhaled breath is ~40,000 ppm, so leaning in to read it would fog the page. You'd have to hold your breath.
+* The Keeling Curve (already in the channel) is the book's clock.
+* This fits the honest-scale problem: the book doesn't have to be a carbon sink if it's a gauge.
+
+//From `otherIdeas/` in this wiki's repo, written 27 September 2026.//
