@@ -37,6 +37,7 @@ TIDDLYWIKI_CUSTOMIZATIONS.md):
   - server running -> ask the server to save the tiddler (its HTTP API)
   - server stopped -> edit the .tid file's header directly
 """
+import html
 import json
 import os
 import re
@@ -56,7 +57,8 @@ def case_study_title(slug):
     if not os.path.exists(path):
         return None
     m = re.search(r"<h1>(.*?)</h1>", open(path, encoding="utf-8").read(), re.S)
-    return re.sub(r"<[^>]+>", "", m.group(1)).strip() if m else slug
+    # the <h1> is HTML, so "&amp;" has to become "&" before it goes in the wiki
+    return html.unescape(re.sub(r"<[^>]+>", "", m.group(1)).strip()) if m else slug
 
 
 def wanted_links():
