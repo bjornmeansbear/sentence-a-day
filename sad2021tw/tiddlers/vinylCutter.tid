@@ -1,0 +1,11 @@
+casestudy: [[Wjerk Software & Utilities at a.wjerk.shop|https://a.wjerk.shop/case-study-wjerk-software]]
+code: [[GitHub|https://github.com/bjornmeansbear/vinylCutter]]
+created: 20261128060845000
+modified: 20261128061306000
+tags: [[Wjerk Software]]
+title: vinylCutter
+type: text/vnd.tiddlywiki
+
+Drives MICA's Roland GX-24 [[Vinyl Cutter]] from a Mac with no driver at all. Roland stopped supporting the machine: the drivers are Windows-only and the Illustrator plugin ends at CC 2020. But the machine never needed the driver. It speaks HPGL, a plain-text language written in the 1970s for [[Pen Plotter]]s. vinylCutter turns an SVG drawing into HPGL and sends it straight down the USB cable.
+
+Free software under the AGPL 3.0. See [[InkCut]], [[Adhocism]].

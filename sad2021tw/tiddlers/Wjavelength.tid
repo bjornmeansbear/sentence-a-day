@@ -1,0 +1,12 @@
+casestudy: [[Wjerk Software & Utilities at a.wjerk.shop|https://a.wjerk.shop/case-study-wjerk-software]]
+code: [[GitHub|https://github.com/bjornmeansbear/color-system-and-guidelines]]
+created: 20261128060845000
+modified: 20261128061306000
+tags: [[Wjerk Software]]
+title: Wjavelength
+type: text/vnd.tiddlywiki
+url: https://wjavelength.wjerk.shop/
+
+The color system the rest of the Wjerk tools share, with a site of its own: every scale, a contrast cheat sheet, and a voter where anyone can say yes or no to a set of colors. It's built to WCAG AA, and it follows the reader's own settings for text size, contrast and dark mode.
+
+The kit itself is in the [[Public Domain]].

@@ -1,0 +1,12 @@
+casestudy: [[Wjerk Software & Utilities at a.wjerk.shop|https://a.wjerk.shop/case-study-wjerk-software]]
+code: [[GitHub|https://github.com/bjornmeansbear/onething]]
+created: 20261128060845000
+modified: 20261128061306000
+tags: [[Wjerk Software]]
+title: OneThing
+type: text/vnd.tiddlywiki
+url: https://onething-demo.pages.dev/
+
+Personal software. OneThing shows me one task at a time from my Notion task list, and nothing else. The list held everything I needed to do, but it didn't help me pick what to do next, and picking is the part I'm bad at. OneThing does the picking.
+
+It fits my setup and nobody else's. Mine is locked. The public demo deals sample tasks.

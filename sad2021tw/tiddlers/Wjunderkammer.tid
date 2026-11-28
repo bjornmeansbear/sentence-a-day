@@ -1,0 +1,14 @@
+casestudy: [[Wjerk Software & Utilities at a.wjerk.shop|https://a.wjerk.shop/case-study-wjerk-software]]
+code: [[GitHub|https://github.com/bjornmeansbear/taste-translator]]
+created: 20261128060845000
+modified: 20261128061306000
+tags: [[Wjerk Software]]
+title: Wjunderkammer
+type: text/vnd.tiddlywiki
+url: https://wjunderkammer.wjerk.shop/
+
+Map your aesthetic universe. A //Wunderkammer// was a cabinet of curiosities: shells, carvings, maps and instruments, gathered by one collector and arranged so the objects spoke to each other. Wjunderkammer is a cabinet for taste. Type in something you love, a film or a record or a building, and [[Claude|Claude.ai]] suggests neighbors across every medium. Rate what comes back, and the map pulls what you love in close.
+
+Underneath it is //terroir//: taste grows out of a particular intellectual and cultural ground, and the map is a way of seeing that ground.
+
+Free software under the AGPL 3.0. The repo still carries its working title, taste-translator.

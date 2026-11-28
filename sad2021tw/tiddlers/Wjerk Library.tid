@@ -1,0 +1,12 @@
+casestudy: [[Wjerk Software & Utilities at a.wjerk.shop|https://a.wjerk.shop/case-study-wjerk-software]]
+code: [[GitHub|https://github.com/bjornmeansbear/library]]
+created: 20261128060845000
+modified: 20261128061306000
+tags: [[Wjerk Software]]
+title: Wjerk Library
+type: text/vnd.tiddlywiki
+url: https://library.wjerk.shop/
+
+My design library at library.wjerk.shop: every book as a spine on one A–Z bookcase, drawn to scale. The books live in a Notion database. A script takes a snapshot of it, and the site is built from the snapshot.
+
+It answers a wish from 2021, in [[A Library]]: show the books as covers and link them to their tiddlers. Books and authors here link to the library, and the library links back. The printed version is the shelf book //A Library//, on [[bjornmeansbook]].

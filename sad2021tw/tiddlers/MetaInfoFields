@@ -8,6 +8,7 @@ currentco2ppm: PPM
 description: Summary
 city: Written from
 url: URL
+code: Code
 are.na: Are.na
 medium: Medium
 wikipedia: Wikipedia
