@@ -52,8 +52,8 @@ rm -f "$BJORNPAEDIA_DIR/static.html" "$BJORNPAEDIA_DIR/alltiddlers.html"
 # text of every tiddler with no way to exclude private/hide-tagged ones —
 # confirmed leaking a private-tagged entry into the published site. They've
 # been retired; this cleans up the stale copies already committed here so
-# the leak doesn't linger in the working tree (git history still has it —
-# see CLAUDE.md).
+# the leak doesn't linger in the working tree (its git history was scrubbed
+# on 2026-10-08).
 cp sad2021tw/output/index.html "$BJORNPAEDIA_DIR/"
 cp sad2021tw/output/search.html "$BJORNPAEDIA_DIR/"
 # search.html is where the sidebar search on every page lands (?q=word):
