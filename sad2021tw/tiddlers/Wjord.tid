@@ -1,0 +1,12 @@
+casestudy: [[Wjerk Software & Utilities at a.wjerk.shop|https://a.wjerk.shop/case-study-wjerk-software]]
+code: [[GitHub|https://github.com/bjornmeansbear/wjord]]
+created: 20261128060845000
+modified: 20261128061306000
+tags: [[Wjerk Software]]
+title: Wjord
+type: text/vnd.tiddlywiki
+url: https://wjord.wjerk.shop/
+
+Markdown in, [[InDesign]] out. I write in Markdown and set books in InDesign. The trip between the two used to run Markdown to HTML to XML to InDesign, by hand, one conversion at a time. Wjord makes it one step: the text names each part, the InDesign template sets the type, and saving the text file updates the layout.
+
+Open source under the MPL 2.0.

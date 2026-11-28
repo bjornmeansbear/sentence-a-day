@@ -1,0 +1,10 @@
+casestudy: [[Wjeather at a.wjerk.shop|https://a.wjerk.shop/case-study-wjeather]]
+code: [[GitHub|https://github.com/bjornmeansbear/wjeather]]
+created: 20261128060845000
+modified: 20261128060845000
+tags: [[Wjerk Software]]
+title: Wjeather
+type: text/vnd.tiddlywiki
+url: https://wjeather.wjerk.shop/
+
+One screen of weather. The current temperature, set large, over a line graph of the next twelve hours. Time runs down the screen, from now at the top to twelve hours out at the bottom, and temperature runs across it.

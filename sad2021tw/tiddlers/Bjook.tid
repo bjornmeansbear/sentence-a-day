@@ -1,0 +1,12 @@
+casestudy: [[Wjerk Software & Utilities at a.wjerk.shop|https://a.wjerk.shop/case-study-wjerk-software]]
+code: [[GitHub|https://github.com/bjornmeansbear/bjook]]
+created: 20261128060845000
+modified: 20261128061306000
+tags: [[Wjerk Software]]
+title: Bjook
+type: text/vnd.tiddlywiki
+url: https://www.bjornmeansbook.com/
+
+Plain text in, a typeset PDF out, with a preview of the pages as facing spreads that reloads when I save. It makes three kinds of book: poems (also a saddle-stitched booklet and a website), paper (a tabloid newspaper), and shelf (a catalogue of books drawn as spines). Every book it makes goes on [[bjornmeansbook]].
+
+Kin to [[Donald Knuth]]'s [[TeX]]: a person who wanted their books set well, writing the tool to do it.
