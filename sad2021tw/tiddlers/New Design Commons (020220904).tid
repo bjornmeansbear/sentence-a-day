@@ -1,7 +1,7 @@
 caption: A New Design Commons
 created: 20221002012214905
 description: Distribute all solutions in reusable, remixable, and repurposeable forms. Copyright and the myth of the lone genius stand in the way.
-modified: 20261008172525000
+modified: 20261128060151000
 tags: Essays EssayADay NewDesignCommons [[F/LOS Daily Introduction]]
 themes: NewDesignCommons [[The Commons]]
 title: New Design Commons (020220904)
@@ -35,7 +35,7 @@ This concern: that we're forced to use something because there is a monopoly on 
 
 But, I don't really want to talk about capitalist software companies or licensing agreements. I want to talk about cultural resources that should and can belong to all of us. Though, I'm worried this can go away too!? (Unsplash/Getty). To protect cultural resources for reuse, we need an updated set of customs, rules, and behaviors for sharing our work. We need a "design commons" … Now, open software movements and [[Creative Commons]] already provide much of the framework and tools for this. However, I don't feel like most of my colleagues and friends actually embrace this mentality, despite sometimes using these frameworks and tools — perhaps I can convince you in my remaining 7 minutes.
 
-In a 2006 aTypi lecture called ''Univers Strikes Back'', [[Ellen Lupton]] says about her book, thinking with type: (this is also where Lupton presented her "FREE FONT MANIFESTO!" > which went on to help inspire Dave Crossland to get into Libre Type; Crossland now helps to run Google Fonts...)
+In a 2006 [[aTypi]] lecture called ''[[Univers Strikes Back]]'', [[Ellen Lupton]] says about her book, thinking with type: (this is also where Lupton presented her "FREE FONT MANIFESTO!" > which went on to help inspire [[Dave Crossland]] to get into Libre Type; Crossland now helps to run [[Google Fonts]]...)
 
 <<<
 My book was never intended for experts. It is a book for everyone, because I believe that everyone on earth needs typography and can benefit from working with letterforms at the highest level.
@@ -47,7 +47,7 @@ So, to finish the op ed and get to something more useful: How do we take the rec
 
 What do I mean by a design commons? Basically that the recipe of a design work is shared for anyone to use.
 
-A lot of the language around these things in contemporary culture comes from software — well, the last 40 years of software, [[Richard Stallman|Stallman]]'s Free Software rants started in 1983!? But this is really just the way the world of cultural production has operated. [[Lawrence Lessig]] and the rest of the thinkers that put together [[Creative Commons]] were driven by this same return to how cultural artifacts used to be produced. [[Kirby Ferguson]] tells us that Everything is a remix… [[Stewart Brand]] and his Vernacular building systems in <cite>How Buildings Learn</cite> again describe this same sort of process… [[Prelinger|Rick Prelinger]] and his archive…
+A lot of the language around these things in contemporary culture comes from software — well, the last 40 years of software, [[Richard Stallman|Stallman]]'s [[Free Software]] rants started in 1983!? But this is really just the way the world of cultural production has operated. [[Lawrence Lessig]] and the rest of the thinkers that put together [[Creative Commons]] were driven by this same return to how cultural artifacts used to be produced. [[Kirby Ferguson]] tells us that Everything is a remix… [[Stewart Brand]] and his Vernacular building systems in <cite>[[How Buildings Learn]]</cite> again describe this same sort of process… [[Prelinger|Rick Prelinger]] and his archive…
 
 Stallman's Free Software Four Freedoms...
 
@@ -88,7 +88,7 @@ So where do you go that is outside that!?
 
 The commons. The web. The [[F/LOS Daily Introduction|F/LOS]] community (sometimes)
 
-Critical Design > [[Dunne and Raby]] references. If we are critical of the status quo, if we are trying to create alternatives, well then we need alternative tools, alternative visual references, and alternative ways to share with and learn from each other.
+[[Critical Design]] > [[Dunne and Raby]] references. If we are critical of the status quo, if we are trying to create alternatives, well then we need alternative tools, alternative visual references, and alternative ways to share with and learn from each other.
 
 ±±±
 
@@ -170,9 +170,9 @@ For a time, this style of making largely disappeared. The industrial revolution 
 
 From the start, open source thinking centered around enabling a community of sharing, innovation, and iteration. [[Richard Stallman|Stallman]]'s GNU Manifesto, the precursor to the open source movement, insisted on keeping software free for this reason. Stallman argues that software must allow every user access to the source code, allow for modification, and enable redistribution.
 
-Inspired by Stallman's beliefs, Linus Torvalds developed the Linux kernel using the community development strategy we now call open source. The creation of Linux was revolutionary. Thousands of designers from around the globe worked together to build a reliable and open tool. This community of user–makers had advantages that no traditional team of software engineers could duplicate. For one, the products were rapidly distributed and widely used, subjecting the system to unparalleled scrutiny while allowing updated versions to be released as often as multiple times per day. As a result, Linux is one of the most secure and reliable operating systems available.
+Inspired by Stallman's beliefs, [[Linus Torvalds]] developed the [[Linux]] kernel using the community development strategy we now call open source. The creation of Linux was revolutionary. Thousands of designers from around the globe worked together to build a reliable and open tool. This community of user–makers had advantages that no traditional team of software engineers could duplicate. For one, the products were rapidly distributed and widely used, subjecting the system to unparalleled scrutiny while allowing updated versions to be released as often as multiple times per day. As a result, Linux is one of the most secure and reliable operating systems available.
 
-At its heart, open source philosophy is motivated by need. "To solve an interesting problem, start by finding a problem that is interesting to you," writes Eric Raymond in his pivotal open source essay "The Cathedral and the Bazaar." This is one reason for the success of open source software: The solutions are sourced from people who are interested, invested, and often in need of solutions. This was true of Stallman, who began developing what would become the GNU operating system after he found he was unable to access the source code to modify a Xerox 9700 printer. For Eric Raymond—and most participants in open source software—pragmatism is at the heart of the practice.
+At its heart, open source philosophy is motivated by need. "To solve an interesting problem, start by finding a problem that is interesting to you," writes Eric Raymond in his pivotal open source essay "[[The Cathedral and the Bazaar]]." This is one reason for the success of open source software: The solutions are sourced from people who are interested, invested, and often in need of solutions. This was true of Stallman, who began developing what would become the GNU operating system after he found he was unable to access the source code to modify a Xerox 9700 printer. For Eric Raymond—and most participants in open source software—pragmatism is at the heart of the practice.
 
 Coming from a history of scientific collaboration and a prehistory of necessity, this model values openness, innovation, and viability over profit. Premised upon the practices of sharing and increasing knowledge, its goals remain grounded. The focus is not on the development of commodity, but on addressing the needs of community members through continuous user-sourced feedback and iteration.
 
@@ -275,7 +275,7 @@ Adobe is equivalent to enclosure of the commons? Ala Linebaugh
 
 ±±±
 
-Everything is a Remix by [[Kirby Ferguson]]
+[[Everything is a Remix]] by [[Kirby Ferguson]]
 
 Copy Transform Combine
 
