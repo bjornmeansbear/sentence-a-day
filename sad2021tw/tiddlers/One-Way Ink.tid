@@ -1,0 +1,17 @@
+casestudy: [[A Carbon Sequestering Book at a.wjerk.shop|https://a.wjerk.shop/case-study-carbon-sequestering-book]]
+created: 20261128082435000
+modified: 20261128082505000
+tags: [[A Book That Draws Down Carbon]]
+title: One-Way Ink
+type: text/vnd.tiddlywiki
+
+What I like about the Nightingale cover: it only goes one way. Cyanotype doesn't come back. That's the property a sequestering ink needs too, and it sorts every precedent and every chemistry into two groups:
+
+* ''One-way'' (records, keeps): cyanotype · lime → limestone (mineralization) · //The Book That Can't Wait// (erasure is one-way too). This is the sequestering book. The darkness is the carbon, and it stays.
+** Most natural CO₂ uptake belongs here, and it's slow and cumulative: lime plaster curing, olivine weathering (Project Vesta), CO₂ into stone, concrete carbonation (Carbicrete, CarbonCure), biochar. All of those are already in the channel. Their timescale (months to years) is a book's timescale. The ink wouldn't have to be fast, only one-way.
+* ''Reversible'' (reports, then resets): Visionaire's photochromic ink · pH-dye CO₂ indicators. This is the threshold book. It works as a gauge and stores nothing.
+** Direct-air-capture sorbents (amines, MOFs) are in this group //on purpose//: they grab CO₂, then get heated to release it for storage and are reused. That makes them the wrong family for the ink.
+
+The case study already draws this line: “The pH route responds to CO₂ concentration but doesn't permanently lock carbon away; the mineralization route would.” The direction of the chemistry is the claim the book makes.
+
+//From `otherIdeas/` in this wiki's repo, written 27 September 2026.//
