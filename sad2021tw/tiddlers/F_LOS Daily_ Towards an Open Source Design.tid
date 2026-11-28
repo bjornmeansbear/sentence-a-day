@@ -1,7 +1,7 @@
 casestudy: [[The Libre Designer at a.wjerk.shop|https://a.wjerk.shop/case-study-libre-designer]]
 created: 20210906202832928
 description: Free/Libre Open Source as a lens to rethink design practice and pedagogy.
-modified: 20261008181047000
+modified: 20261128081322000
 tags: Essays Lecture Published F/LOS
 themes: F/LOS
 title: F/LOS Daily: Towards an Open Source Design
@@ -34,3 +34,10 @@ type: text/vnd.tiddlywiki
 !! [[Bibliography|F/LOS Daily: Bibliography]]
 
 {{F/LOS Daily: Bibliography}}
+
+!! See also
+
+* [[F/LOS Design Lecture]], the talk version (2018)
+* [[F/LOS Daily: Working Notes]], notes toward this paper
+* [[F/LOS Regularly]] and [[Forks in the Road]], earlier drafts on the same ground
+* [[TLDZine]], where all of it is being gathered into a zine
