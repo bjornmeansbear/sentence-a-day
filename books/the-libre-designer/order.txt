@@ -1,0 +1,5 @@
+# The paper's pages, top to bottom. `plain` drops the folio and running head.
+
+front.html   plain
+inside.html
+back.html

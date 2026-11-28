@@ -1,0 +1,6 @@
+# One poem file per line, top to bottom. # in front leaves one out.
+
+00-2020.md
+01-january.md
+02-february.md
+03-march.md
