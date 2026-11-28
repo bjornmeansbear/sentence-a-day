@@ -92,3 +92,23 @@ Reference:
 - https://giffmex.org/stroll/stroll.html
 - https://tiddlywiki.com/static/Philosophy%2520of%2520Tiddlers.html
 
+
+---
+
+## Working on it
+
+The writing lives in two places: the dated year files and essays at the top of this repo (2019–2022), and the TiddlyWiki in `sad2021tw/`, one `.tid` file per tiddler in `sad2021tw/tiddlers/`. The wiki publishes as [Bjørnpaedia](https://bjornpaedia.wjerk.shop), from the separate [bjornpaedia](https://github.com/bjornmeansbear/bjornpaedia) repo.
+
+You need Node and TiddlyWiki (`npm install -g tiddlywiki`).
+
+```sh
+tiddlywiki sad2021tw --listen   # edit the wiki at http://localhost:8080
+bash build.sh                   # build the static site into sad2021tw/output/ and check its links
+bash dev.sh                     # preview that build at http://localhost:8000
+bash publish.sh                 # build, then copy into ../bjornpaedia and ask before pushing
+```
+
+- Tiddlers tagged `private` or `hide`, system tiddlers and titles starting with `.` are left out of the build. They're still readable here on GitHub, so nothing secret goes in a tiddler.
+- `TIDDLYWIKI_CUSTOMIZATIONS.md` lists every change made to the wiki's templates and plugins.
+- `sad2021tw/scripts/` has the helpers that link tiddlers to other sites (case studies, the library) and check links. Each script explains itself at the top.
+- `books/` holds the sources for printed booklets made with [Bjook](https://github.com/bjornmeansbear/bjook). See `books/README.md`.
