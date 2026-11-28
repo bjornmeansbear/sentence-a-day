@@ -1,0 +1,170 @@
+created: 20261128081233000
+modified: 20261128081322000
+tags: TLDZine F/LOS
+title: F/LOS Daily: Working Notes
+type: text/vnd.tiddlywiki
+
+Notes toward the [[F/LOS Daily: Towards an Open Source Design]] paper, headed "[[F/LOS]] Regularly. (F/LOS Daily????)" and dated June 2018. See also [[F/LOS Regularly]] and [[Special Topics in Graphic Design: Open Source]].
+
+---
+
+Exploring Free/Libre Open Source as critical tools and ideologies for making.
+
+Presenting F/LOS as useful for pedagogy, research, and personal practice. Particularly if you are interested in the “[[Critical Design]]” side of things…
+
+Type, images, etc. are F/LOS or public domain, and/or made with F/LOS tools.
+
+Onto the talk.
+
+I’m Kristian Bjornard.
+
+I teach at the [[Maryland Institute College of Art]] in Baltimore MD
+
+I’m mainly teaching the senior level open studios as of late, but I also run motion classes, web/digital design class, a sustainability elective … all over the place.
+
+This spring I ran a new course called “Special Topics in Graphic Design: Open Source.
+
+We keep a class on the books to allow for new ideas to be tested, this spring I tested out an idea that had been rolling around in my head: what if we just used Free/Libre Open Source software replacements for all the adobe tools and just made stuff?
+
+The course asked students to explore F/LOS software and ideologies in producing graphic design.
+
+Over the last couple of years we had some visitors that inspired this:
+
+[[Loraine Furter]] and [[Eric Schrijver]], members of a collective known as “[[Open Source Publishing]],” ran two workshops in as many years: one related to using public domain resources as part one’s graphic design practice, and one related to customizing open source fonts.
+
+And [[David Crossland|Dave Crossland]] of [[Google Fonts]] visited in November of 2017 and demoed new open source variable typefaces that Google and Type Network, collaborated on.
+
+At the end of his visit Crossland explained how he had ended up working at Google Fonts in the first place: being a lover and supporter of F/LOS software and fonts.
+
+From these visits and some explorations of my own F/LOS ideals and tools felt like new exploratory territory for graphic design.
+
+Crossland and the Belgians also all wrote for Libre Graphics Magazine, so through my preparing for the class kept coming across their names and work and writing.
+Class was meant to be a hybrid seminar/studio
+
+I had compiled a booklet of readings for the students
+
+The goal was to openly have discussions, as well as earnestly “make” using F/LOS software
+
+The discussions part was easy, the making, not as much :)
+
+I hadn’t really explored this myself, so the class was also an opportunity for me to!
+
+Other than “earnestly experiment with F/LOS tools,” the main projects were working with the [[MICA]] library on an identity and print materials update, and collaboratively writing, designing, and printing a book that is both exemplary of and about our F/LOS exercises and experiments.
+
+We were in a new room that wasn’t near the rest of the GD classes, and I had also setup some raspberry pis as “light” design computers to give everyone the chance to be totally outside the Apple/Adobe environment when in class….
+
+Anyway, onto the rest...
+
+When you start a class, of course you’re going to do a gogle search for the name of the class.
+
+[[Open Source Design]] (now just called “Open Design)
+A newer “Open Source Design” group shows up now in the top spot… a lot of the same concepts, they seem to be firendly (is it a fork?)
+
+Anyway, Braithwaite said something that really resonated with me in a talk he gave called “Designers can open source”
+
+“[[Why have developers latched onto the open source movement, but designers have not]]?”
+
+Braithwaite then tries to explain
+a) a little flos history
+b) why designers should be more into f/los
+c) and then how designers can share more/be more open
+
+Braithwaite,
+
+Then jump back to Stallman
+
+Then jump forward to [[Linux]] and To Raymond
+
+---
+* un self conscious ness
+
+There isn’t really an ideology in regards to Raymond/Braithwaite — its about sharing. Its not in opposition to some reigning style or ideology though. But! if we look at where Raymond and Torvalds and Braithwaite have come from, its stallman! Now he is an ideologue…
+
+I hadn’t explored this myself, so the class was also an opportunity for me!
+
+Form is an articulation of values?
+
+The spirit of the four freedoms?
+
+Something that making with these tools showed us all: goodness in software (or interfaces digital or physical) is often more about familiarity than an objective quality.
+
+Help shape the tools as well. A free tool is one that you can modify and redistribute. That’s good for a “free as in freedom” design as well.
+
+The tools themselves reflect non-commercial values and by their differences propose alternate outcomes, expanding what is understood as possible or “standard.”
+
+Just trying to make things reminds you that you learned all this stuff once already... I think we're lazy, and don't want to learn more — but it makes us better designers. Getting to experience more difficulty, or just more different kinds of things is useful for a designer. It builds some empathy with new audience members that might be struggling with a new interface, it also opens up what you can make things with.
+
+If we are trying to serve more, diverse audiences more authentically, might we need more and diverse tools?
+
+---
+
+WHERE TO PUT THIS:
+
+---
+
+20180607 notes
+
+in researching all of this Ive felt for too like I'm behind, but then in talking about his with peers and colleagues and students, we're not really taking advantage of these ideas and tools...
+
+stall an is an ideologue
+
+his version of the vernacular process is predicted on freedom. Free/Libre from f/los are from free software, from stallman...
+
+as designers we can adopt these tools as a way to show solidarity with users?
+
+stallions ideology sounds like dunno and rays critical design...
+
+stallman is at odds w/ proprietary — non free — software
+
+from the time like there a few things that made making w/ f/los useful
+** from stallman we get ideology, stallions version of free is based on his ethics/morals
+** socially conscious designers might benefit from socially conscious tool (60s/70s counter cultural stuff? mari's autoprogettazione? feels similar from a furniture point of view)
+** freedoms stallman outlines are useful from a learning/teaching tool point of view
+** f/los software and fonts let you have the freedom to do new things, to break open the hood, etc.
+*** its especially cool with fonts...
+** if you can inspect and modify and and redistribute we can rapidly build and fix tools — this isn't about giving up intellectual property or not crediting where credit is due, but it is about not having to ask permission to do new things or reuse or remix works...
+** a classroom that really embraces this means that all participants are able to do what they can to try and experiment learn and build and share
+** this doesn't have to be with f/los only, even opening up an illustrator or after effects file can be an interesting learning adventure
+
+NODEBOX anecdote:
+Some students and I experience some interesting examples of this with a tool called Nodebox. Node box is a generative design tool built by a couple belgian professors. A student found it and asked the class to try it. I got hooked.
+
+In exploring the forums, which is the main way to figure out how to do complex things, there are several community members that post complex tutorials and/or their base files, datasets, etc. for the communities use.
+
+I was able to figure out a lot by just downloading other's files and poking around.
+
+Now, I was trying to do a complex poster. I had gotten to this place where
+
+Next, freedoms?
+stallman ideology?
+60s 70s counterculture?
+dunne and raby?
+relational design?
+
+for software, the open source model that evolved out of eric raymonds analysis of the linux kernel creation is seen as the best way to make good software... best/good meaning the way that yields less bugs, more features in least time... Good/best does not refer to is it good ethics.
+
+Do we side with stallman and just decide that if goodness of ethics isn't there then nothing else matters? if freedoms aren't fully respected?
+
+do designers side with stallman? i'm increasingly interested in design that only supports the goals/beliefs of the designer
+
+making this way is a good method for getting to a lot of solutions
+
+linux for example has over 1000 distributions/flavors
+
+if design should reach a lot of audiences, then being able to take something close and modify it to your special needs
+
+my class got into this for all sorts of different reasons.
+
+f/los as avenue for my teaching and professional practice moving forward
+
+I don't want to be a developer, I want to be a designer, but figuring out how to make some of these things work i'm seeing as tools for my making of design
+
+are we teaching design, or are we teaching the adobe creative suite?
+
+if the design approach is correct, the tools should be irrelevant?
+
+OR, does a certain design approach require tools that match the ethics of that approach?
+
+Tools all have ideologies.
+
+//From `FLOS Design lecture.txt` in the Simplenote export (2018). Brought in as written, Nov 2026.//

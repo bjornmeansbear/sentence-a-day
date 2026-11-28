@@ -1,12 +1,16 @@
 casestudy: [[The Libre Designer at a.wjerk.shop|https://a.wjerk.shop/case-study-libre-designer]]
 created: 20220127212402829
-list: [[020211108140325 Ideas > The Libre Designer Zine]] [[Practical Primer for F/LOS Design]] [[The Most Used Image on Earth]] [[Open Source Design]] [[Free Culture! (TLDZine)]] [[Where did I start thinking this way?]] [[How to Liberate your Designs?]] [[The Libre Designer More Thoughts]] [[020211106222232 Ideas]] [[020211124005022 Ideas]] [[Free Means Freedom]] [[How Bazaar]]
-modified: 20261008181047000
+list: [[020211108140325 Ideas > The Libre Designer Zine]] [[Practical Primer for F/LOS Design]] [[The Most Used Image on Earth]] [[Open Source Design]] [[Free Culture! (TLDZine)]] [[Where did I start thinking this way?]] [[How to Liberate your Designs?]] [[The Libre Designer More Thoughts]] [[020211106222232 Ideas]] [[020211124005022 Ideas]] [[Free Means Freedom]] [[How Bazaar]] [[Why Libre Design?]] [[F/LOS Regularly]] [[Forks in the Road]] [[The Libre Designer (talk)]] [[Free as in Freedom (TLDZine)]] [[TLDZine Reading Notes]] [[TLDZine References]] [[F/LOS Design Lecture]] [[F/LOS Daily: Working Notes]]
+modified: 20261128081322000
 tags: Essays Zine
 title: TLDZine
 type: text/vnd.tiddlywiki
 
-The Libre Designer Zine... coming soon.
+[[The Libre Designer]] Zine... coming soon. A first proof exists: //The Libre Designer No. 1//, a newspaper made with [[Bjook]].
+
+!! In the zine so far
+
+<<list-links "[list[TLDZine]]">>
 
 Can I include/reuse sections from my old [[F/LOS Daily: Towards an Open Source Design]] paper/talk from 2018?
 
@@ -30,9 +34,9 @@ The foundations to the Free/Libre Open Source arena has several interesting conn
 
 I will talk too long about the foundations for F/LOS if I get into it, so I'll skip over some backstory for now – but! the start of free/libre open source is partially related to graphic deisgning.
 
-There is a great anecdote about Donald Knuth and being so offended by the bad typesetting of his computer programming books that he decides to invent a typesetting/layout program and magical font to draw all other fonts; this becomes TeX and Metafont, super great ideas that you can still use today ... And then the origins of freesoftware and GNU are that Richard Stallman is so upset that Xerox won't share the firmware code for a printer that isn't working right, he flies into an ideological, libertarian rage, quits his job, and vows never to make or use non-free software...
+There is a great anecdote about [[Donald Knuth]] and being so offended by the bad typesetting of his computer programming books that he decides to invent a typesetting/layout program and magical font to draw all other fonts; this becomes TeX and Metafont, super great ideas that you can still use today ... And then the origins of freesoftware and GNU are that Richard Stallman is so upset that Xerox won't share the firmware code for a printer that isn't working right, he flies into an ideological, libertarian rage, quits his job, and vows never to make or use non-free software...
 
-If you want to investigate this all more; I highly recommend finding out more about Donald Knuth – he is just an amazing person – and Tex and MetaFont – or even trying to use TeX (MacTex, LaTex, ConTeXt or some other fork)... If you like HTML and CSS you'll probably like "designing" documents in TeX. > check out Overleaf <https://www.overleaf.com/>. There are some cool old videos of him showing people how to use computers in the 80s...
+If you want to investigate this all more; I highly recommend finding out more about Donald Knuth – he is just an amazing person – and Tex and [[MetaFont]] – or even trying to use TeX (MacTex, LaTex, ConTeXt or some other fork)... If you like HTML and CSS you'll probably like "designing" documents in TeX. > check out Overleaf <https://www.overleaf.com/>. There are some cool old videos of him showing people how to use computers in the 80s...
 
 !! [[Free Culture|Free Culture! (TLDZine)]]
 
@@ -231,7 +235,7 @@ What else? (braithwaite OS design vid) / If designers participate this way what 
 # Whenever possible [[use text-editable Code]] (XML, HTML, JS, Python, plaintext, MD, Whatever) It is the easiest thing to work with on any system with any tools one desires. It is also easiest to version control. AND if you are designing for the web and you try to design with HTML/CSS you can easily preview it on the real systems that you're designing for.
 # [[Collaborate]]. Design is frequently not a "hey lets get together and make some stuff" discipline. Its often about being a singular design visionary; a design hero; and this is partially the fault of design history...
 # [[Donate]]!? If you make something things that don't end up being needed for a project, can you just donate them to the public domain? or with a CC license that allows sharing and remixing?
-# [[Contribute]]: Can you design for the community in some way? how can you offer design skills back to other open projects? if you like a libre font, can you make sure to contribute design work you've made with it as examples for the type designers? build a webpage for an open project that needs a website? mockup alternative interface ideas for a tool? share templates for Scribus? or Inkscape? Just submit issues, or go through issues related to design stuff and then try to answer other people's questions?
+# [[Contribute]]: Can you design for the community in some way? how can you offer design skills back to other open projects? if you like a libre font, can you make sure to contribute design work you've made with it as examples for the type designers? build a webpage for an open project that needs a website? mockup alternative interface ideas for a tool? share templates for Scribus? or [[Inkscape]]? Just submit issues, or go through issues related to design stuff and then try to answer other people's questions?
 
 !! Why don't designers F/LOS
 
@@ -255,7 +259,7 @@ In general; this stuff isn't easy. It's hard to just set out and do all of this 
 
 In general; the main thing keeping us from this is the desire of the status quo not to change. Neoliberalism works best when we all do what it wants. "free markets" not "free software".
 
-The goal of this isn't actually full F/LOS adoption. In our actual work, it isn't always possible to abandon everything every one else is using and doing. Clients will need you sometimes to make a book in InDesign; you might need to work in [[AfterEffects]] to work with your colleagues. Instead of taking the extreme view, think of this really as a way to do more; to have more tools; to have more ways of doing things; to be able to make more formal experiments; to better tie formal choices to contexts.
+The goal of this isn't actually full F/LOS adoption. In our actual work, it isn't always possible to abandon everything every one else is using and doing. Clients will need you sometimes to make a book in [[InDesign]]; you might need to work in [[AfterEffects]] to work with your colleagues. Instead of taking the extreme view, think of this really as a way to do more; to have more tools; to have more ways of doing things; to be able to make more formal experiments; to better tie formal choices to contexts.
 
 How might this help you remove bias? what other kinds of interfaces might you now see and experience? What other kinds of interfaces and systems and opinions will you run into???
 
