@@ -2,6 +2,10 @@
 
 Updated 2026-10-12 from `sad2021tw/tiddlers/` (2010 published tiddlers). An orphan is a published tiddler that no other published tiddler links to or transcludes.
 
+## Recheck on 2026-12-01
+
+556 orphans out of 2180 published tiddlers. Every plain-text mention of an orphan's title is now a link: only three new ones turned up (Je ne sais quoi from Why Add Motion, passivhaus from Radical Decarbonization, Theory and practice from its quote). What's left needs a judgement about where each note belongs, so the lists below still stand.
+
 ## What Claude did on 2026-10-12
 
 Started from 835 orphans.
