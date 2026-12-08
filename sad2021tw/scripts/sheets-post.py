@@ -9,14 +9,16 @@ from urllib.parse import unquote
 
 TIDDLERS, OUT = sys.argv[1], sys.argv[2]
 
-# Which tag makes a link a mark, and which mark. Four kinds, the ceiling.
-MARK = {
-    'Quote': 'quote', 'Definition': 'term', 'People Doing People Things': 'person',
-    'Source': 'object', 'Source Book': 'object', 'Source Web': 'object',
-    'Book': 'object', 'Album': 'object', 'Web': 'object', 'Object': 'object',
-}
-ORDER = ['Quote', 'Definition', 'People Doing People Things', 'Source Book',
-         'Source Web', 'Source', 'Book', 'Album', 'Web', 'Object']
+# Which tag makes a link a mark, and which color: edit $:/wjerk/sheets/marks
+# in the wiki ("Tag: mark", first match wins, top to bottom). Marks:
+# quote yellow-2, term gray-2, person orange-2, object cornflower-2,
+# principle green-3, question purple-3, album red-3 (ruled 2026-12-07).
+MARKS_TID = os.path.join(TIDDLERS, '$__wjerk_sheets_marks.tid')
+ORDER, MARK = [], {}
+for line in open(MARKS_TID, encoding='utf-8').read().split('\n\n', 1)[1].splitlines():
+    if ':' in line:
+        tag, mark = (x.strip() for x in line.split(':', 1))
+        ORDER.append(tag); MARK[tag] = mark
 
 def tags_of(field):
     return [a or b for a, b in re.findall(r'\[\[(.*?)\]\]|(\S+)', field)]
@@ -45,7 +47,7 @@ def mark_links(body):
         if not k:
             return m.group(0)
         return (f'<a class="tc-tiddlylink tc-tiddlylink-resolves mark m-{k}" href="{m.group(1)}">'
-                f'{m.group(2)}<span class="vh"> ({"term" if k == "term" else k})</span></a>')
+                f'{m.group(2)}<span class="vh"> ({k})</span></a>')
     return A.sub(sub, body)
 
 def graph(page):

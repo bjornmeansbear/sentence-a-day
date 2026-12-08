@@ -11,7 +11,9 @@ A trial of the stacked-sheets design (Wjavelength RULES.md, "Layout: stacked she
 * `$:/wjerk/sheets/tiddler.html`: the page shell. Ground edge, kind edge, then the page as the top sheet.
 * `$:/wjerk/sheets/Page`: what goes on the top sheet: kind, title, text, neighbors, tags.
 * `$:/wjerk/sheets/index.html`: the ground sheet, the map of kinds.
-* `$:/wjerk/sheets/kinds`: which tags count as kinds.
+* `$:/wjerk/sheets/kinds`: which tags count as kinds (the middle edge).
+* `$:/wjerk/sheets/rooms`: collections and the kit color set each one wears.
+* `$:/wjerk/sheets/marks`: which tag colors a link, and in which highlight. Swap a line to swap a color.
 * `$:/wjerk/sheets/sheets.css`: the styles. Not tagged as a stylesheet, so the live wiki never loads it.
 * `scripts/sheets-post.py`: after the render, marks links by kind, draws each page's neighbor graph, strips template whitespace.
 
