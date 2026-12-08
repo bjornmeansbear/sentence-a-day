@@ -1,0 +1,15 @@
+created: 20261208012800000
+modified: 20261208012800000
+title: $:/wjerk/sheets/Topbar
+type: text/vnd.tiddlywiki
+
+\whitespace trim
+<header class="topbar">
+<a class="brand" href="index.html">Bjørnpaedia</a>
+<a class="wjerk" href="https://a.wjerk.shop/"><span class="vh">A project of </span>by Wjerk.</a>
+<form class="topsearch" action="https://bjornpaedia.wjerk.shop/search.html" method="get" role="search">
+<label class="vh" for="q">Search all pages</label>
+<input type="search" name="q" id="q" placeholder="Search all pages"/>
+<button type="submit">Search</button>
+</form>
+</header>
