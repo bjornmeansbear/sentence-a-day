@@ -1,35 +1,45 @@
 created: 20261208010000000
-modified: 20261208010000000
+modified: 20261208013500000
 title: $:/wjerk/sheets/Ground
 type: text/vnd.tiddlywiki
 
 \whitespace trim
 <div class="sheets">
 <main class="sheet ground-sheet" id="main">
-<div class="page">
-<article>
-<p class="kicker">The whole map</p>
+<article class="card">
+<header class="card-head">
 <h1>Bjørnpaedia</h1>
+<p class="date"><$text text={{{ [!is[system]!tag[private]!tag[hide]!prefix[.]count[]] }}}/><$text text=" pages, last changed "/><$list filter="[!is[system]!tag[private]!tag[hide]!prefix[.]!sort[modified]first[]]"><$view field="modified" format="date" template="DDth MMM YYYY"/></$list></p>
+</header>
+<div class="card-cols">
+<div class="card-main">
 <div class="body">{{$:/SiteSubtitle}}</div>
-<section aria-labelledby="kinds-h">
-<h2 id="kinds-h">By kind</h2>
-<ul class="plain kinds">
-<$list filter="[list[$:/wjerk/sheets/kinds]] :filter[tag<currentTiddler>!is[system]!tag[private]!tag[hide]first[]]" variable="k">
-<li data-kind=<<k>>><$link to=<<k>>/><$text text=" "/><small><$text text={{{ [tag<k>!is[system]!tag[private]!tag[hide]count[]] }}}/><$text text=" pages"/></small></li>
+<section aria-labelledby="rooms-h">
+<h2 id="rooms-h">Collections</h2>
+<ul class="tags kinds">
+<$list filter="[[$:/wjerk/sheets/rooms]indexes[]]" variable="k">
+<li><$link to=<<k>> class={{{ [[tag]] [[$:/wjerk/sheets/rooms]getindex<k>addprefix[set-]] +[join[ ]] }}}><$text text=<<k>>/><$text text=" "/><$text text={{{ [all[tiddlers]tag<k>!is[system]!tag[private]!tag[hide]count[]] }}}/></$link></li>
 </$list>
 </ul>
 </section>
-</article>
-<aside>
-<section aria-labelledby="recent-h">
+<section aria-labelledby="kinds-h">
+<h2 id="kinds-h">Kinds</h2>
+<ul class="tags kinds">
+<$list filter="[list[$:/wjerk/sheets/kinds]] :filter[all[tiddlers]tag<currentTiddler>!is[system]!tag[private]!tag[hide]first[]]" variable="k">
+<li><$link to=<<k>> class={{{ [[tag]] [[$:/wjerk/sheets/marks]getindex<k>addprefix[t-]] +[join[ ]] }}}><$text text=<<k>>/><$text text=" "/><$text text={{{ [all[tiddlers]tag<k>!is[system]!tag[private]!tag[hide]count[]] }}}/></$link></li>
+</$list>
+</ul>
+</section>
+</div>
+<aside class="card-side" aria-labelledby="recent-h">
 <h2 id="recent-h">Recently changed</h2>
-<ul class="plain">
-<$list filter="[!is[system]!tag[private]!tag[hide]!prefix[.]!sort[modified]limit[15]]">
+<ul class="links">
+<$list filter="[!is[system]!tag[private]!tag[hide]!prefix[.]!sort[modified]limit[20]]">
 <li><$link/></li>
 </$list>
 </ul>
-</section>
 </aside>
 </div>
+</article>
 </main>
 </div>
