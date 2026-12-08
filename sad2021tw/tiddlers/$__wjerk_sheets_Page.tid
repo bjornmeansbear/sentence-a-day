@@ -7,14 +7,30 @@ type: text/vnd.tiddlywiki
 \function sheet.kind() [list[$:/wjerk/sheets/kinds]] :filter[<..currentTiddler>tags[]match<currentTiddler>] +[first[]]
 \function sheet.room() [all[current]tags[]] :filter[[$:/wjerk/sheets/rooms]has:index<currentTiddler>] +[first[]]
 \function sheet.in() [all[current]backlinks[]!is[system]!tag[private]!tag[hide]!prefix[.]]
+\function sheet.desk() [all[current]] :filter[[$:/wjerk/sheets/rooms]has:index<currentTiddler>] [sheet.room[]] +[first[]]
+\function sheet.ispage() [all[current]] :filter[[$:/wjerk/sheets/rooms]has:index<currentTiddler>] [all[current]] :filter[list[$:/wjerk/sheets/kinds]match<currentTiddler>] [all[current]tagging[]!is[system]!tag[private]!tag[hide]count[]compare:number:gteq[12]then<currentTiddler>] +[first[]]
+\function sheet.kdesk() [all[current]] :filter[list[$:/wjerk/sheets/kinds]match<currentTiddler>] [sheet.kind[]] +[first[]]
+\function sheet.deskclass() [[$:/wjerk/sheets/rooms]getindex<sheet.desk>addprefix[set-]] ~[sheet.kdesk[]slugify[]addprefix[k-]]
 \function sheet.out() [all[current]links[]!is[system]!is[missing]!tag[private]!tag[hide]!prefix[.]]
+\procedure sheet.tagged()
+<$list filter="[all[current]tagging[]!is[system]!tag[private]!tag[hide]!prefix[.]first[]]" variable="_">
+<section class="tagged" aria-labelledby="tagged-h">
+<h2 id="tagged-h">Tagged<$text text=" "/><$text text={{!!title}}/></h2>
+<ul class="links">
+<$list filter="[all[current]tagging[]!is[system]!tag[private]!tag[hide]!prefix[.]sort[title]]">
+<li><$link/></li>
+</$list>
+</ul>
+</section>
+</$list>
+\end
 <div class="sheets">
 <a class="edge ground" href="index.html"><b>All pages</b><$text text=" "/><span><$text text={{{ [!is[system]!tag[private]!tag[hide]!prefix[.]count[]] }}}/><$text text=" pages"/></span></a>
 <$list filter="[sheet.room[]]" variable="room" emptyMessage="""<$list filter="[sheet.kind[]]" variable="kind"><$link to=<<kind>> class={{{ [<kind>slugify[]addprefix[edge kind k-]] }}}><b><$text text=<<kind>>/></b><$text text=" "/><span><$text text={{{ [tag<kind>!is[system]!tag[private]!tag[hide]count[]] }}}/><$text text=" pages"/></span></$link></$list>""">
 <$link to=<<room>> class={{{ [[$:/wjerk/sheets/rooms]getindex<room>addprefix[edge room set-]] }}}><b><$text text=<<room>>/></b><$text text=" "/><span><$text text={{{ [tag<room>!is[system]!tag[private]!tag[hide]count[]] }}}/><$text text=" pages"/></span></$link>
 </$list>
-<main class={{{ [[sheet]] [[$:/wjerk/sheets/rooms]getindex{!!title}addprefix[set-]] +[join[ ]] }}} id="main">
-<article class="card">
+<main class={{{ [[sheet]] [sheet.deskclass[]] +[join[ ]] }}} id="main">
+<article class={{{ [[card]] [sheet.ispage[]then[page]] +[join[ ]] }}}>
 <header class="card-head">
 <h1><$view field="caption"><$view field="title"/></$view></h1>
 <p class="date"><$view field="modified" format="date" template="DDth MMM YYYY"/></p>
@@ -38,16 +54,7 @@ type: text/vnd.tiddlywiki
 <div class="body">
 <$transclude mode="block"/>
 </div>
-<$list filter="[all[current]tagging[]!is[system]!tag[private]!tag[hide]!prefix[.]first[]]" variable="_">
-<section class="tagged" aria-labelledby="tagged-h">
-<h2 id="tagged-h">Tagged<$text text=" "/><$text text={{!!title}}/></h2>
-<ul class="links">
-<$list filter="[all[current]tagging[]!is[system]!tag[private]!tag[hide]!prefix[.]sort[title]]">
-<li><$link/></li>
-</$list>
-</ul>
-</section>
-</$list>
+<%if [all[current]] -[sheet.ispage[]] %><<sheet.tagged>><%endif%>
 </div>
 <$list filter="[sheet.in[]] [sheet.out[]] +[first[]]" variable="_">
 <aside class="card-side neighbors" aria-label="Links">
@@ -68,6 +75,7 @@ type: text/vnd.tiddlywiki
 </aside>
 </$list>
 </div>
+<%if [sheet.ispage[]] %><<sheet.tagged>><%endif%>
 </article>
 </main>
 </div>
