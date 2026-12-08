@@ -246,3 +246,32 @@ ul.cols li{break-inside:avoid}
 .page .card-side h2,.page .card-side ul.links,.page .card-side .graph{padding-left:0;padding-right:0}
 .page .fields dt{padding-left:0}
 .sheet.ground-sheet{background:var(--edge-ground);border:0}
+
+/* A note dropped on its collection. The collection's own page lies
+   underneath: its edge carries the big title, its list sits below, and the
+   note card lands on top of both, a little askew. On phones the list simply
+   follows the card. Marks keep their fills; other links take the sheet's
+   text color (picked-set text, or ink on a kind tint: 5:1 or better). */
+.back{--pg:var(--set-ink,var(--ink));color:var(--pg);padding:1.5rem 1rem 3rem;border-left:1px solid var(--rule)}
+.back a:not(.mark){color:var(--pg)}
+.back h2{margin:0 0 .75rem;font-size:.875rem}
+.back ul.links li:not(:last-child)::after{color:var(--pg)}
+.back.k-definition .m-term,.back.k-quote .m-quote,.back.k-people-doing-people-things .m-person,
+.back[class*="k-source"] .m-object,.back.k-principle .m-principle,.back.k-album .m-album{background:none}
+@media (min-width:55rem){
+  .sheets:has(> .back) > .edge:nth-child(2){font-size:clamp(2.25rem,1.2rem + 4.5vw,4.5rem);line-height:1.05;
+    letter-spacing:-.02em;padding:2rem clamp(1.5rem,4vw,4rem);align-items:flex-start;flex-direction:column;gap:.25rem}
+  .sheets:has(> .back) > .edge:nth-child(2) span{font-size:.875rem;letter-spacing:0}
+  .sheets > .back{grid-area:1 / 1;z-index:1;background:none;border:0;
+    margin:calc(var(--dy) + 9rem) 0 0 var(--dx);padding:1.5rem clamp(1.5rem,4vw,4rem) 4rem}
+  .back ul.links{columns:15rem;column-gap:2.25rem}
+  .back ul.links li{display:block;break-inside:avoid;padding:.1875rem 0}
+  .back ul.links li::after{content:none}
+  .sheets:has(> .back) > .sheet{z-index:2;align-self:start;
+    margin:calc(var(--dy) + 8rem) clamp(1.5rem,6vw,6rem) 4rem calc(var(--dx) + clamp(3rem,10vw,10rem));
+    border:2px solid var(--ink);transform:rotate(-1.25deg)}
+}
+@media (max-width:54.99rem){
+  .sheets > .back{grid-area:2 / 1;margin-left:var(--dx);border-top:1px solid var(--rule)}
+  .back[class*="set-"]{background:var(--set-bg)}
+}
