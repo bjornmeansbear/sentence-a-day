@@ -82,10 +82,9 @@ img{max-width:100%;height:auto}
 .set-blackout-neon{--set-bg:rgb(8,5,4);--set-ink:rgb(251,245,242);--set-accent:rgb(240,141,170)}
 
 .edge.room{background:var(--set-bg);color:var(--set-ink)}
-.sheet[class*="set-"]{background:var(--set-bg);color:var(--set-ink)}
-.sheet[class*="set-"] a,.sheet[class*="set-"] h2,.sheet[class*="set-"] ul.plain li{color:var(--set-ink);border-color:var(--set-ink)}
-.sheet[class*="set-"] :focus-visible{outline-color:var(--set-accent)}
-.sheet[class*="set-"]{--ink:var(--set-ink);--rule:var(--set-ink);--bg:var(--set-bg);--link:var(--set-ink)}
+/* A room's own page: the room color is the desk, the card stays paper. */
+.sheet[class*="set-"]{background:var(--set-bg)}
+.sheet[class*="set-"] > .card{border-color:var(--set-ink)}
 
 /* Top strip: always there, slim. Wjerk. goes home to the studio; search on
    the right. Not the main nav any more: the edges are. */
@@ -176,6 +175,9 @@ ul.plain li{padding:.375rem 0;border-bottom:1px solid var(--rule)}
 ul.plain small{font-size:.8125rem}
 ul.cols{columns:14rem}
 ul.cols li{break-inside:avoid}
+.kinds{display:flex;flex-wrap:wrap;gap:.375rem}
+.kinds li{display:block;padding:0}
+.kinds .tag{min-height:2.75rem;font-size:1rem;padding:0 .75rem}
 .kinds li[data-kind]{padding-left:.5rem;border-left:.75rem solid var(--edge-plain)}
 .kinds li[data-kind="Definition"]{border-left-color:var(--k-term)}
 .kinds li[data-kind="Quote"]{border-left-color:var(--k-quote)}

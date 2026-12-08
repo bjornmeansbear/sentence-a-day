@@ -111,7 +111,7 @@ for f in glob.glob(os.path.join(OUT, '*.html')):
                lambda m: m.group(1) + mark_links(m.group(2)) + m.group(3), p, count=1, flags=re.S)
     p = graph(p)
     p = dated_last(p)
-    p = re.sub(r'(<span>|<small>)(\d{4,}) pages', lambda m: f'{m.group(1)}{int(m.group(2)):,} pages', p)
+    p = re.sub(r'(<span>|<small>|class="date">)(\d{4,}) pages', lambda m: f'{m.group(1)}{int(m.group(2)):,} pages', p)
     p = squeeze(p)
     open(f, 'w', encoding='utf-8').write(p)
 print(f'sheets-post: {len(glob.glob(os.path.join(OUT, "*.html")))} pages, {len(kind)} titles with a kind')
