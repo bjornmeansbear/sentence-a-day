@@ -1,0 +1,20 @@
+created: 20261208011000000
+modified: 20261208011000000
+title: $:/wjerk/sheets/Drawer
+type: text/vnd.tiddlywiki
+
+\whitespace trim
+<form class="drawer-search" action="https://bjornpaedia.wjerk.shop/search.html" method="get" role="search">
+<label for={{{ [<pfx>addsuffix[-q]] }}}>Search all pages</label>
+<div class="row"><input type="search" name="q" id={{{ [<pfx>addsuffix[-q]] }}} placeholder="A word or a name"/><button type="submit">Search</button></div>
+</form>
+<h2>Wjerk.</h2>
+<p class="drawer-blurb">A climate design studio. Designing for the welfare of all life.</p>
+<ul class="plain">
+<li><a href="https://a.wjerk.shop/#work">Case Studies</a></li>
+<li><a href="https://a.wjerk.shop/#contact">Contact</a></li>
+<li><a href="https://stuff.wjerk.shop/">Store</a></li>
+<li><a href="https://buttondown.com/bjornmeansbear">Newsletter</a></li>
+</ul>
+<h2>About Bjørnpaedia</h2>
+<p class="drawer-blurb">A running archive of essays, questions, notes and half-formed ideas on sustainability, circular design, open-source practice and design education. Thinking out loud, looking for interconnection.</p>

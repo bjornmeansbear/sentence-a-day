@@ -83,11 +83,11 @@ def graph(page):
     return page.replace(m.group(0), m.group(0).replace(
         f'<div class="graph" data-title="{m.group(1)}"></div>', f'<div class="graph">{svg}</div>'), 1)
 
-DATED_LI = re.compile(r'<li[^>]*><a [^>]*>0\d{14}[^<]*</a>.*?</li>', re.S)
+DATED_LI = re.compile(r'<li[^>]*>\s*<a [^>]*>\s*0\d{14}', re.S)
 
 def dated_last(page):
     # Journal entries titled by date crowd the neighbor list: put them last.
-    m = re.search(r'(<section class="neighbors".*?<ul class="plain">)(.*?)(</ul>)', page, re.S)
+    m = re.search(r'(<section[^>]*class="neighbors".*?<ul class="plain">)(.*?)(</ul>)', page, re.S)
     if not m:
         return page
     items = re.findall(r'<li.*?</li>', m.group(2), re.S)
