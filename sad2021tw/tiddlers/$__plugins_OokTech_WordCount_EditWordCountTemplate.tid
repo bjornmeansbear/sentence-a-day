@@ -9,17 +9,14 @@ type: text/vnd.tiddlywiki
     state='$:/settings/OokTech/WordCount!!enable_edit_view'
     text=false
 >
+<$list filter='[is[current]has[text]]'>
 <div class="word-count">
-    <$list
-        filter='[is[current]has[text]]'
-        emptyMessage="Word Count: 0"
-    >
         Word Count:
         <$word-count
             tiddler=<<currentTiddler>>
             field='text'
             mode=word
         />
-    </$list>
 </div>
+</$list>
 </$reveal>
