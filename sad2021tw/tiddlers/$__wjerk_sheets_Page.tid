@@ -25,7 +25,7 @@ type: text/vnd.tiddlywiki
 </$list>
 \end
 <div class="sheets">
-<a class="edge ground" href="index.html"><b>All pages</b><$text text=" "/><span><$text text={{{ [!is[system]!tag[private]!tag[hide]!prefix[.]count[]] }}}/><$text text=" pages"/></span></a>
+<a class="edge ground" href="index.html"><b>Bjørnpaedia</b><$text text=" "/><span><$text text={{{ [!is[system]!tag[private]!tag[hide]!prefix[.]count[]] }}}/><$text text=" pages"/></span></a>
 <$list filter="[sheet.room[]]" variable="room" emptyMessage="""<$list filter="[sheet.kind[]]" variable="kind"><$link to=<<kind>> class={{{ [<kind>slugify[]addprefix[edge kind k-]] }}}><b><$text text=<<kind>>/></b><$text text=" "/><span><$text text={{{ [tag<kind>!is[system]!tag[private]!tag[hide]count[]] }}}/><$text text=" pages"/></span></$link></$list>""">
 <$link to=<<room>> class={{{ [[$:/wjerk/sheets/rooms]getindex<room>addprefix[edge room set-]] }}}><b><$text text=<<room>>/></b><$text text=" "/><span><$text text={{{ [tag<room>!is[system]!tag[private]!tag[hide]count[]] }}}/><$text text=" pages"/></span></$link>
 </$list>
