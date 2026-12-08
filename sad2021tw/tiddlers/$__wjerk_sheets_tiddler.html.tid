@@ -1,0 +1,26 @@
+created: 20261208010000000
+modified: 20261208010000000
+title: $:/wjerk/sheets/tiddler.html
+type: text/vnd.tiddlywiki
+
+\define tv-wikilink-template() $uri_doubleencoded$.html
+\define tv-config-toolbar-icons() no
+\define tv-config-toolbar-text() no
+\define wjerk-static() yes
+\import [[$:/core/ui/PageMacros]] [all[shadows+tiddlers]tag[$:/tags/Macro]!has[draft.of]]
+`<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="sheets.css">
+<title>`<$view field="caption"><$view field="title"/></$view>`: Bjørnpaedia</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+`<$view tiddler="$:/wjerk/sheets/Page" format="htmlwikified"/>`
+`<$view tiddler="WjerkFooter" format="htmlwikified"/>`
+</body>
+</html>
+`

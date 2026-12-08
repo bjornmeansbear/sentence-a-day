@@ -1,0 +1,23 @@
+created: 20261208010000000
+modified: 20261208010000000
+title: $:/wjerk/sheets/index.html
+type: text/vnd.tiddlywiki
+
+\define tv-wikilink-template() $uri_doubleencoded$.html
+\import [[$:/core/ui/PageMacros]] [all[shadows+tiddlers]tag[$:/tags/Macro]!has[draft.of]]
+`<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="sheets.css">
+<title>Bjørnpaedia</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the map</a>
+`<$view tiddler="$:/wjerk/sheets/Ground" format="htmlwikified"/>`
+`<$view tiddler="WjerkFooter" format="htmlwikified"/>`
+</body>
+</html>
+`

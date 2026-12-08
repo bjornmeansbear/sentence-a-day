@@ -1,0 +1,35 @@
+created: 20261208010000000
+modified: 20261208010000000
+title: $:/wjerk/sheets/Ground
+type: text/vnd.tiddlywiki
+
+\whitespace trim
+<div class="sheets">
+<main class="sheet ground-sheet" id="main">
+<div class="page">
+<article>
+<p class="kicker">The whole map</p>
+<h1>Bjørnpaedia</h1>
+<div class="body">{{$:/SiteSubtitle}}</div>
+<section aria-labelledby="kinds-h">
+<h2 id="kinds-h">By kind</h2>
+<ul class="plain kinds">
+<$list filter="[list[$:/wjerk/sheets/kinds]] :filter[tag<currentTiddler>!is[system]!tag[private]!tag[hide]first[]]" variable="k">
+<li data-kind=<<k>>><$link to=<<k>>/><$text text=" "/><small><$text text={{{ [tag<k>!is[system]!tag[private]!tag[hide]count[]] }}}/><$text text=" pages"/></small></li>
+</$list>
+</ul>
+</section>
+</article>
+<aside>
+<section aria-labelledby="recent-h">
+<h2 id="recent-h">Recently changed</h2>
+<ul class="plain">
+<$list filter="[!is[system]!tag[private]!tag[hide]!prefix[.]!sort[modified]limit[15]]">
+<li><$link/></li>
+</$list>
+</ul>
+</section>
+</aside>
+</div>
+</main>
+</div>

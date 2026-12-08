@@ -1,0 +1,22 @@
+created: 20261208010000000
+modified: 20261208010000000
+tags: hide
+title: $:/wjerk/sheets/Swatches
+type: text/vnd.tiddlywiki
+
+<div class="sheets"><a class="edge ground" href="index.html"><b>Bjørnpaedia</b></a>
+<main class="sheet" id="main"><div class="page"><article>
+<p class="kicker">Test, not a page</p>
+<h1>Kind tints: four, or more?</h1>
+<p class="body">The four in use are step 2. Green and purple at step 2 sit too close to yellow and cornflower, so the two candidates are step 3: heavier, and blue links fail on them (about 4.1:1), so a link inside their notes would be ink, underlined.</p>
+<p class="body">Close kin: <a class="mark m-term" href="#">Adhocism</a>, and <a class="mark m-person" href="#">Stewart Brand</a>’s <a class="mark m-object" href="#">How Buildings Learn</a>. Julia Watson calls it <a class="mark m-quote" href="#">climate-resilient infrastructure</a>. A fifth kind, say a project, <a class="mark m-green" href="#">Chair-ness</a>, and a sixth, say a place, <a class="mark m-purple" href="#">Baltimore</a>, and a seventh, say an event, <a class="mark m-red" href="#">Design Week</a>. Your own pages stay plain, like <a href="#">Vernacular</a>.</p>
+<ul class="plain swatches">
+<li><span class="sw m-quote"></span>Quote, yellow-2. Ink 10.06</li>
+<li><span class="sw m-object"></span>Object, cornflower-2. Ink 9.81</li>
+<li><span class="sw m-person"></span>Person, orange-2. Ink 9.44</li>
+<li><span class="sw m-term"></span>Term, gray-2. Ink 10.04</li>
+<li><span class="sw m-green"></span>Candidate, green-3. Ink 7.71, 9.3 from the nearest</li>
+<li><span class="sw m-purple"></span>Candidate, purple-3. Ink 7.43, 9.4 from the nearest</li>
+<li><span class="sw m-red"></span>Candidate, red-3 (beside orange-2 above). Ink 7.15, 9.0 from the nearest</li>
+</ul>
+</article></div></main></div>
