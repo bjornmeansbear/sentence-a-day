@@ -1,0 +1,18 @@
+created: 20261208010000000
+modified: 20261208010000000
+tags: hide
+title: $:/wjerk/sheets/README
+type: text/vnd.tiddlywiki
+
+!! Sheets: a second static build, side by side with the current one
+
+A trial of the stacked-sheets design (Wjavelength RULES.md, "Layout: stacked sheets" and "Notes: marked by kind"). It builds into `output/sheets/` and touches nothing in the current static build.
+
+* `$:/wjerk/sheets/tiddler.html`: the page shell. Ground edge, kind edge, then the page as the top sheet.
+* `$:/wjerk/sheets/Page`: what goes on the top sheet: kind, title, text, neighbors, tags.
+* `$:/wjerk/sheets/index.html`: the ground sheet, the map of kinds.
+* `$:/wjerk/sheets/kinds`: which tags count as kinds.
+* `$:/wjerk/sheets/sheets.css`: the styles. Not tagged as a stylesheet, so the live wiki never loads it.
+* `scripts/sheets-post.py`: after the render, marks links by kind, draws each page's neighbor graph, strips template whitespace.
+
+Build: `bash sheets.sh` from the repo root (all pages), or `bash sheets.sh "[[Vernacular]] [[Adhocism]]"` for a few.

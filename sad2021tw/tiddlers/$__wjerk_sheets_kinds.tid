@@ -1,0 +1,7 @@
+created: 20261208010000000
+modified: 20261208010000000
+title: $:/wjerk/sheets/kinds
+type: text/vnd.tiddlywiki
+list: Definition Quote [[People Doing People Things]] [[Source Book]] [[Source Web]] Source Book Album Web Object [[Big Ideas]] Essays Project Principle
+
+The tags that make a kind sheet, in order of preference: a page tagged with two of them takes the first. Used by the sheets build (see $:/wjerk/sheets/README).

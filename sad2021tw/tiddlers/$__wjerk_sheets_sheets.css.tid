@@ -1,0 +1,141 @@
+created: 20261208010000000
+modified: 20261208010000000
+title: $:/wjerk/sheets/sheets.css
+type: text/plain
+
+/* Sheets: the stacked-sheets trial (Wjavelength RULES.md "Layout: stacked
+   sheets", "Notes: marked by kind"). Values are kit tokens, written out so
+   this file stands alone. Measured 2026-12-08:
+   - Edges darken as they go back. Light: kind edge at its step-2 tint,
+     ground edge gray-3 (ink 7.52:1). Dark: kind edge step 7 (brown-0 about
+     11.6:1), ground edge gray-6 (7.21:1).
+   - Inside a mark or note: main ink only (orange-2 holds links and muted
+     at 5.05-5.07). Never pink-5 as text on a fill (3.3-3.5).
+   - The underline says "link", not the fill (fill vs ground 1.4-1.6). */
+
+:root{
+  color-scheme:light dark;
+  --bg:#F8FAE7; --ink:#2D2826; --muted:rgb(83,83,72); --rule:#2D2826;
+  --link:#355188; --accent:rgb(197,57,101); --missing:rgb(150,41,70);
+  --edge-ground:rgb(187,187,176); --edge-plain:rgb(234,234,224);
+  --k-quote:rgb(221,218,147); --k-quote-ink:rgb(59,52,0);
+  --k-object:rgb(190,213,255); --k-object-ink:rgb(26,49,94);
+  --k-person:rgb(255,194,179); --k-person-ink:rgb(89,27,17);
+  --k-term:rgb(215,215,204); --k-term-ink:rgb(52,51,42);
+  --k-green:rgb(173,196,151); --k-purple:rgb(199,178,209); --k-red:rgb(253,155,152);
+  --font:system-ui,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:rgb(8,5,4); --ink:rgb(251,245,242); --muted:rgb(192,185,181); --rule:rgb(158,151,147);
+  --link:rgb(158,187,243); --accent:rgb(240,141,170); --missing:rgb(240,141,170);
+  --edge-ground:rgb(83,83,72); --edge-plain:rgb(23,23,15);
+  --k-quote:rgb(59,52,0); --k-quote-ink:rgb(221,218,147);
+  --k-object:rgb(26,49,94); --k-object-ink:rgb(190,213,255);
+  --k-person:rgb(89,27,17); --k-person-ink:rgb(255,194,179);
+  --k-term:rgb(52,51,42); --k-term-ink:rgb(215,215,204);
+  --k-green:rgb(39,57,17); --k-purple:rgb(60,43,68); --k-red:rgb(98,9,21);
+}}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.875rem var(--font);overflow-x:clip}
+a{color:var(--link);text-underline-offset:.15em}
+a.tc-tiddlylink-missing{color:var(--missing);text-decoration-style:dotted}
+:focus-visible{outline:.25rem solid var(--accent);outline-offset:.125rem}
+body>p{margin:0}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;z-index:3;background:var(--bg);padding:.5rem}
+img{max-width:100%;height:auto}
+
+/* The stack. HTML order is phone order: ground edge, kind edge, page. */
+.sheets{display:flex;flex-direction:column;min-height:100vh}
+.edge{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 1rem;
+  font-size:.875rem;line-height:1.125rem;color:var(--ink);text-decoration:none;
+  border-bottom:1px solid var(--rule);background:var(--edge-plain)}
+.edge.ground{background:var(--edge-ground)}
+.edge span{font-weight:400}
+.edge:hover b,.edge:focus-visible b{text-decoration:underline}
+.k-definition{background:var(--k-term)}
+.k-quote{background:var(--k-quote)}
+.k-people-doing-people-things{background:var(--k-person)}
+.k-source-book,.k-source-web,.k-book,.k-album,.k-web,.k-object,.k-source{background:var(--k-object)}
+.sheet{flex:1;padding:1.5rem 1rem 3rem;background:var(--bg);border-top:2px solid var(--rule)}
+@media (min-width:55rem){
+  .sheets{flex-direction:row}
+  .edge{writing-mode:vertical-rl;transform:rotate(180deg);width:3rem;min-height:0;
+    padding:1.5rem 0;justify-content:flex-end;border-bottom:0;border-left:1px solid var(--rule)}
+  .sheet{border-top:0;border-left:2px solid var(--rule);padding:3rem clamp(1.5rem,4vw,4rem) 4rem}
+  .page{display:grid;grid-template-columns:minmax(0,40rem) minmax(14rem,20rem);gap:3rem}
+}
+
+/* Rooms: a collection with a picked set from the kit (fixed colors, same in
+   dark mode). Its edge wears the set; so does its own list page. Text and
+   accent clear 5:1 on each ground (kit.css, picked sets). */
+.set-coal-lantern{--set-bg:rgb(85,77,74);--set-ink:rgb(225,238,219);--set-accent:rgb(221,218,147)}
+.set-slate-candle{--set-bg:rgb(64,58,56);--set-ink:rgb(225,238,219);--set-accent:rgb(195,191,113)}
+.set-butter-jam{--set-bg:rgb(255,247,222);--set-ink:rgb(5,4,17);--set-accent:rgb(142,42,47)}
+.set-kiln-spark{--set-bg:rgb(142,42,47);--set-ink:rgb(248,250,231);--set-accent:rgb(254,251,187)}
+.set-library-valentine{--set-bg:#3C3634;--set-ink:rgb(248,250,231);--set-accent:rgb(240,141,170)}
+.set-notepad-eraser{--set-bg:rgb(254,251,187);--set-ink:rgb(45,40,38);--set-accent:rgb(150,41,70)}
+.set-almanac-stamp{--set-bg:#C5C071;--set-ink:rgb(45,40,38);--set-accent:rgb(106,26,42)}
+.set-parade-confetti{--set-bg:rgb(150,41,70);--set-ink:rgb(248,250,231);--set-accent:rgb(254,251,187)}
+.set-seance-ink{--set-bg:#A38DA1;--set-ink:rgb(5,4,17);--set-accent:rgb(62,12,16)}
+.set-blackout-neon{--set-bg:rgb(8,5,4);--set-ink:rgb(251,245,242);--set-accent:rgb(240,141,170)}
+
+.edge.room{background:var(--set-bg);color:var(--set-ink)}
+.sheet[class*="set-"]{background:var(--set-bg);color:var(--set-ink)}
+.sheet[class*="set-"] a,.sheet[class*="set-"] h2,.sheet[class*="set-"] ul.plain li{color:var(--set-ink);border-color:var(--set-ink)}
+.sheet[class*="set-"] :focus-visible{outline-color:var(--set-accent)}
+.sheet[class*="set-"]{--ink:var(--set-ink);--rule:var(--set-ink);--bg:var(--set-bg);--link:var(--set-ink)}
+
+/* Type. One huge head per page (ASK ME: recommended option c). */
+.kicker{font-size:.8125rem;line-height:1.125rem;font-weight:600;margin:0 0 .75rem}
+h1{font-size:clamp(2.25rem,1.2rem + 4.5vw,4.5rem);line-height:1.05;margin:0 0 1.5rem;
+  font-weight:700;letter-spacing:-.02em;text-wrap:balance;overflow-wrap:break-word;hyphens:none}
+.spec{margin:-.75rem 0 1.5rem;font-size:1rem;line-height:1.5rem}
+.body p,.body li{max-width:65ch;hyphens:auto}
+.body p{margin:0 0 1.5rem}
+.body h1,.body h2,.body h3{font-size:1.375rem;line-height:1.875rem;margin:2.25rem 0 .75rem}
+.body blockquote{margin:0 0 1.5rem;padding-left:1rem;border-left:2px solid var(--rule)}
+.body pre{overflow-x:auto}
+h2{font-size:.875rem;line-height:1.125rem;font-weight:600;margin:0 0 .75rem;padding:.375rem 0;border-block:1px solid var(--rule)}
+section{margin:0 0 2.25rem}
+
+/* Marks: links to pages of a kind. The fill names the kind, the underline
+   says link, a hidden word says the kind to a screen reader. */
+.mark{color:var(--ink);padding:0 .125em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.mark.m-quote{background:var(--k-quote)}
+.mark.m-object{background:var(--k-object)}
+.mark.m-person{background:var(--k-person)}
+.mark.m-term{background:var(--k-term)}
+.mark.m-green{background:var(--k-green)}
+.mark.m-purple{background:var(--k-purple)}
+.mark.m-red{background:var(--k-red)}
+.sw{display:inline-block;width:3rem;height:1.5rem;vertical-align:middle;margin-right:.75rem;border:1px solid var(--rule)}
+.sw.m-quote{background:var(--k-quote)}.sw.m-object{background:var(--k-object)}.sw.m-person{background:var(--k-person)}
+.sw.m-term{background:var(--k-term)}.sw.m-green{background:var(--k-green)}.sw.m-purple{background:var(--k-purple)}.sw.m-red{background:var(--k-red)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Lists, neighbors, graph */
+ul.plain{list-style:none;margin:0;padding:0;font-size:1rem;line-height:1.5rem}
+ul.plain li{padding:.375rem 0;border-bottom:1px solid var(--rule)}
+ul.plain small{font-size:.8125rem}
+ul.cols{columns:14rem}
+ul.cols li{break-inside:avoid}
+.kinds li[data-kind]{padding-left:.5rem;border-left:.75rem solid var(--edge-plain)}
+.kinds li[data-kind="Definition"]{border-left-color:var(--k-term)}
+.kinds li[data-kind="Quote"]{border-left-color:var(--k-quote)}
+.kinds li[data-kind="People Doing People Things"]{border-left-color:var(--k-person)}
+.kinds li[data-kind="Source Book"],.kinds li[data-kind="Source Web"],.kinds li[data-kind="Book"],.kinds li[data-kind="Web"],.kinds li[data-kind="Album"],.kinds li[data-kind="Object"],.kinds li[data-kind="Source"]{border-left-color:var(--k-object)}
+.graph svg{display:block;width:100%;height:auto;margin:0 0 .75rem}
+.graph line{stroke:var(--rule);stroke-width:1}
+.graph circle{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
+.graph circle.me{fill:var(--ink)}
+.graph text{fill:var(--ink);font:12px var(--font)}
+.graph a:focus-visible circle{stroke:var(--accent);stroke-width:3}
+
+/* Footer from WjerkFooter */
+.wjerk-footer{display:grid;gap:1.5rem;padding:2.25rem 1rem;border-top:2px solid var(--rule);font-size:.875rem;line-height:1.5rem}
+.wjerk-footer ul{list-style:none;margin:0;padding:0}
+@media (min-width:55rem){.wjerk-footer{grid-template-columns:repeat(3,minmax(0,1fr));padding:3rem 4rem}}
+@media (prefers-contrast:more){:root{--muted:var(--ink)}}
