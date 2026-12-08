@@ -1,0 +1,16 @@
+created: 20261208003500000
+modified: 20261208003500000
+tags: Principle
+title: Measure against an anonymous benchmark
+type: text/vnd.tiddlywiki
+
+Before calling a design done, set it beside the plain, ordinary, often anonymous thing that already does the job. If yours isn't better, stop.
+
+!! Voices
+
+[[Jasper Morrison]] measures his own designs against an ordinary drinking glass. Source: [[Super Normal (essay)]] (2006).
+
+!! In practice
+
+* A book against a cheap paperback.
+* A web page against a plain text file.
