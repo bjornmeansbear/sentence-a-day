@@ -82,9 +82,28 @@ img{max-width:100%;height:auto}
 .set-blackout-neon{--set-bg:rgb(8,5,4);--set-ink:rgb(251,245,242);--set-accent:rgb(240,141,170)}
 
 .edge.room{background:var(--set-bg);color:var(--set-ink)}
-/* A room's own page: the room color is the desk, the card stays paper. */
+/* Inside a room the room color is the desk. A note is a card laid on it;
+   the room's own list is a page that fills the desk. Both stay paper. */
 .sheet[class*="set-"]{background:var(--set-bg)}
-.sheet[class*="set-"] > .card{border-color:var(--set-ink)}
+/* Outside a room, the kind's tint is the desk. */
+.sheet.k-definition{background:var(--k-term)} .sheet.k-quote{background:var(--k-quote)}
+.sheet.k-people-doing-people-things{background:var(--k-person)}
+.sheet.k-source-book,.sheet.k-source-web,.sheet.k-source,.sheet.k-book,.sheet.k-web,.sheet.k-object{background:var(--k-object)}
+.sheet.k-principle{background:var(--k-green)} .sheet.k-album{background:var(--k-red)}
+
+/* Page: a list of many notes (a room, a kind, any tag with 12+ notes).
+   Full width, links in columns, one per line, no separators. */
+.card.page{max-width:none}
+.page > .tagged{padding:1.5rem 1rem 2.25rem}
+.page .card-cols:has(.body:empty):not(:has(.card-side)){display:none}
+/* On a kind's own page every link is that kind: drop the repeated mark. */
+.sheet.k-definition .page .m-term,.sheet.k-quote .page .m-quote,.sheet.k-people-doing-people-things .page .m-person,
+.sheet[class*="k-source"] .page .m-object,.sheet.k-principle .page .m-principle,.sheet.k-album .page .m-album{background:none}
+.page > .tagged h2{margin:0 0 .75rem;font-size:.875rem}
+.page > .tagged ul.links{columns:15rem;column-gap:2.25rem;column-rule:1px solid var(--rule)}
+.page > .tagged ul.links li{display:block;break-inside:avoid;padding:.1875rem 0}
+.page > .tagged ul.links li::after{content:none}
+@media (min-width:40rem){.page > .tagged{padding-left:2.625rem;padding-right:2.625rem}}
 
 /* Top strip: always there, slim. Wjerk. goes home to the studio; search on
    the right. Not the main nav any more: the edges are. */
@@ -99,7 +118,8 @@ img{max-width:100%;height:auto}
 .topsearch input{flex:1;min-width:0;min-height:2.25rem;font:inherit;font-size:1rem;padding:0 .5rem;border:1px solid var(--bg);background:var(--bg);color:var(--ink);border-radius:0}
 .topsearch button{min-height:2.25rem;font:inherit;padding:0 .75rem;border:1px solid var(--bg);background:transparent;color:var(--bg);border-radius:0;cursor:pointer}
 .topbar :focus-visible{outline-color:var(--accent)}
-@media (min-width:55rem){.edge{position:sticky;top:2.75rem;height:calc(100vh - 2.75rem)}}
+/* Edges run the full height of the desk, like drawer sides. */
+@media (min-width:55rem){.edge{align-self:stretch;justify-content:flex-end}}
 
 /* The card: the old tiddler card, kept. An ink rule, square corners, the
    darker paper (#ECE9C7, white-4) for bands: field keys, Inbound, Outbound.
