@@ -6,7 +6,7 @@ type: text/vnd.tiddlywiki
 \whitespace trim
 <div class="sheets">
 <main class="sheet ground-sheet" id="main">
-<article class="card">
+<article class="card page">
 <header class="card-head">
 <h1>Bjørnpaedia</h1>
 <p class="date"><$text text={{{ [!is[system]!tag[private]!tag[hide]!prefix[.]count[]] }}}/><$text text=" pages, last changed "/><$list filter="[!is[system]!tag[private]!tag[hide]!prefix[.]!sort[modified]first[]]"><$view field="modified" format="date" template="DDth MMM YYYY"/></$list></p>

@@ -47,24 +47,29 @@ body>p{margin:0}
 .skip:focus{left:1rem;top:1rem;z-index:3;background:var(--bg);padding:.5rem}
 img{max-width:100%;height:auto}
 
-/* The stack. HTML order is phone order: ground edge, kind edge, page. */
-.sheets{display:flex;flex-direction:column;min-height:calc(100vh - 2.75rem)}
-.edge{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 1rem;
-  font-size:.875rem;line-height:1.125rem;color:var(--ink);text-decoration:none;
-  border-bottom:1px solid var(--rule);background:var(--edge-plain)}
-.edge.ground{background:var(--edge-ground)}
-.edge span{font-weight:400}
+/* The stack: real sheets of paper, one on top of the next. Every sheet
+   runs the full height; each one sits a step lower and a step in, so the
+   sheets behind show their top line and their left edge. No shadow: an ink
+   rule is the edge. HTML order is reading order: ground, room or kind, page. */
+.sheets{display:grid;grid-template:1fr / 1fr;min-height:calc(100vh - 2.75rem);--dy:3rem;--dx:.5rem}
+.sheets > *{grid-area:1 / 1;min-width:0}
+.sheets > :nth-child(2){margin:var(--dy) 0 0 var(--dx)}
+.sheets > :nth-child(3){margin:calc(var(--dy) * 2) 0 0 calc(var(--dx) * 2)}
+.edge{display:flex;align-items:baseline;gap:.5rem;height:auto;padding:.875rem 1rem;align-self:stretch;
+  font-size:1rem;line-height:1.25rem;color:var(--ink);text-decoration:none;
+  border-top:1px solid var(--rule);border-left:1px solid var(--rule);background:var(--edge-plain)}
+.edge.ground{background:var(--edge-ground);border-top:0;border-left:0}
+.edge span{font-weight:400;font-size:.875rem}
 .edge:hover b,.edge:focus-visible b{text-decoration:underline}
 .k-definition{background:var(--k-term)}
 .k-quote{background:var(--k-quote)}
 .k-people-doing-people-things{background:var(--k-person)}
 .k-source-book,.k-source-web,.k-book,.k-album,.k-web,.k-object,.k-source{background:var(--k-object)}
-.sheet{flex:1;padding:1.5rem 1rem 3rem;background:var(--bg);border-top:2px solid var(--rule)}
+.sheet{padding:1.5rem 1rem 3rem;background:var(--bg);border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
 @media (min-width:55rem){
-  .sheets{flex-direction:row}
-  .edge{writing-mode:vertical-rl;transform:rotate(180deg);width:3rem;min-height:0;
-    padding:1.5rem 0;justify-content:flex-end;border-bottom:0;border-left:1px solid var(--rule)}
-  .sheet{border-top:0;border-left:2px solid var(--rule);padding:3rem clamp(1.5rem,4vw,4rem) 4rem}
+  .sheets{--dy:3.25rem;--dx:clamp(2.5rem,5vw,5rem)}
+  .edge{padding:1rem 1.25rem}
+  .sheet{padding:2.5rem clamp(1.5rem,4vw,4rem) 4rem}
 }
 
 /* Rooms: a collection with a picked set from the kit (fixed colors, same in
@@ -85,6 +90,10 @@ img{max-width:100%;height:auto}
 /* Inside a room the room color is the desk. A note is a card laid on it;
    the room's own list is a page with no card, written on the desk. */
 .sheet[class*="set-"]{background:var(--set-bg)}
+.sheet:has(> .card:not(.page)){background:var(--bg)}
+.sheet > .card:not(.page){border:0;background:none}
+.sheet > .card:not(.page) .card-head,.sheet > .card:not(.page) .card-main{padding-left:0;padding-right:0}
+.sheet > .card:not(.page) .card-head{padding-top:0}
 /* Outside a room, the kind's tint is the desk. */
 .sheet.k-definition{background:var(--k-term)} .sheet.k-quote{background:var(--k-quote)}
 .sheet.k-people-doing-people-things{background:var(--k-person)}
@@ -118,8 +127,7 @@ img{max-width:100%;height:auto}
 .topsearch input{flex:1;min-width:0;min-height:2.25rem;font:inherit;font-size:1rem;padding:0 .5rem;border:1px solid var(--bg);background:var(--bg);color:var(--ink);border-radius:0}
 .topsearch button{min-height:2.25rem;font:inherit;padding:0 .75rem;border:1px solid var(--bg);background:transparent;color:var(--bg);border-radius:0;cursor:pointer}
 .topbar :focus-visible{outline-color:var(--accent)}
-/* Edges run the full height of the desk, like drawer sides. */
-@media (min-width:55rem){.edge{align-self:stretch;justify-content:flex-end}}
+
 
 /* The card: the old tiddler card, kept. An ink rule, square corners, the
    darker paper (#ECE9C7, white-4) for bands: field keys, Inbound, Outbound.
@@ -237,3 +245,4 @@ ul.cols li{break-inside:avoid}
 @media (min-width:62rem){.page .card-side{padding-left:1.5rem}}
 .page .card-side h2,.page .card-side ul.links,.page .card-side .graph{padding-left:0;padding-right:0}
 .page .fields dt{padding-left:0}
+.sheet.ground-sheet{background:var(--edge-ground);border:0}
