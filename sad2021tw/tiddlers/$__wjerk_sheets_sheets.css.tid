@@ -83,7 +83,7 @@ img{max-width:100%;height:auto}
 
 .edge.room{background:var(--set-bg);color:var(--set-ink)}
 /* Inside a room the room color is the desk. A note is a card laid on it;
-   the room's own list is a page that fills the desk. Both stay paper. */
+   the room's own list is a page with no card, written on the desk. */
 .sheet[class*="set-"]{background:var(--set-bg)}
 /* Outside a room, the kind's tint is the desk. */
 .sheet.k-definition{background:var(--k-term)} .sheet.k-quote{background:var(--k-quote)}
@@ -218,3 +218,22 @@ ul.cols li{break-inside:avoid}
 .wjerk-footer ul{list-style:none;margin:0;padding:0}
 @media (min-width:55rem){.wjerk-footer{grid-template-columns:repeat(3,minmax(0,1fr));padding:3rem 4rem}}
 @media (prefers-contrast:more){:root{--muted:var(--ink)}}
+
+/* A page has no card: its list sits right on the desk, in the desk's own
+   text color (picked-set text clears 5:1 on its ground; outside a room,
+   ink on the kind tint). Marks keep their fills, so they read as chips. */
+.card.page{--pg:var(--set-ink,var(--ink));background:none;border:0;color:var(--pg)}
+.page a:not(.mark):not(.tag){color:var(--pg)}
+.page ul.links li:not(:last-child)::after{color:var(--pg)}
+.page .card-head,.page .card-main,.page > .tagged{padding-left:0;padding-right:0}
+.page .fields,.page .fields div,.page .card-side,.page .card-side h2,.page > .tagged h2,
+.page .card-cols,.page .card-head{border-color:var(--pg)}
+.page .fields dt,.page .card-side h2{background:none;color:var(--pg)}
+.page > .tagged h2{border-top:1px solid var(--pg);border-bottom:1px solid var(--pg);padding:.375rem 0}
+.page > .tagged ul.links{column-rule-color:var(--pg)}
+.page .graph line{stroke:var(--pg)} .page .graph text{fill:var(--pg)}
+.page .graph circle.me{fill:var(--pg);stroke:var(--pg)}
+.page .card-side{padding-left:0}
+@media (min-width:62rem){.page .card-side{padding-left:1.5rem}}
+.page .card-side h2,.page .card-side ul.links,.page .card-side .graph{padding-left:0;padding-right:0}
+.page .fields dt{padding-left:0}
