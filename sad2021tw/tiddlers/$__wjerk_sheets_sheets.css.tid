@@ -153,7 +153,7 @@ ul.cols li{break-inside:avoid}
 .kinds li[data-kind="Quote"]{border-left-color:var(--k-quote)}
 .kinds li[data-kind="People Doing People Things"]{border-left-color:var(--k-person)}
 .kinds li[data-kind="Source Book"],.kinds li[data-kind="Source Web"],.kinds li[data-kind="Book"],.kinds li[data-kind="Web"],.kinds li[data-kind="Album"],.kinds li[data-kind="Object"],.kinds li[data-kind="Source"]{border-left-color:var(--k-object)}
-.graph svg{display:block;width:100%;height:auto;margin:0 0 .75rem}
+.graph svg{display:block;width:100%;max-width:22rem;height:auto;margin:0 0 .75rem}
 .graph line{stroke:var(--rule);stroke-width:1}
 .graph circle{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
 .graph circle.me{fill:var(--ink)}
