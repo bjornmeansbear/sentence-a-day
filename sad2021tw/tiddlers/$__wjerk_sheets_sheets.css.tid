@@ -68,6 +68,32 @@ img{max-width:100%;height:auto}
   .page{display:grid;grid-template-columns:minmax(0,40rem) minmax(14rem,20rem);gap:3rem}
 }
 
+/* The site drawer: the sheet at the far right, what the site offers
+   (search, Wjerk links, about). Mirror of the edges, which say where you
+   are. Under 55rem it is a Menu row at the top instead, a <details> that
+   opens without script; the copy at the right is hidden there, so it is
+   never read twice. */
+.menu{border-bottom:1px solid var(--rule);background:var(--edge-plain);font-size:.875rem;line-height:1.125rem}
+.menu summary{min-height:2.75rem;display:flex;align-items:center;padding:0 1rem;font-weight:700;cursor:pointer}
+.menu summary::after{content:"+";margin-left:auto;font-weight:400}
+.menu[open] summary::after{content:"−"}
+.menu summary::-webkit-details-marker{display:none}
+.menu-body{padding:.75rem 1rem 1.5rem}
+.drawer{display:none}
+.drawer h2,.menu h2{margin-top:1.5rem}
+.drawer-blurb{font-size:.875rem;line-height:1.5rem;margin:0 0 .75rem}
+.drawer-search label{display:block;font-size:.875rem;font-weight:600;margin:0 0 .375rem}
+.drawer-search .row{display:flex;gap:.375rem}
+.drawer-search input{flex:1;min-height:2.75rem;font:inherit;font-size:1rem;padding:0 .5rem;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:0}
+.drawer-search button{min-height:2.75rem;font:inherit;font-size:.875rem;padding:0 .75rem;border:1px solid var(--rule);background:var(--ink);color:var(--bg);border-radius:0;cursor:pointer}
+@media (min-width:55rem){
+  .menu{display:none}
+  .drawer{display:block;width:17rem;flex:none;padding:3rem 1.5rem;background:var(--edge-plain);border-left:1px solid var(--rule);font-size:1rem}
+}
+@media (min-width:55rem) and (max-width:80rem){
+  .page{grid-template-columns:minmax(0,1fr)}
+}
+
 /* Rooms: a collection with a picked set from the kit (fixed colors, same in
    dark mode). Its edge wears the set; so does its own list page. Text and
    accent clear 5:1 on each ground (kit.css, picked sets). */
