@@ -1,8 +1,20 @@
 created: 20210216023926669
-modified: 20210619020557803
-tags: 
+modified: 20261208003500000
+tags: [[People Doing People Things]]
 title: Jasper Morrison
 tmap.id: 2cf0bd44-5ced-49bc-bed9-6c13b9510f8d
 type: text/vnd.tiddlywiki
 
-[[peopleDoingPeopleThings]]
+British product designer, born 1959. Works from London, Paris and Tokyo. Makes ordinary things well: chairs, bottles, door handles, kitchen tools. With [[Naoto Fukasawa]] he put together [[Super Normal]] (2006).
+
+!! Principles he feeds
+
+<<list-links filter:"[all[current]backlinks[]tag[Principle]]">>
+
+Also: [[Utilism]].
+
+!! Writing
+
+<<list-links filter:"[all[tiddlers]contains:author[Jasper Morrison]sort[year]]">>
+
+Read and cite. The essays are his, not open-licensed.
