@@ -11,6 +11,7 @@ type: text/vnd.tiddlywiki
 \function sheet.ispage() [all[current]] :filter[[$:/wjerk/sheets/rooms]has:index<currentTiddler>] [all[current]] :filter[list[$:/wjerk/sheets/kinds]match<currentTiddler>] [all[current]tagging[]!is[system]!tag[private]!tag[hide]count[]compare:number:gteq[12]then<currentTiddler>] +[first[]]
 \function sheet.kdesk() [all[current]] :filter[list[$:/wjerk/sheets/kinds]match<currentTiddler>] [sheet.kind[]] +[first[]]
 \function sheet.deskclass() [[$:/wjerk/sheets/rooms]getindex<sheet.desk>addprefix[set-]] ~[sheet.kdesk[]slugify[]addprefix[k-]]
+\function sheet.home() [sheet.room[]] ~[sheet.kind[]]
 \function sheet.out() [all[current]links[]!is[system]!is[missing]!tag[private]!tag[hide]!prefix[.]]
 \procedure sheet.tagged()
 <$list filter="[all[current]tagging[]!is[system]!tag[private]!tag[hide]!prefix[.]first[]]" variable="_">
@@ -78,4 +79,14 @@ type: text/vnd.tiddlywiki
 <%if [sheet.ispage[]] %><<sheet.tagged>><%endif%>
 </article>
 </main>
+<%if [all[current]] -[sheet.ispage[]] +[sheet.home[]] %>
+<$let home={{{ [sheet.home[]] }}}>
+<aside class={{{ [[back]] [[$:/wjerk/sheets/rooms]getindex<home>addprefix[set-]] ~[<home>slugify[]addprefix[k-]] +[join[ ]] }}} aria-label={{{ [[More in ]addsuffix<home>] }}}>
+<h2><$link to=<<home>>><$text text={{{ [[More in ]addsuffix<home>] }}}/></$link></h2>
+<ul class="links">
+<$list filter="[tag<home>!is[system]!tag[private]!tag[hide]!prefix[.]sort[title]first[60]]"><li><$link/></li></$list>
+</ul>
+</aside>
+</$let>
+<%endif%>
 </div>
