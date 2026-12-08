@@ -134,9 +134,10 @@ section{margin:0 0 2.25rem}
 .mark.m-object{background:var(--k-object)}
 .mark.m-person{background:var(--k-person)}
 .mark.m-term{background:var(--k-term)}
-.mark.m-green{background:var(--k-green)}
-.mark.m-purple{background:var(--k-purple)}
-.mark.m-red{background:var(--k-red)}
+.mark.m-green,.mark.m-principle{background:var(--k-green)}
+.mark.m-purple,.mark.m-question{background:var(--k-purple)}
+.mark.m-red,.mark.m-album{background:var(--k-red)}
+/* Step-3 fills: links on them stay ink (blue is about 4.1:1 there). */
 .sw{display:inline-block;width:3rem;height:1.5rem;vertical-align:middle;margin-right:.75rem;border:1px solid var(--rule)}
 .sw.m-quote{background:var(--k-quote)}.sw.m-object{background:var(--k-object)}.sw.m-person{background:var(--k-person)}
 .sw.m-term{background:var(--k-term)}.sw.m-green{background:var(--k-green)}.sw.m-purple{background:var(--k-purple)}.sw.m-red{background:var(--k-red)}
