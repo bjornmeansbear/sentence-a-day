@@ -9,57 +9,65 @@ type: text/vnd.tiddlywiki
 \function sheet.in() [all[current]backlinks[]!is[system]!tag[private]!tag[hide]!prefix[.]]
 \function sheet.out() [all[current]links[]!is[system]!is[missing]!tag[private]!tag[hide]!prefix[.]]
 <div class="sheets">
-<details class="menu"><summary>Menu</summary><div class="menu-body"><$set name="pfx" value="menu"><$transclude tiddler="$:/wjerk/sheets/Drawer" mode="block"/></$set></div></details>
-<a class="edge ground" href="index.html"><b>Bjørnpaedia</b><$text text=" "/><span><$text text={{{ [!is[system]!tag[private]!tag[hide]!prefix[.]count[]] }}}/><$text text=" pages"/></span></a>
+<a class="edge ground" href="index.html"><b>All pages</b><$text text=" "/><span><$text text={{{ [!is[system]!tag[private]!tag[hide]!prefix[.]count[]] }}}/><$text text=" pages"/></span></a>
 <$list filter="[sheet.room[]]" variable="room" emptyMessage="""<$list filter="[sheet.kind[]]" variable="kind"><$link to=<<kind>> class={{{ [<kind>slugify[]addprefix[edge kind k-]] }}}><b><$text text=<<kind>>/></b><$text text=" "/><span><$text text={{{ [tag<kind>!is[system]!tag[private]!tag[hide]count[]] }}}/><$text text=" pages"/></span></$link></$list>""">
 <$link to=<<room>> class={{{ [[$:/wjerk/sheets/rooms]getindex<room>addprefix[edge room set-]] }}}><b><$text text=<<room>>/></b><$text text=" "/><span><$text text={{{ [tag<room>!is[system]!tag[private]!tag[hide]count[]] }}}/><$text text=" pages"/></span></$link>
 </$list>
 <main class={{{ [[sheet]] [[$:/wjerk/sheets/rooms]getindex{!!title}addprefix[set-]] +[join[ ]] }}} id="main">
-<div class="page">
-<article>
-<p class="kicker"><$list filter="[[$:/wjerk/sheets/rooms]has:index{!!title}then[Collection]] [list[$:/wjerk/sheets/kinds]match{!!title}then[Kind]] [sheet.room[]] [sheet.kind[]] +[first[]]" variable="kind" emptyMessage="Note"><$text text=<<kind>>/></$list></p>
+<article class="card">
+<header class="card-head">
 <h1><$view field="caption"><$view field="title"/></$view></h1>
-<$list filter="[all[current]has[author]] [all[current]has[year]] +[first[]]" variable="_">
-<p class="spec"><$list filter="[all[current]get[author]]" variable="a"><$text text=<<a>>/></$list><$list filter="[all[current]get[year]]" variable="y">, <$text text=<<y>>/></$list><$list filter="[all[current]get[publisher]]" variable="p">. <$text text=<<p>>/></$list></p>
+<p class="date"><$view field="modified" format="date" template="DDth MMM YYYY"/></p>
+<$list filter="[all[current]tags[]!is[system]!match[hide]!match[private]first[]]" variable="_">
+<ul class="tags" aria-label="Tags">
+<$list filter="[all[current]tags[]!is[system]!match[hide]!match[private]]" variable="t">
+<li><$link to=<<t>> class={{{ [[tag]] [[$:/wjerk/sheets/marks]getindex<t>addprefix[t-]] [[$:/wjerk/sheets/rooms]getindex<t>addprefix[set-]] +[join[ ]] }}}><$text text=<<t>>/></$link></li>
 </$list>
+</ul>
+</$list>
+</header>
+<$list filter="[list[MetaInfoFields]] :filter[<..currentTiddler>has<currentTiddler>] -coverurl -city -state -location +[first[]]" variable="_">
+<dl class="fields">
+<$list filter="[list[MetaInfoFields]] :filter[<..currentTiddler>has<currentTiddler>] -coverurl -city -state -location" variable="field">
+<div><dt><$text text={{{ [[MetaInfoFields]getindex<field>else<field>] }}}/></dt><dd><$transclude field=<<field>> mode="inline"/></dd></div>
+</$list>
+</dl>
+</$list>
+<div class="card-cols">
+<div class="card-main">
 <div class="body">
 <$transclude mode="block"/>
 </div>
 <$list filter="[all[current]tagging[]!is[system]!tag[private]!tag[hide]!prefix[.]first[]]" variable="_">
 <section class="tagged" aria-labelledby="tagged-h">
 <h2 id="tagged-h">Tagged<$text text=" "/><$text text={{!!title}}/></h2>
-<ul class="plain cols">
+<ul class="links">
 <$list filter="[all[current]tagging[]!is[system]!tag[private]!tag[hide]!prefix[.]sort[title]]">
 <li><$link/></li>
 </$list>
 </ul>
 </section>
 </$list>
-</article>
-<aside>
+</div>
 <$list filter="[sheet.in[]] [sheet.out[]] +[first[]]" variable="_">
-<section class="neighbors" aria-labelledby="nb-h">
-<h2 id="nb-h">Neighbors</h2>
+<aside class="card-side neighbors" aria-label="Links">
 <div class="graph" data-title={{!!title}}></div>
-<ul class="plain">
+<ul hidden class="plain graph-source">
 <$list filter="[sheet.in[]] [sheet.out[]] +[sort[title]]" variable="n">
-<li data-kind={{{ [list[$:/wjerk/sheets/kinds]] :filter[<n>tags[]match<currentTiddler>] +[first[]] }}}><$link to=<<n>>/><$text text=" "/><small><$list filter="[sheet.in[]match<n>]" variable="_" emptyMessage="links out"><$list filter="[sheet.out[]match<n>]" variable="_" emptyMessage="links here">both ways</$list></$list></small></li>
+<li><$link to=<<n>>/><$text text=" "/><small><$list filter="[sheet.in[]match<n>]" variable="_" emptyMessage="links out"><$list filter="[sheet.out[]match<n>]" variable="_" emptyMessage="links here">both ways</$list></$list></small></li>
 </$list>
 </ul>
-</section>
+<$list filter="[sheet.in[]first[]]" variable="_">
+<h2>Inbound</h2>
+<ul class="links"><$list filter="[sheet.in[]sort[title]]"><li><$link/></li></$list></ul>
 </$list>
-<$list filter="[all[current]tags[]!is[system]!match[hide]!match[private]first[]]" variable="_">
-<section aria-labelledby="tags-h">
-<h2 id="tags-h">Tags</h2>
-<ul class="plain">
-<$list filter="[all[current]tags[]!is[system]!match[hide]!match[private]]" variable="t">
-<li><$link to=<<t>>/></li>
-</$list>
-</ul>
-</section>
+<$list filter="[sheet.out[]first[]]" variable="_">
+<h2>Outbound</h2>
+<ul class="links"><$list filter="[sheet.out[]sort[title]]"><li><$link/></li></$list></ul>
 </$list>
 </aside>
+</$list>
 </div>
+</article>
 </main>
-<aside class="drawer" aria-label="Site"><$set name="pfx" value="drawer"><$transclude tiddler="$:/wjerk/sheets/Drawer" mode="block"/></$set></aside>
 </div>

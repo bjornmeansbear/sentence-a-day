@@ -17,7 +17,7 @@ type: text/plain
   color-scheme:light dark;
   --bg:#F8FAE7; --ink:#2D2826; --muted:rgb(83,83,72); --rule:#2D2826;
   --link:#355188; --accent:rgb(197,57,101); --missing:rgb(150,41,70);
-  --edge-ground:rgb(187,187,176); --edge-plain:rgb(234,234,224);
+  --edge-ground:rgb(187,187,176); --edge-plain:rgb(234,234,224); --paper-2:#ECE9C7; --tag:#34332A; --tag-ink:#F8FAE7;
   --k-quote:rgb(221,218,147); --k-quote-ink:rgb(59,52,0);
   --k-object:rgb(190,213,255); --k-object-ink:rgb(26,49,94);
   --k-person:rgb(255,194,179); --k-person-ink:rgb(89,27,17);
@@ -28,7 +28,7 @@ type: text/plain
 @media (prefers-color-scheme:dark){:root{
   --bg:rgb(8,5,4); --ink:rgb(251,245,242); --muted:rgb(192,185,181); --rule:rgb(158,151,147);
   --link:rgb(158,187,243); --accent:rgb(240,141,170); --missing:rgb(240,141,170);
-  --edge-ground:rgb(83,83,72); --edge-plain:rgb(23,23,15);
+  --edge-ground:rgb(83,83,72); --edge-plain:rgb(23,23,15); --paper-2:rgb(25,21,19); --tag:rgb(215,215,204); --tag-ink:rgb(8,5,4);
   --k-quote:rgb(59,52,0); --k-quote-ink:rgb(221,218,147);
   --k-object:rgb(26,49,94); --k-object-ink:rgb(190,213,255);
   --k-person:rgb(89,27,17); --k-person-ink:rgb(255,194,179);
@@ -48,7 +48,7 @@ body>p{margin:0}
 img{max-width:100%;height:auto}
 
 /* The stack. HTML order is phone order: ground edge, kind edge, page. */
-.sheets{display:flex;flex-direction:column;min-height:100vh}
+.sheets{display:flex;flex-direction:column;min-height:calc(100vh - 2.75rem)}
 .edge{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 1rem;
   font-size:.875rem;line-height:1.125rem;color:var(--ink);text-decoration:none;
   border-bottom:1px solid var(--rule);background:var(--edge-plain)}
@@ -65,33 +65,6 @@ img{max-width:100%;height:auto}
   .edge{writing-mode:vertical-rl;transform:rotate(180deg);width:3rem;min-height:0;
     padding:1.5rem 0;justify-content:flex-end;border-bottom:0;border-left:1px solid var(--rule)}
   .sheet{border-top:0;border-left:2px solid var(--rule);padding:3rem clamp(1.5rem,4vw,4rem) 4rem}
-  .page{display:grid;grid-template-columns:minmax(0,40rem) minmax(14rem,20rem);gap:3rem}
-}
-
-/* The site drawer: the sheet at the far right, what the site offers
-   (search, Wjerk links, about). Mirror of the edges, which say where you
-   are. Under 55rem it is a Menu row at the top instead, a <details> that
-   opens without script; the copy at the right is hidden there, so it is
-   never read twice. */
-.menu{border-bottom:1px solid var(--rule);background:var(--edge-plain);font-size:.875rem;line-height:1.125rem}
-.menu summary{min-height:2.75rem;display:flex;align-items:center;padding:0 1rem;font-weight:700;cursor:pointer}
-.menu summary::after{content:"+";margin-left:auto;font-weight:400}
-.menu[open] summary::after{content:"−"}
-.menu summary::-webkit-details-marker{display:none}
-.menu-body{padding:.75rem 1rem 1.5rem}
-.drawer{display:none}
-.drawer h2,.menu h2{margin-top:1.5rem}
-.drawer-blurb{font-size:.875rem;line-height:1.5rem;margin:0 0 .75rem}
-.drawer-search label{display:block;font-size:.875rem;font-weight:600;margin:0 0 .375rem}
-.drawer-search .row{display:flex;gap:.375rem}
-.drawer-search input{flex:1;min-height:2.75rem;font:inherit;font-size:1rem;padding:0 .5rem;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:0}
-.drawer-search button{min-height:2.75rem;font:inherit;font-size:.875rem;padding:0 .75rem;border:1px solid var(--rule);background:var(--ink);color:var(--bg);border-radius:0;cursor:pointer}
-@media (min-width:55rem){
-  .menu{display:none}
-  .drawer{display:block;width:17rem;flex:none;padding:3rem 1.5rem;background:var(--edge-plain);border-left:1px solid var(--rule);font-size:1rem}
-}
-@media (min-width:55rem) and (max-width:80rem){
-  .page{grid-template-columns:minmax(0,1fr)}
 }
 
 /* Rooms: a collection with a picked set from the kit (fixed colors, same in
@@ -113,6 +86,60 @@ img{max-width:100%;height:auto}
 .sheet[class*="set-"] a,.sheet[class*="set-"] h2,.sheet[class*="set-"] ul.plain li{color:var(--set-ink);border-color:var(--set-ink)}
 .sheet[class*="set-"] :focus-visible{outline-color:var(--set-accent)}
 .sheet[class*="set-"]{--ink:var(--set-ink);--rule:var(--set-ink);--bg:var(--set-bg);--link:var(--set-ink)}
+
+/* Top strip: always there, slim. Wjerk. goes home to the studio; search on
+   the right. Not the main nav any more: the edges are. */
+.topbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:1rem;min-height:2.75rem;
+  padding:.25rem .5rem .25rem 1rem;background:var(--ink);color:var(--bg);font-size:.875rem;line-height:1.125rem}
+.topbar a{color:var(--bg);text-decoration:none;min-height:2.75rem;display:flex;align-items:center}
+.topbar a:hover{text-decoration:underline}
+.topbar .brand{flex:none;font-size:1.375rem;line-height:1.875rem;font-weight:800;letter-spacing:-.01em}
+.topbar .wjerk{font-size:.8125rem}
+@media (max-width:30rem){.topbar .wjerk{display:none}}
+.topsearch{margin-left:auto;display:flex;gap:.25rem;flex:0 1 22rem;min-width:9rem}
+.topsearch input{flex:1;min-width:0;min-height:2.25rem;font:inherit;font-size:1rem;padding:0 .5rem;border:1px solid var(--bg);background:var(--bg);color:var(--ink);border-radius:0}
+.topsearch button{min-height:2.25rem;font:inherit;padding:0 .75rem;border:1px solid var(--bg);background:transparent;color:var(--bg);border-radius:0;cursor:pointer}
+.topbar :focus-visible{outline-color:var(--accent)}
+@media (min-width:55rem){.edge{position:sticky;top:2.75rem;height:calc(100vh - 2.75rem)}}
+
+/* The card: the old tiddler card, kept. An ink rule, square corners, the
+   darker paper (#ECE9C7, white-4) for bands: field keys, Inbound, Outbound.
+   On wide screens the links column sits inside the card on the right. */
+.card{background:var(--bg);border:1px solid var(--rule);max-width:64rem}
+.card-head{padding:1.5rem 1rem 1.125rem}
+.card-head h1{margin-bottom:.375rem}
+.date{font-size:.875rem;line-height:1.5rem;margin:0 0 .75rem}
+.fields{margin:0;border-top:1px solid var(--rule);font-size:1rem;line-height:1.5rem}
+.fields div{display:grid;grid-template-columns:minmax(0,10rem) minmax(0,1fr);border-bottom:1px solid var(--rule)}
+.fields dt{background:var(--paper-2);padding:.375rem 1rem}
+.fields dd{margin:0;padding:.375rem 1rem;overflow-wrap:anywhere}
+.card-main{padding:1.5rem 1rem}
+.card-side{border-top:1px solid var(--rule)}
+.card-side h2{margin:0;padding:.375rem 1rem;border:0;border-bottom:1px solid var(--rule);background:var(--paper-2);font-size:.875rem}
+.card-side .graph{padding:.75rem 1rem 0}
+.card-side ul.links{padding:.75rem 1rem 1.5rem}
+@media (min-width:40rem){.card-head,.card-main{padding-left:2.625rem;padding-right:2.625rem}}
+@media (min-width:62rem){
+  .card-cols{display:grid;grid-template-columns:minmax(0,1fr) 18rem}
+  .card-side{border-top:0;border-left:1px solid var(--rule)}
+}
+
+/* Links in lists: a plain run, no rules, no bullets. */
+ul.links{list-style:none;margin:0;padding:0;font-size:1rem;line-height:1.5rem}
+ul.links li{display:inline}
+ul.links li:not(:last-child)::after{content:" · ";color:var(--ink)}
+
+/* Tags: real links, set as small square labels, not underlined text. Plain
+   tags in ink; a kind tag wears its highlight, a collection its room. */
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.375rem}
+.tag{display:inline-flex;align-items:center;min-height:1.75rem;padding:0 .5rem;font-size:.8125rem;line-height:1.125rem;font-weight:600;
+  text-decoration:none;background:var(--tag);color:var(--tag-ink);border:1px solid var(--rule)}
+.tag:hover,.tag:focus-visible{text-decoration:underline}
+.tag.t-quote{background:var(--k-quote);color:var(--ink)} .tag.t-term{background:var(--k-term);color:var(--ink)}
+.tag.t-person{background:var(--k-person);color:var(--ink)} .tag.t-object{background:var(--k-object);color:var(--ink)}
+.tag.t-principle{background:var(--k-green);color:var(--ink)} .tag.t-question{background:var(--k-purple);color:var(--ink)}
+.tag.t-album{background:var(--k-red);color:var(--ink)}
+.tag[class*="set-"]{background:var(--set-bg);color:var(--set-ink)}
 
 /* Type. One huge head per page (ASK ME: recommended option c). */
 .kicker{font-size:.8125rem;line-height:1.125rem;font-weight:600;margin:0 0 .75rem}
@@ -158,6 +185,9 @@ ul.cols li{break-inside:avoid}
 .graph line{stroke:var(--rule);stroke-width:1}
 .graph circle{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
 .graph circle.me{fill:var(--ink)}
+.graph .n-quote{fill:var(--k-quote)} .graph .n-term{fill:var(--k-term)} .graph .n-person{fill:var(--k-person)}
+.graph .n-object{fill:var(--k-object)} .graph .n-principle{fill:var(--k-green)} .graph .n-question{fill:var(--k-purple)}
+.graph .n-album{fill:var(--k-red)}
 .graph text{fill:var(--ink);font:12px var(--font)}
 .graph a:focus-visible circle{stroke:var(--accent);stroke-width:3}
 

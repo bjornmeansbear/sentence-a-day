@@ -16,6 +16,7 @@ type: text/vnd.tiddlywiki
 </head>
 <body>
 <a class="skip" href="#main">Skip to the test</a>
+`<$view tiddler="$:/wjerk/sheets/Topbar" format="htmlwikified"/>`
 `<$view tiddler="$:/wjerk/sheets/Swatches" format="htmlwikified"/>`
 `<$view tiddler="WjerkFooter" format="htmlwikified"/>`
 </body>

@@ -5,7 +5,6 @@ type: text/vnd.tiddlywiki
 
 \whitespace trim
 <div class="sheets">
-<details class="menu"><summary>Menu</summary><div class="menu-body"><$set name="pfx" value="menu"><$transclude tiddler="$:/wjerk/sheets/Drawer" mode="block"/></$set></div></details>
 <main class="sheet ground-sheet" id="main">
 <div class="page">
 <article>
@@ -33,5 +32,4 @@ type: text/vnd.tiddlywiki
 </aside>
 </div>
 </main>
-<aside class="drawer" aria-label="Site"><$set name="pfx" value="drawer"><$transclude tiddler="$:/wjerk/sheets/Drawer" mode="block"/></$set></aside>
 </div>
