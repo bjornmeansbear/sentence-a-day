@@ -112,4 +112,5 @@ bash publish.sh                 # build, then copy into ../bjornpaedia and ask b
 - Tiddlers tagged `private` or `hide`, system tiddlers and titles starting with `.` are left out of the build. They're still readable here on GitHub, so nothing secret goes in a tiddler.
 - `TIDDLYWIKI_CUSTOMIZATIONS.md` lists every change made to the wiki's templates and plugins.
 - `sad2021tw/scripts/` has the helpers that link tiddlers to other sites (case studies, the library) and check links. Each script explains itself at the top.
+- `notes/` has audits, writing plans and essays in progress. `archive/` has the early sentences and drafts (2019–2022).
 - `books/` holds the sources for printed booklets made with [Bjook](https://github.com/bjornmeansbear/bjook). See `books/README.md`.

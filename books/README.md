@@ -4,7 +4,7 @@ Sources for books made from this repo's writing with [Bjook](https://github.com/
 
 ## Where things live
 
-- **The writing stays here.** The tiddlers and the year files (`SAD2019.md` …) are the source. A book folder holds only what makes it a book: `book.toml` (page, type, colophon), `order.txt` (the sequence), and either `poems/` or `pages/` + `text/`.
+- **The writing stays here.** The tiddlers and the year files (`archive/SAD2019.md` …) are the source. A book folder holds only what makes it a book: `book.toml` (page, type, colophon), `order.txt` (the sequence), and either `poems/` or `pages/` + `text/`.
 - **`build/` is disposable** and gitignored. `bjook build` remakes it.
 - **`~/Code/bjornmeansbook` is output only.** Never edit it. Publishing writes into it.
 - **When a book gets its own repo:** only when it's a project of its own with its own source, like `~/Code/a-poem-a-day`, which pulls from an Are.na channel. Books made from this repo's writing stay here.
@@ -13,8 +13,8 @@ Sources for books made from this repo's writing with [Bjook](https://github.com/
 
 | Folder | Kind | Source | Status |
 |---|---|---|---|
-| `sentence-a-day-2019/` | poems, half-letter booklet | `SAD2019.md`: each month is a poem, each day a stanza | First proof, 92 pages |
-| `sentence-a-day-2021/` | poems, half-letter booklet | `SAD2021.txt`, January–March (45 days), opening with the one 2020 sentence | First proof, 24 pages. The June 2021 journal isn't in it: those are long dated entries, not sentences. |
+| `sentence-a-day-2019/` | poems, half-letter booklet | `archive/SAD2019.md`: each month is a poem, each day a stanza | First proof, 92 pages |
+| `sentence-a-day-2021/` | poems, half-letter booklet | `archive/SAD2021.txt`, January–March (45 days), opening with the one 2020 sentence | First proof, 24 pages. The June 2021 journal isn't in it: those are long dated entries, not sentences. |
 | `the-libre-designer/` | paper, tabloid | Ten TLDZine tiddlers, copied to `text/`: Why Libre Design? on the front, then the talk, Where Did I Start, F/LOS Regularly, the F/LOS Daily pieces, and References on the back | Second proof, 12 pages (2 blank) |
 | `sustainabilitist-manifesto/` | poems, half-letter booklet | The manifesto's intro, its principle tiddlers in its order, and "Flux" | First proof. Thrift is new (2026), written for the booklet; its 2009 vernacular definition is in the Thrift tiddler. `style.css` turns off the poem hanging indent for prose. |
 
@@ -26,7 +26,7 @@ From the repo root:
 alias bjook=~/Code/bjook/bjook
 
 # A Sentence A Day: year file -> one poem per month (keeps poems you've edited)
-python3 books/sad-to-poems.py SAD2019.md books/sentence-a-day-2019
+python3 books/sad-to-poems.py archive/SAD2019.md books/sentence-a-day-2019
 
 # The Libre Designer: tiddlers -> Markdown the paper pulls in (overwrites)
 python3 books/tiddler-to-md.py books/the-libre-designer/text "Free Means Freedom" "How Bazaar"

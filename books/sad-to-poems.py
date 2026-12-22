@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn one year of A Sentence A Day into a Bjook "poems" book.
 
-The year files at the repo root (SAD2019.md, SAD2021.txt, ...) are one long
+The year files in archive/ (SAD2019.md, SAD2021.txt, ...) are one long
 list: a "## Month" heading, then one line per day, each starting with the
 date as eight digits (20190101 ...). Bjook wants one file per poem in a
 poems/ folder, plus an order.txt that lists them top to bottom.
@@ -15,8 +15,8 @@ you've already edited unless you pass --force.
 
 Run from the repo root:
 
-    python3 books/sad-to-poems.py SAD2019.md books/sentence-a-day-2019
-    python3 books/sad-to-poems.py SAD2019.md books/sentence-a-day-2019 --force
+    python3 books/sad-to-poems.py archive/SAD2019.md books/sentence-a-day-2019
+    python3 books/sad-to-poems.py archive/SAD2019.md books/sentence-a-day-2019 --force
 """
 import re
 import sys
