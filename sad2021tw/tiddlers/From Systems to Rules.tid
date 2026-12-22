@@ -1,0 +1,39 @@
+created: 20150623120000000
+modified: 20261222203808000
+tags: Essays Systems
+title: From Systems to Rules
+type: text/vnd.tiddlywiki
+
+//Started in 2012, picked up again in 2014, and finished in June 2015.//
+
+As a current design trend, Systems-based design is commonly misused and misunderstood — and perhaps it is just misnamed. Systems-based design is particularly confusing because “[[Systems]]” are something designers deal with daily — so why is a special descriptor for design that integrates systems needed?
+
+Typographic hierarchy, identity guidelines, and page grids are all kinds of systems a designer might create or use in a given day. And since these are “systems,” are these not then systems-based design? 
+
+The answer is no. All of those things are systems and they are designed, but the system in all of them is the //outcome// of the design process, not the process itself. For something to be systems-based design it must take the actual design process and systematize it. The way of making the design — not just the outcome (though the outcome in all probability will be a system) — then becomes a system. This is the main point of differentiation for something labeled as “systems-based design” from regular design.
+
+[[Sol LeWitt]], in his essay //[[Paragraphs on Conceptual Art|¶ on Conceptual Art Questions]]// (originally published in 1967 in //Artforum//), may help to shed additional light on the semantic difference between systems as outcomes and systems as processes. LeWitt describes how ideas themselves are the important part of any conceptual artwork, and sums up this idea succinctly with the statement “The idea becomes a machine that makes the art.” Planning and decision making upfront thus create a framework for generating outcomes. A work’s evolution becomes largely freeform as long as the rules (the ideas) are declared at the outset and then are executed. This set of rules or plan describes a finite series of steps, modules, or variations directly instructing how to create the outcome from the initial ideas and concepts.
+
+“[[Rules-based design|Conditional Design]]” perhaps ends up being a better name for the process being described here. This eliminates the confusion in using the term “systems” (since really systems are everywhere and are everything: outcomes, processes — everything). It focuses on creating the rules for the making of a piece of design. It is not necessarily concerned with the design’s manifestation itself.
+
+A criticism of rules-based design is that it lacks the aesthetic care one might find in “traditional” design. If one focuses purely on process, ignoring the outcomes, how can this way of designing create aesthetically “good” design? This is a subjective criticism as final aesthetic choices need not be left out of the decisions for rules made at the start. Looking again to the advice of LeWitt we can find where this problem originates, and then resolve it. 
+
+LeWitt writes that conceptual art (described by him as art made with systems or rules) is “usually free from the dependence on the skill of the artist as a craftsman,” and furthermore “the objective of the artist … concerned with conceptual art [is] to make his work mentally interesting …, and therefore … emotionally dry.” LeWitt also makes a clear distinction between his conceptual art, that is art based on ideas, and perceptual art, “Art that is meant for the sensation of the eye” — art based on typical artsy stuff: color, light, kinetics, etc. Conceptual art to LeWitt and his colleagues was contradictory to perceptual art, as perceptual artforms always lead the artist to subjective decisions based on beauty or emotion, not purely ideas or rules set at the outset of the work. Perceptual works have heart, but not brains, and LeWitt and his colleagues of the time were all for their work to have brains, regardless of removing the heart.
+
+By blindly following the manifesto set by these artists in 1967, it could be said that we’d be making ugly design, or at the least, aesthetically unconsidered design. At face value, LeWitt is telling us that the way the piece looks doesn't matter as long as it was arrived at by the strict rules determined at the outset of making. This doesn't have to be the case in a contemporary design practice. Rules can be created so as to still consider the taste and style required by the piece. In fact, by adopting a more systematic process for decision making, aesthetic choices can be less arbitrarily decided. We can then create work with both heart AND brains.
+
+With the rise of rules-based design in today’s designer circles, works that achieve this balance of rules for automated creation AND wonderful aesthetics can be found in many places. One place where this process is showing up again and again is in identity development — specifically [[modular logos|Walker Expanded]]. Modular, easily expandable identities designed from clever rules up front allow for ease of spreading across a brand presence, as well as longevity and flexibility.
+
+Also, websites and wide-reaching, diverse print publications can do with some serious systems for layout and decision making up front. 
+
+Lastly, the idea of systems as part of your design process is a useful one when thinking about sustainability.
+
+//Added in December 2026://
+
+Sustainability from a systems perspective requires zooming out and thinking about how this decision fits into, or among, or in between, all the systems around it: energy, waste streams, where materials come from and where they go afterwards. And sustainability brings about some rules of its own. It should probably be powered by renewable energy. It should probably not have sweatshop labor attached to it. Rules like those help narrow down the constraints of [[design finding|Problem Solving or Problem finding?]] to begin with.
+
+!! See also
+
+* [[Constraint]]
+* [[Some Vernacular Design Principles (& their application today)]]
+* [[The 1st rule of design is there are no rules]]

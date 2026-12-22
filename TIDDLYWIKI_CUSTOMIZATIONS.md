@@ -192,6 +192,15 @@ Since 2026-10-23, cards in the local river are tinted by what kind of thing they
 5. **One list, one loop** — when a template would repeat the same block for each of several fields or items, keep the items in a data tiddler's `list` field and loop over it (`<$list filter="[list[MetaInfoFields]]" variable="field">`). Adding an item becomes a one-word edit, and other templates can read the same list. `MetaInfoTemplate`, `LinkExplorer` and `Field Audit` all read `MetaInfoFields`.
 6. **Finding the stock version to diff against** — the installed core/theme source lives in `node_modules/tiddlywiki/core/` and `node_modules/tiddlywiki/themes/` (wherever the `tiddlywiki` package is installed, e.g. via `npm ls -g tiddlywiki` or checking `which tiddlywiki`). Useful for confirming whether a shadow tiddler override actually diverges from default, and for seeing what a theme's stylesheet applies before deciding to disable or override it.
 
+## Images
+
+The rule: small images when they should be small. The repo stores none.
+
+- **Kristian's own work** lives at `images.wjerk.shop`, a Cloudflare R2 bucket named `images` (set up 2026-12-22). `bash sad2021tw/scripts/add-image.sh "path/to/picture.jpg" 2009-motofone` makes a small and a large copy, uploads both and prints the line to paste. Uploading is publishing: anything there is public at once.
+- **Originals stay where they are in Dropbox.** The script notes where each came from in `1 Work/images-wjerk-shop.txt` (Dropbox, not this repo).
+- **Collected things** stay on Are.na. **What's on Flickr** stays there; use its small versions (`_n.jpg`) in galleries.
+- Every picture gets alt text. Never reuse a name for a different picture, because browsers keep copies for a year.
+
 ## Miscellaneous Materials drafts from Are.na
 
 `python3 sad2021tw/scripts/mm-harvest.py 2026-09 051` writes the tiddler `MM: MM051 (020260900)`: every public block added to Are.na that month, grouped into themes by the channels it was filed in, plus a list of the wiki pages created that month. The themes are the `THEMES` table at the top of the script; a channel not listed there lands under "Everything else". Add `--channel` to also make the public Are.na channel of the same name and connect the blocks to it (safe to run twice; it only adds what is missing). Private blocks and private channels are left out of both. The token comes from `.env` (`ARENA_ACCESS_TOKEN`).

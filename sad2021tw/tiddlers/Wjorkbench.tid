@@ -1,5 +1,5 @@
 created: 20261219230000000
-modified: 20261219230000000
+modified: 20261222203731000
 tags: hide
 title: Wjorkbench
 type: text/vnd.tiddlywiki
@@ -109,6 +109,10 @@ Newest first.
 <li><$link/> <small><$text text={{{ [all[current]get[text]splitregexp[\n]regexp[why/how:''\s*$]count[]] }}}/> blank</small></li>
 </$list>
 </ul>
+
+!! New things to write
+
+[[New Things to Write]]: ideas and questions, in my own words where I have them.
 
 !! Writing that lives elsewhere
 

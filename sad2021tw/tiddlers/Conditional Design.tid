@@ -1,5 +1,5 @@
 created: 20210306051116864
-modified: 20210706040532473
+modified: 20261222203304000
 tags: Process
 title: Conditional Design
 tmap.id: 6abd077d-7e87-441a-aa23-4ff5c4f507be
@@ -9,3 +9,4 @@ type: text/vnd.tiddlywiki
 
 * [[Conditional]]
 * [[Conditional Design The Workbook]]
+* [[From Systems to Rules]]
