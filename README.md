@@ -49,7 +49,7 @@ The goal this time around is to actually generate some coherent directions for l
 The rules for 020210601 and onward?
 
 - Pick a prompt
-  - like from <https://www.are.na/kristian-bjornard/sgd-01-what-is-worth-sustaining> or <https://www.are.na/kristian-bjornard/sustainability-plo> or similar...
+  - like from <https://www.are.na/bjornmeansbear/sgd-01-what-is-worth-sustaining> or <https://www.are.na/bjornmeansbear/sustainability-plo> or similar...
 - Write for at least 30 minutes.
 - Notate the current PPM of C02. (<https://gml.noaa.gov/ccgg/trends/monthly.html>)
 - ?
@@ -103,6 +103,7 @@ You need Node and TiddlyWiki (`npm install -g tiddlywiki`).
 
 ```sh
 tiddlywiki sad2021tw --listen   # edit the wiki at http://localhost:8080
+bash wjorkbench.sh              # the same, opened on the Wjorkbench: what needs writing or linking
 bash build.sh                   # build the static site into sad2021tw/output/ and check its links
 bash dev.sh                     # preview that build at http://localhost:8000
 bash publish.sh                 # build, then copy into ../bjornpaedia and ask before pushing

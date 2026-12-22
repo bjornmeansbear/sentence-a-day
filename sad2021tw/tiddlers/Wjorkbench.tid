@@ -1,0 +1,123 @@
+created: 20261219230000000
+modified: 20261219230000000
+tags: hide
+title: Wjorkbench
+type: text/vnd.tiddlywiki
+
+\define pagelist(filter)
+<$set name="all" filter=<<__filter__>>>
+<ol>
+<$list filter="[enlist<all>limit[25]]">
+<li><$link/> <small><$text text={{{ [all[current]backlinks[]count[]] }}}/> in · <$text text={{{ [all[current]get[text]else[]splitregexp[\s+]!is[blank]count[]] }}}/> words</small></li>
+</$list>
+</ol>
+<p><small><$text text={{{ [enlist<all>count[]] }}}/> altogether; the top 25 are shown.</small></p>
+</$set>
+\end
+
+Pick one list, fix a few, close the tab. The lists shrink as you go. This page is tagged ''hide'', so it never goes on the site.
+
+!! Connect one page
+
+Type part of a title: <$edit-text tiddler="$:/temp/wjorkbench/find" tag="input" default="" placeholder="chair"/>
+
+<$list filter="[{$:/temp/wjorkbench/find}trim[]minlength[3]]" variable="typed">
+<$list filter="[all[tiddlers]!is[system]!tag[hide]!tag[private]search:title:literal<typed>sort[title]limit[12]]" variable="match">
+<$button set="$:/temp/wjorkbench/page" setTo=<<match>>><$text text=<<match>>/></$button>
+</$list>
+</$list>
+
+<$list filter="[{$:/temp/wjorkbench/page}!is[blank]]" variable="page">
+
+!!! <$link to=<<page>>><$text text=<<page>>/></$link>
+
+These pages say its name but the two aren't linked. ''See also'' adds a link at the bottom of <$text text=<<page>>/>.
+
+<ul>
+<$list filter="[all[tiddlers]!is[system]!tag[hide]!tag[private]!tag[MM]!title[All Are.na Channels]search:text:literal<page>] -[<page>] -[<page>backlinks[]] -[<page>links[]] +[sort[title]limit[30]]" variable="other" emptyMessage="<li>Nothing unlinked. Try another page.</li>">
+<li>
+<$link to=<<other>>><$text text=<<other>>/></$link>
+<$list filter="[<page>get[text]else[]regexp[See also]]" variable="_">
+<$button>See also
+<$action-setfield $tiddler=<<page>> $field="text" $value=```${ [<page>get[text]else[]] }$
+* [[$(other)$]]```/>
+</$button>
+</$list>
+<$list filter="[<page>get[text]else[]!regexp[See also]]" variable="_">
+<$button>See also
+<$action-setfield $tiddler=<<page>> $field="text" $value=```${ [<page>get[text]else[]] }$
+
+!! See also
+
+* [[$(other)$]]```/>
+</$button>
+</$list>
+</li>
+</$list>
+</ul>
+</$list>
+
+!! Books waiting for a note
+
+Books you own that have a page here with under 50 words. ''Add prompts'' drops four short questions onto an empty page. Answer one; a question left open is fine. The library links to each page, so a note shows up beside the book.
+
+<ul>
+<$list filter="[all[tiddlers]!is[system]!tag[hide]!tag[private]has[library]] :filter[get[library]regexp[/book/]] :filter[get[text]else[]splitregexp[\s+]!is[blank]count[]compare:integer:lt[50]] :sort:number:reverse[all[current]backlinks[]count[]] +[limit[25]]" variable="book">
+<li><$link to=<<book>>><$text text=<<book>>/></$link> <small><$text text={{{ [<book>backlinks[]count[]] }}}/> in</small>
+<$list filter="[<book>get[text]else[]trim[]length[]match[0]]" variable="_">
+<$button>Add prompts
+<$action-setfield $tiddler=<<book>> $field="text" $value="""''It argues:''
+
+''A line worth keeping (page):''
+
+''Connects to:''
+
+''Where I push back, or use it:''
+"""/>
+</$button>
+</$list>
+</li>
+</$list>
+</ul>
+
+!! Pages people link to that don't exist yet
+
+Writing even two sentences here connects every page that already points at it.
+
+<<pagelist "[all[missing]!is[system]!regexp[^\d{4}$]] :filter[all[current]backlinks[]!prefix[MM:]!title[All Are.na Channels]!tag[hide]count[]compare:integer:gteq[2]] :sort:number:reverse[all[current]backlinks[]count[]]">>
+
+!! Empty pages with the most links in
+
+<<pagelist "[all[tiddlers]!is[system]!tag[hide]!tag[private]!prefix[.]] :filter[get[text]else[]trim[]length[]match[0]] :sort:number:reverse[all[current]backlinks[]count[]]">>
+
+!! Writing nobody can reach
+
+Nothing links to these. Longest first: the most work, sitting unused. Dated journal entries and the Are.na pages are left out.
+
+<<pagelist "[all[orphans]!is[system]!tag[hide]!tag[private]!prefix[.]!tag[MM]!title[All Are.na Channels]!regexp[^0\d{8}]] :sort:number:reverse[get[text]else[]length[]]">>
+
+!! No tags
+
+Newest first.
+
+<<pagelist "[all[tiddlers]!is[system]!prefix[.]!has[tags]!sort[modified]]">>
+
+!! Monthly issues waiting for your "why/how"
+
+<ul>
+<$list filter="[tag[MM]sort[title]]">
+<li><$link/> <small><$text text={{{ [all[current]get[text]splitregexp[\n]regexp[why/how:''\s*$]count[]] }}}/> blank</small></li>
+</$list>
+</ul>
+
+!! Writing that lives elsewhere
+
+From `lectureScripts`, roughly measured on December 19, 2026. Good places to start:
+
+* Poems (the `a-poem-a-day` folder): one poem, one page.
+* `booklet-new-design-commons`: could also settle the pile of New Design Commons pages.
+* `lecture-some-semiotics` and `lecture-signs-signaling-on-substrates`
+* `lecture-design-for-the-future-today` and `workshop-designing-for-the-future`
+* `lecture-systems-thinking` and `lecture-design-thinking`
+* `chair-ness/text`
+* Old Miscellaneous Materials issues (the `MiscMaterials` folder), to sit under [[MM]]

@@ -42,7 +42,7 @@ from datetime import datetime, timezone
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 TIDDLERS = os.path.join(ROOT, "sad2021tw", "tiddlers")
 API = "https://api.are.na"
-USER = "kristian-bjornard"
+USER = "bjornmeansbear"
 
 # Which channels belong together. Each theme is a heading in the tiddler; the
 # channels under it are sub-headings, in this order. A channel that is not
@@ -53,8 +53,10 @@ THEMES = [
     ("Teaching: lectures and exhibiting", [
         "exhibiting-qnc3nvfpw98", "lecture-some-semiotics",
         "lecture-design-for-the-future-today",
-        "mica-professional-practice-and-portfolio-flexible-design-studio"]),
-    ("Wjerk: Union Watershed", ["wjerk-union-watershed"]),
+        "mica-professional-practice-and-portfolio-flexible-design-studio",
+        "professorship", "mica-design-hub", "teaching-philosophy-rrzbpdi5afa", "ff120-color-design-2d", "di220-visual-communication", "lecture-intro-to-motion", "lecture-climate-change-notes"]),
+    ("Wjerk: the watershed, the walls, the shirts", ["wjerk-union-watershed",
+        "wjerk", "wjerk-brand-guides", "how-to-make-a-wjall", "wjall-chair-ness", "bjorn-means-bear", "shirt-bjorn-means-bear"]),
     ("Chairs and wonderful objects", [
         "chair-ness", "wonderful-design-objet",
         "fuck-graphic-design-become-a-wood-worker", "wjerk-use-this-for-something",
@@ -68,17 +70,23 @@ THEMES = [
         "carbon-sequestering-book",
         "carbon-capture-sequester-whatever-reduce-carbon",
         "circular-economy-uq6c2kdhqg4", "for-the-farm-commune",
-        "permaculture-orchard"]),
+        "permaculture-orchard",
+        "climate-designers", "meta-sustaino-climate-etc", "packaging-3dfpkpullxe", "recycling-xt9rm08rrgq"]),
+    ("Poems, books, writing", [
+        "a-poem-a-day-ojiydy0k8hy", "bjorn-means-book", "freeonlinebooks",
+        "a-book-from-other-sources", "writing-a-window-to-the-soul", "speaking-wonder"]),
     ("People doing people things", ["people-doing-people-things"]),
     ("The web, interfaces, type and tools", [
         "websites-used-to-be-interesting", "useful-simple-tools",
         "for-my-layout-robot", "what-is-an-interface-rzshps-oytc",
-        "cape-pure-content", "type-lettering"]),
+        "cape-pure-content", "type-lettering",
+        "web-and-interwebs", "designing-with-code", "design-without-adobe", "accessibility-mficy82lajc"]),
     ("Trying to understand AI", [
         "trying-to-understand-machine-learning-llm-ai-gan-diffusion"]),
     ("Bikes, clothes, food, gifts", [
         "cargo-bike-and-other-bike-parts", "dapper-gentleperson",
-        "gift-guide-toppapqsrcq", "recipes-1531444041"]),
+        "gift-guide-toppapqsrcq", "recipes-1531444041",
+        "sewing-projects-e3lptdcr1io"]),
 ]
 OTHER = "Everything else"
 
@@ -255,6 +263,9 @@ def main():
         if n:
             print(f"  {n:4}  {theme}")
     if dry:
+        # Which channels still need a theme (add them to THEMES above).
+        for slug in (s for s in themes[-1][1] if s in groups):
+            print(f"    unthemed {len(groups[slug]):4}  {slug}  ({names[slug]})")
         return
 
     if subprocess.run(["pgrep", "-f", "tiddlywiki sad2021tw"], capture_output=True).returncode == 0:

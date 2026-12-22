@@ -127,7 +127,11 @@ def main():
                     if ignored(page, path):
                         skipped += 1
                         continue
-                    group = unwritten if "tc-tiddlylink-missing" in tag else broken
+                    # A "missing tiddler" whose name holds "|http..." is really an
+                    # external link that broke (usually a "|" inside its title).
+                    mangled = "%7chttp" in path.lower()
+                    missing = "tc-tiddlylink-missing" in tag and not mangled
+                    group = unwritten if missing else broken
                     group[path].add(page)
 
     print(f"Link check: {checked} internal links — {len(broken)} broken, "

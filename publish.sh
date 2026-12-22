@@ -63,6 +63,8 @@ cp sad2021tw/output/search.html "$BJORNPAEDIA_DIR/"
 # it's one file, always overwritten wholesale.
 
 cp sad2021tw/output/404.html "$BJORNPAEDIA_DIR/"
+# the list of pages for search engines, and the file that tells them where it is
+cp sad2021tw/output/sitemap.xml sad2021tw/output/robots.txt "$BJORNPAEDIA_DIR/"
 # GitHub Pages automatically serves a repo-root 404.html for any unresolved
 # path — this is what turns a dead/TBA link into the custom "not written
 # yet" page instead of GitHub's generic 404.

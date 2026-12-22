@@ -48,6 +48,10 @@ CSS_VERSION=$(shasum sad2021tw/output/static/static.css | cut -c1-8)
 find sad2021tw/output -name '*.html' -print0 | xargs -0 perl -pi -e "s/static\\.css\"/static.css?v=${CSS_VERSION}\"/g"
 echo "Stylesheet version stamped: ${CSS_VERSION}"
 
+# Give every page a short title and a summary, and write sitemap.xml and
+# robots.txt, so search engines and link previews show something readable.
+python3 sad2021tw/scripts/seo.py
+
 # Last step: follow every internal link in the finished site and report any
 # that would 404 online (see the top of the script for what it checks and why).
 # It only reports, it never fails the build, so a broken link can't stop a
