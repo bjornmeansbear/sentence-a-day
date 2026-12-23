@@ -8,7 +8,12 @@ add a line that starts with "Why:" and says why you saved it.
 
 Are.na often fills a link's description with the website's own blurb. The
 "Why:" is how this script tells your words from theirs, so only your words go
-in the issue. A plain text block in the channel goes in as a paragraph.
+in the issue. A plain text block in the channel goes in as a paragraph, and
+one that starts with "#" becomes a heading for whatever comes after it:
+
+    # The web is enough
+
+Everything goes in the issue in the order it has in the channel.
 
 Then, from the repo root:
 
@@ -132,11 +137,27 @@ def name(block):
     return title.replace("[", "(").replace("]", ")").replace("|", "/")
 
 
-def sort_items(items):
-    """(links and files, your text blocks, anything private that must stay out)"""
-    private = [b for b in items if b.get("visibility") == "private"]
-    rest = [b for b in items if b.get("visibility") != "private"]
-    return [b for b in rest if b.get("type") != "Text"], [b for b in rest if b.get("type") == "Text"], private
+def is_note(block):
+    """Your own text block. (Are.na also calls some saved articles Text, but those have a source.)"""
+    return block.get("type") == "Text" and not (block.get("source") or {}).get("url")
+
+
+def heading(block):
+    """The heading a text block holds ("# Like this"), or an empty string."""
+    m = re.match(r"#+\s*(.+)", (block.get("content") or {}).get("markdown") or text_of(block.get("content")))
+    return m[1].strip() if m and is_note(block) else ""
+
+
+def only_private(block):
+    """True if this was filed in other channels and every one of them is private.
+
+    Being in "MM: Next" doesn't count: it is private itself, so Are.na marks
+    anything saved only there as private too.
+    """
+    if is_note(block) or block.get("visibility") != "private":
+        return False
+    others = [c for c in arena(f"/blocks/{block['id']}/connections?per=50").get("data", []) if c["slug"] != slug(NEXT)]
+    return bool(others)
 
 
 # --- the wiki ----------------------------------------------------------------
@@ -170,14 +191,24 @@ def address(url):
     return re.sub(r"[\[\]|]", lambda m: urllib.parse.quote(m[0]), url)
 
 
-def page_text(number, links, texts, chan_url):
+def page_text(number, items, chan_url):
     out = [f"Welcome to the Miscellaneous Materials Reading Club, MM{number:03}."]
     reading = co2()
     if reading:
         out.append(f"CO₂ on {reading[0]}: [[{reading[1]} ppm|{CO2_PAGE}]]. We need to get back to 350.")
     out.append(OPENING)
-    out += [text_of(b.get("content")) for b in texts]
-    out.append("\n".join(f"* ''[[{name(b)}|{address(link(b))}]]''" + (f": {why(b)}" if why(b) else "") for b in links))
+    bullets = []
+    for b in items:  # in channel order, so links stay under their heading
+        if is_note(b):
+            if bullets:
+                out.append("\n".join(bullets))
+                bullets = []
+            words = text_of(b.get("content"))
+            out.append("!! " + heading(b) if heading(b) else words)
+        else:
+            bullets.append(f"* ''[[{name(b)}|{address(link(b))}]]''" + (f": {why(b)}" if why(b) else ""))
+    if bullets:
+        out.append("\n".join(bullets))
     out.append(f"Browse it all, open the files, or connect things to your own channels: [[MM{number:03} on Are.na|{chan_url}]].")
     out.append("Tell me what you found interesting. Just reply.")
     out.append("Kristian")
@@ -190,13 +221,18 @@ def check():
     chan = channel(NEXT)
     if not chan:
         sys.exit(f'There is no "{NEXT}" channel on Are.na yet.')
-    links, texts, private = sort_items(contents(chan))
-    print(f"MM{next_number():03} would have {len(links)} links and {len(texts)} notes of yours.\n")
-    for b in links:
-        print(f"  {'ok ' if why(b) else '-- '} {name(b)[:70]}")
-        print(f"        {why(b)[:90] or 'no Why: yet'}")
-    for b in private:
-        print(f"  !!  left out, it is private: {name(b)[:60]}")
+    items = contents(chan)
+    links = [b for b in items if not is_note(b)]
+    print(f"MM{next_number():03} would have {len(links)} links.")
+    for b in items:
+        if heading(b):
+            print(f"\n  {heading(b)}")
+        elif is_note(b):
+            print(f"      note: {text_of(b.get('content'))[:80]}")
+        else:
+            print(f"  {'ok ' if why(b) else '-- '} {name(b)[:60]}: {why(b)[:70] or 'no Why: yet'}")
+            if only_private(b):
+                print("      careful: everywhere else you filed this is private. `make` puts it in public.")
     if len(links) < 5:
         print(f"\n{5 - len(links)} more and it's an issue.")
     elif not all(why(b) for b in links):
@@ -208,7 +244,7 @@ def check():
 def make():
     chan = channel(NEXT)
     items = contents(chan) if chan else []
-    links, texts, private = sort_items(items)
+    links = [b for b in items if not is_note(b)]
     if not links:
         sys.exit(f'Nothing in "{NEXT}" to send.')
     number = next_number()
@@ -218,7 +254,7 @@ def make():
 
     # The page is written before anything leaves "MM: Next", so a failure
     # partway through can't lose the list.
-    body = page_text(number, links, texts, url)
+    body = page_text(number, items, url)
     fields = {"are.na": url, "mm-channel": issue["slug"]}
     stamp = now()
     if server_running():
@@ -232,15 +268,15 @@ def make():
             fh.write("\n".join(f"{k}: {v}" for k, v in sorted(head.items())) + "\n\n" + body)
 
     have = {b["id"] for b in contents(issue)}
-    for b in links + texts:
+    for place, b in enumerate(items, 1):
         if b["id"] not in have:
             arena("/connections", "POST",
-                  {"connectable_id": b["id"], "connectable_type": "Block", "channel_ids": [issue["id"]]})
+                  {"connectable_id": b["id"], "connectable_type": "Block",
+                   "channel_ids": [issue["id"]], "position": place})
         # Only the connection to "MM: Next" goes. The block stays on Are.na.
         arena(f"/connections/{b['connection']['id']}", "DELETE")
         time.sleep(0.4)
-    print(f"Page:    {title}\nChannel: {url}\n{len(links)} links moved out of {NEXT}."
-          + (f" {len(private)} private left behind." if private else ""))
+    print(f"Page:    {title}\nChannel: {url}\n{len(links)} links moved out of {NEXT}.")
     print("\nNow open the page and write your opening. Then: email")
 
 
