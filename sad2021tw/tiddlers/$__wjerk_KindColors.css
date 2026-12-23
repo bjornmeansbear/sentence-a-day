@@ -40,7 +40,7 @@
   text-transform: uppercase;
 }
 
-/* Raw material (note, Paper Scraps, Journal, roam-import, unless also tagged
+/* Raw material (note, Paper Scraps, Journal, unless also tagged
    Essays, Principle or Big Ideas) gets a dashed card edge; finished work keeps
    the solid one. A second idea, so it goes on a second channel, line, not
    color: a raw quote is yellow and dashed. Classes from $:/wjerk/RawClasses. */
