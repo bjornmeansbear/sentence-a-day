@@ -1,12 +1,24 @@
 created: 20261219233000000
-modified: 20261219233000000
+modified: 20261223182909000
 tags: Are.na
 title: MM
 type: text/vnd.tiddlywiki
 
 Miscellaneous Materials: a roughly monthly gathering of what went into Are.na.
 
-!! Issues in this wiki
+!! Emails
+
+Everything sent since 2019. Sign up, or read them with their original formatting, on [[Buttondown|https://buttondown.com/bjornmeansbear]].
+
+<$list filter="[tag[MM email]!sort[created]]">
+* <$link/>
+</$list>
+
+Also sent to the list: [[What Graphic Designers Can Actually Do About Sustainability]] (April 2026)
+
+!! Monthly harvests
+
+Everything I added to Are.na in a month, unsorted.
 
 <$list filter="[tag[MM]!sort[title]]">
 * <$link/>
