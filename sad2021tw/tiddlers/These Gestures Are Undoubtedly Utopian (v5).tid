@@ -1,0 +1,130 @@
+created: 20261223174451000
+modified: 20261223174451000
+tags: [[These Gestures Are Undoubtedly Utopian]] Lecture
+title: These Gestures Are Undoubtedly Utopian (v5)
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+//Working draft, December 2026. It is v4 with the holes filled from talks and pages I had already written. Where each part came from is at the bottom.//
+
+!! Opening
+
+This talk is called “These gestures are undoubtedly utopian.”
+
+I’m going to use a couple of my own projects to investigate a question: what might sustainable design look like?
+
+If you are a modernist designer, your work looks like modernism. If you are a post modern designer, your work looks like post modernism. If you are a minimalist, your work looks like minimalism. If you are a Sustainabilitist designer, what is your work supposed to look like?
+
+[slides: modern / post modern / sustainable?]
+
+The artists and designers we remember from earlier movements are known for novel visuals. Those visuals were the result of their ideas. Our art historical past is not about style for style’s sake, but style that illuminates a theoretical position, or at least style that is arrived at from a thought process, from a set of values.
+
+!! How I got here
+
+Way back in 2006 I decided that I was looking for alternatives to fossil fuels for my car. I found out that diesels could run on vegetable oil. And this search led me to a group in Minneapolis called Sundays Energy that was running workshops on making biodiesel.
+
+We ended up starting to collaborate, working on people’s cars. The main way we’d figure things out was by just trying to look stuff up online, or ask around on forums — free exchanges of information.
+
+The people interested in biodiesel were also interested in more! We started getting asked if we knew anyone that could build websites or design things, and we thought, hey, we can do that too.
+
+Then I decided to go to grad school.
+
+!! What does sustainable graphic design look like?
+
+In graduate school my work was meant to show potential answers to that question. The answers fell into categories.
+
+# It looks the same. It’s just good design, but with different materials.
+# It looks eco-friendly. It wears its environmentalism on its sleeve.
+# It’s innovative. It embraces new technologies or new ideas.
+# It doesn’t exist.
+
+At first that last one was because I was feeling pessimistic. All these things I was making were just more waste. I was unmaking the world around me to make ephemeral garbage, to be frank.
+
+But it came to be a different kind of prompt: a designed object that has no footprint, or is fully embedded in the systems which create it.
+
+!! The Sustainabilitist library
+
+[slide: the library]
+
+[[The Sustainabilitist Principles]] started out as me sitting at my desk in grad school, looking at the collection of things I had been reading and trying to make sense of. No sane person has enough time to actually go through all this stuff.
+
+I mapped the connections between the books. That turned into a little zine. Then I looked at it and said: well, all I did was take photos of the books as they already were on my desk. Why can’t I just use the books themselves?
+
+I would still say that this is a poster. It is posted in a public place and has clear information it’s trying to describe to you.
+
+* The strings I left as long as possible, so they would have the most reuse potential afterwards.
+* The principles were screen printed on found novels from a book share, so I could return the books once the exhibition was over.
+* They were printed on the front matter or title pages, so you could still read the book.
+
+So this design was able to come together for the exhibition, live its temporal time, and then go back to its constituent pieces, more or less unchanged after the fact!
+
+I still haven’t made a better example of sustainable design; design that doesn’t exist in the best possible way!
+
+!! What happens when it meets a client?
+
+That “this doesn’t exist” idea IS utopian. What happens when these ideals meet the regular, the status quo?
+
+[slide: Green Acres]
+
+{{Example: Green Acres}}
+
+[slide: Ecovention Europe]
+
+{{A Final Example: Ecovention Europe}}
+
+!! Culture was free
+
+In [[How Buildings Learn]], [[Stewart Brand]] walks you through this idea that buildings are fluid, flexible spaces that adapt over time to their inhabitants’ needs and available resources. To save time and materials, you sometimes copy other people’s successful solutions. Don’t come up with something new unless you need to.
+
+This really reminded me of my work on websites. The ecosystem for libre tools is like a natural ecosystem: evolution; variations due to minor differences of philosophy or habit or desire; a plurality of solutions.
+
+[[Waste = Food]]. Free software can allow for more creative waste to become creative food.
+
+In the beginning, culture was free!
+
+!! The lamp
+
+[slide: a bamboo lamp]
+
+I make lamps on the fly when I need a lamp. The rules:
+
+* Gather materials to make a lamp only when a light source is needed.
+* Preferably no new materials.
+* Every material should be able to go back to its original, raw state when the need is over.
+* Physical fasteners only.
+
+It comes together and it goes apart. It’s the library again, except I can read by it.
+
+!! Why call it utopian?
+
+I like the phrase “[[pragmatic utopian|Pragmatic Utopian]].” You dream a utopian dream, but you find ways that you can make it real with what already exists around us.
+
+Permaculture farming in the city. Plastic recycling machinery where anyone in a neighborhood can recycle their own plastics to make whatever simple things they need. Maintenance.
+
+[slide: [[the futures cone|The Futures Cone]]]
+
+We’re in the present, over here in the now. If we do nothing, we’re on a linear line into the future. But if we //do// something, we can change what kind of future we end up in.
+
+Go back 20 years and say “I can’t wait to get an iPhone.” The iPhone would be way over here in a potential future. Then it takes a few years to reach that, and it becomes the baseline.
+
+So other kinds of judgments, ones that value natural systems over manufactured economic systems, are possible, if we can just point people in that direction. And then it just becomes the default future after a while.
+
+[slide: these gestures are undoubtedly utopian]
+
+!! Still open
+
+* The section on libre is the thinnest. Which of your own projects shows it best? [[CAPE]]? The ICFP books?
+* “It’s the library again, except I can read by it” is my bridge, not a line of yours. Keep it, or say it your way?
+* The Contemporary identity and the carbon sequestering book are left out. Does either one belong?
+* From the outline: What am I actually good at? What else are you interested in besides designing? Who should I talk to next?
+
+!! Where each part came from
+
+* Opening, the library, the client question: [[v4|These Gestures Are Undoubtedly Utopian (v4)]]
+* How I got here, and Brand: [[the November 2021 talk|These Gestures Are Undoubtedly Utopian (020211108)]]
+* The four answers, the library details, and the ending: [[the Nebraska talk as delivered|Hixson-Lied Visiting Artist Talk]], April 2021
+* Libre as an ecosystem, creative waste: [[the March 2021 notebook|These Gestures Are Undoubtedly Utopian (020210317)]]
+* “Culture was free!”: [[the outline|These Gestures are Undoubtedly Utopian (020210209)]]
+* The lamp rules: [[Spontaneous Lamps]]
+* Utopian: [[Pragmatic Utopian]] and [[Why do I like the phrase "pragmatic utopian"?]]

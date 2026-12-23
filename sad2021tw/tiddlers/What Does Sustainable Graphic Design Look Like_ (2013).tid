@@ -1,0 +1,125 @@
+created: 20131029120000000
+modified: 20261223165155000
+tags: Lecture Sustainability [[What is Sustainable Graphic Design?]]
+title: What Does Sustainable Graphic Design Look Like? (2013)
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+//Notes for a talk from around 2013, revised over the next couple of years. The question it starts from is its own page: [[What does sustainable Graphic Design look like?]]//
+
+The ideas I was working with in graduate school, and now work with in my design practice, evolved out of attempting to answer this question: what does sustainable graphic design look like?
+
+To let you know that I do care about what I’m talking about, and have for a long time: I made [[bio-diesel|BioDiesel]] in Minneapolis before moving here; I enjoy bicycling as a utilitarian transport; and I’m an amateur farmer. I explore much of this in my life itself, not just design work.
+
+!! So, what does it look like?
+
+I used to make posters that I thought would explain environmentalism better to people… this turned out to not be the most effective way to combine graphic design and sustainability…
+
+While a grad student I mainly did two things: 
+
+# read about sustainability; 
+# try to visualize what I had read in various ways. 
+
+Along the way I had various existential quandaries, but we’ll get to that in a second.
+
+I posed the “what does sustainable graphic design look like?” question to myself as a form making experiment. The goal was to help generate visual content. I also believed that if I could make design that looked sustainable, somehow I would better understand sustainability itself. 
+
+After some experiment, I playfully decided that the answers fell into 4 main buckets:
+
+# It looks environmentally friendly.
+# It looks the same.
+# It looks innovative/progressive.
+# It does not exist.
+
+These are “Aesthetic” and formal answers.
+
+!!! 1. It looks environmentally friendly
+
+{{Sustainable Graphic Design Looks Eco-Friendly}}
+
+!!! 2. It looks the same
+
+{{Sustainable Graphic Design Looks The Same}}
+
+!!! 3. It looks innovative
+
+{{Sustainable Graphic Design Looks Innovative}}
+
+!!! 4. It does not exist
+
+{{It Does Not Exist, or It Is Dematerialized}}
+
+!! What next?
+
+I’m not interested for my work to live aesthetically in Realm #1. That was easy to cross off the list. Realm #3 was more interesting, but still was technology and/or energy intensive — new materials and aesthetics require a lot of energy in R&D — that isn’t completely for me; science and speculative fiction authors do a better job living there. Realm #2 was interesting — thinking in terms of what already works, what I can keep using; and I took some ideas moving forward from there… but #4, that was where real thoughtful experiment could happen.
+
+So, I started working and thinking in that realm. At one point I’m pretty sure that I told [[Ellen|Ellen Lupton]] and Jennifer that I wasn’t going to make anything for the rest of the year, I couldn’t based on that interpretation of sustainable design not actually existing, or all being ephemeral garbage … but eventually I ended up thinking about it a little differently, and did make some stuff after all.
+
+It’s not that a sustainable design aesthetic doesn’t exist, it’s just that it is in a more dematerialized fashion… (or perhaps dematerialized is actually a 5th option, and it is still true that it can’t really exist)
+
+So I ended up creating work within just two of the directions.
+
+# More or less “traditional” design that tried to explain sustainability’s goals and principles clearly and concretely — it looks the same;
+# Design work that somehow lived in the “it does not exist” realm.
+
+That (plus a ton of research) culminated in the following:
+
+* Posters that explored explaining sustainability;
+* Experiments in Generating Sustainable forms via the use of systems;
+* Writings on Vernacular design and general principles of sustainable design;
+* Designs that used the content and findings from other explorations in a way that directly attempted to embody sustainability as I saw it in relation to design.
+
+!! Thesis work
+
+That is sort of a revisionist history of how that all went down, but it’s close, and certainly makes more sense.
+
+So, that sort of thinking — reusing materials, generative systems, some investigations into vernacular design, etc. left me with a certain mind set and a certain way of working that I was hoping to continue now that I was done with grad school.
+
+!! Design-a-day
+
+{{Design-a-day}}
+
+!! Client work
+
+{{The 4 Ps: Partner, Profit, Portfolio, Planet}}
+
+Here are some actual projects that I think embody all of this…
+
+!!! [[Green Acres]]
+
+This book was the last thing I did for the old iteration of the [[Contemporary Museum]]. I worked with them for over a year — and have started to again now that they have revamped, so partner wise this is a success too. As a project, this strived for the planet part of the equation in a number of ways. 
+
+I worked with Bookmobile, a [[print-on-demand|Print on Demand]] publisher. We were only printing 2000 copies of the catalog, so it didn’t make environmental sense to use a traditional offset press. Bookmobile is nice in that you can still specify custom trim and things like tip-ins unlike Lulu, Blurb, or similar. Also, I was able to spec recycled paper…
+
+This project was about farming as artist practice and so looks slightly “eco-friendly” to play with that aspect of its role as a catalog for a farm-art-show…
+
+!!! Contemporary identity
+
+The goal here is to incorporate the new facets of the museum into a dynamic identity. I’m shooting for something that can be very obviously “The Contemporary” but is flexible enough; open enough; has enough opportunity for evolution; that as the Contemporary grows and finds its new mission the identity can grow, change, and evolve with it.
+
+I’m still working on guidelines, but here’s the gist: 12 Cs; stack em… There are some other constraints, but in general I’m hoping as type tastes change, as color palettes go in and out of fashion, the basic rules can stay but everything else can be fluid… To me this adheres to many important rules of sustainability without wearing any bamboo on its sleeve aesthetically… This lives in the dematerialized “it does not exist” category ...
+
+!! On systems
+
+As I continue to work and think this way I have realized that I find making [[systems|Systems]] often more interesting or rewarding than executing finished projects. This is good as I’ve also decided that an important part of sustainability is understanding and working with systems.
+
+On this note, and with my various sustainable ideas in mind, I’ve been working with some developers on building my own tools for design creation. So these are systems not just based around a brand, identity, or grid system — not just conventional design systems I mean — but actual systems for making. A portfolio tool, a typesetting machine, some automated book publishing ideas … They revolve around the idea of saving “resources” — regardless of what that resource is; often it is time, and occasionally money or physical materials.
+
+For instance: in addition to their systematic identity, I am working on a tool to keep the contemporary museum from having to order letterhead. They won’t have to go through the trouble of buying special software like InDesign, trying to make Microsoft Word bend to their will, nor buying pre-printed letterhead and printing their new text on it… the goal is that they upload a word-doc and my web-tool will typeset it correctly using @font-face values so that it is properly set re: their identity guidelines, and they can just print it from the browser, or get a PDF of it… The goal there is to try and save all manner of resources: time, money, and paper, all with the magic of “systems.”
+
+!! The end
+
+Sustainability ends up being about two main things: Morals and Systems. You have to decide what you think is morally right; and then stick to that even if society’s ethics don’t necessarily agree. And you must understand how complex systems work. These things I think are true just to be a good designer, or even a good human, but they are certainly a must to be a [[sustainabilitist|What is a Sustainabilitist?]].
+
+As a designer, I just keep that in mind and then try to make the proper design choices that keep me in that space. Sometimes that means telling someone you can’t work with them. Sometimes that means convincing someone that their project is wrong or uninformed, etc. and then trying to help them come up with something new… You end up becoming more of a consultant than purely a visual designer… I find that to be sort of fun.
+
+!! Recommended reading
+
+* //[[How Buildings Learn]]// by [[Stewart Brand]]
+* //[[Green Graphic Design]]// by [[Brian Dougherty]]
+* //[[Notes on the Synthesis of Form]]// by [[Christopher Alexander]]
+* //[[Shaping Things]]// by [[Bruce Sterling]]
+* //[[The Upcycle]]// by [[William McDonough]] and [[Michael Braungart]]
+* //[[Sustainable Graphic Design]]// by Wendy Jedlicka
+* //[[Flourishing]]// by [[John Ehrenfeld]] and Andrew Hoffman

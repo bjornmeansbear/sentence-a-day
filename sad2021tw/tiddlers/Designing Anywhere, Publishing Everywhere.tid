@@ -1,0 +1,88 @@
+created: 20150626120000000
+modified: 20261223165422000
+tags: Essays [[Pure Content]] CAPE
+title: Designing Anywhere, Publishing Everywhere
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+//Written in June 2015, out of a 2014 faculty fellowship presentation. I never finished it; these are the parts that hold together.//
+
+//Contemporary Design requires being comfortable moving between mediums.//
+
+With that thought as a jumping off point, I have been trying to literally move content back and forth between mediums — print, web, etc. This was partially to solve deficiencies I see in traditional publishing workflows, and partially as a metaphor for how we as designers can enable communication between each other, and between our clients (and their clients, and our sub contractors, etc.).
+
+I typically work in the realms of publishing content: books, magazines, and websites. Typically this content originates with a client: they write and collect it (or pay someone to write and collect it for them). More often than not this happens in Microsoft Word. Then that client copies and pastes the Word doc into their website (probably powered with Wordpress or Drupal, so some sort of [[WYSIWYG]] form and other metadata fields are used), or sends me said Word doc and I put it into InDesign. Final edits then typically get made in the web CMS or in InDesign. As a workflow this works fine — as long as you never want to use that content somewhere else again. These are one-directional workflows typically. Edits require me exporting a PDF and then entering in corrections to my InDesign file. For the website, if the client rewrites something while they are entering it into the creation forms, that means the content on the website is the “new” and “correct” content, no longer their Word doc.
+
+This was the initial impetus for the direction of my work: How do you make this workflow not just uni-directional? How do I give back “control” of the content to the client? (empower the creator?) How can content be shared across tools even if that tool isn’t really meant for sharing?
+
+!! COPE/CAPE
+
+The design, publishing, and news industries have been working on trying to make content reusable for a while. However, the semi-recent rise in all things social and mobile — the “I have an app for that” mentality — has fueled even more interest in reusable content.
+
+Most things I hear being discussed around reusable content are based on a model called “COPE”. This stands for Create Once Publish Everywhere. NPR is considered the current “hero” in implementing this idea. About a decade ago NPR built out a system for entering in the stories they cover. This content entry system was standardized. They then standardized a common API for all their services to ask for content with. The entry system provides a tool for ordered content creation that asks the content creator for all sorts of metadata about their piece — the title, the date, various lengths of teasers, associated images, associated references, video links, etc. NPR built a custom tool to allow for this type of content entry, to store all the parts together, and to allow assembly in whatever forms are needed afterward.
+
+This works well for NPR. They maintain their own standard method of creation. It allows for editing content after the fact and having those edits update everywhere — websites, apps, affiliate tools, etc. But NPR’s system is “limited” in that everything has to originate in their system. You still have to enter the content into the system at the beginning. It is only afterward that NPR’s content is able to easily disseminate outward where it is desired.
+
+While this works well for NPR, I don’t think it takes into account how a large portion of companies and people actually work. With more distributed models of work, or client-designer type relationships, it isn’t likely that everyone will have one master backend to create everything with. Creation tools aren’t always universally shared.
+
+I’ve been experimenting with a philosophy some colleagues and I are calling [[CAPE]] — [[Create Anywhere, Publish Everywhere|Create Anywhere Publish Everywhere]]. This is a much more fluid, friendlier ideology in regards to content creation. CAPE is an ideology in one respect, and then methodologies and systems for working with content in another. CAPE declares that regardless of the tool used to create the content, there should be some way to get that content out in a universally translatable form and send it somewhere else. CAPE asks that there be fluid and continuous sharing of edits between connected users and their tools.
+
+Currently there is little that respects these ideals, especially from a print perspective.
+
+!! Data formats
+
+Fluid back and forth in digital realms is reasonably common. This is (partially) due to the fact that the many kinds of packages that data might come in are easily translatable. Translating these data formats from one to another isn’t like translating a spoken or written language. There isn’t need for interpretation, implied meaning, or whether or not an idiom exists. When data formats change it is literally just in how the data is encapsulated. The data itself (values of key/value pairs) remains (for the most part) unaffected.
+
+What these data formats have going for them is that they are structured but not styled. The content is pure. They provide hierarchy and various metadata (other details) about the content of something. 
+
+A lot of data collection and distribution, not just on the web, works this way — using some sort of simple, structured data format.
+
+!! Content gets locked up
+
+Writing and editing takes place in one set of tools and then designing takes place in a separate set of tools. Once the written content goes into the design tools, that content becomes un-editable (for the most part) from the writer/editor’s point of view… That content becomes locked into InDesign. There isn’t an easy way to get edits that then happen into InDesign back out into a word file again. There isn’t a separation between the style and the structure of the content. The client sort of loses control, ownership over their content as the most correct version is stuck in InDesign.
+
+One of the first things I did in relation to this was to try this on a book I had done. I worked on a book called //[[Green Acres]]//. I have the InDesign files which contain all the most correct content. All the edits, etc. for press were made into the InDesign file directly. [[Sue Spaid]], the author, no longer controls the corrected, up to date, vetted, edited, fact checked, proof-read, versions of her text. I do. If Sue wants to use this content somewhere else, she can’t! We also had talked about how to make the book into a website, how to publish it in digital forms, and that isn’t incredibly easy directly from InDesign either… (it is, but not in forms that I find meaningful, valuable, or future friendly). 
+
+Initially I just tried to explore how to unlock this content from the InDesign file. Keeping the structure, but losing the styles. InDesign uses a form of XML as the underlying way that it renders stuff…
+
+InDesign will actually let you mark up all the content in a document as XML and then export it as a valid XML file that other things can use. (XML can also be imported into InDesign, but more on that later). So, I was able to export the texts from InDesign as an XML file. This allowed me to go through this document, take this text that had gotten locked up into InDesign, and push it back out into a form that can be reused. It is just data and text — just the content. I could then take that and apply a webpage template to it. You could conceivably then do a custom app, or another book with different page sizes, or make 10000 tweets that document every sentence individually, or turn it back into word documents… 
+
+The content is allowed to become “free” again. Not just converting content from InDesign to a website, but actually make the content available to anything. Just the content, just some metadata, just the images… This is what I’ve started calling “[[pure content|Pure Content]]”.
+
+Word and InDesign basically wrap tags around linking to an image, or changing a typeface, etc. Various tags allow the software to hang styling onto things. However, their ability to hang styling isn’t separated, like HTML/CSS, it’s integrated, like old fashioned in-line styles on the web.
+
+HTML is content, again, structured content, and once rendered in the browser, doesn’t really have any styling except what is applied by style sheets. That’s a good example of pure(ish) content, and then a design tool that allows for flexibility, for fluid transfer of content, for CAPE.
+
+!! Pure content
+
+I have a few ways I’ve decided to do this for myself. However, just like CAPE is as much philosophy as a tool, Pure Content is a way of making content, not a specific file format. Any form of structure without style, and any form of plain-text will work. Separation of the form and the content. In CAPE, this means you probably have aesthetic templates, you’ll have various places data/content lives, and then you’ll have a system to put them all together…
+
+This is important for content creators to keep ownership of their content. It also empowers rapid creation and group editing.
+
+!! Metadata
+
+Metadata on the web is often added by various addendum fields to a content creation form. Some of these are automatic (like creation time, and hidden from the user) and some are manual (like a title or categories). Most metadata on the web is mostly “pure” and reusable. Metadata from a Word/InDesign perspective is typically added through visual hierarchy. You know the title is the title because it’s in a bigger or bolder font selection, not because it’s called out as a “title” with some data-signifier. This makes the metadata useless from a reusability point of view.
+
+!! Designing tools
+
+It’s about designing tools…
+
+Programming/coding allows you to use design to make tools that allow you to make other designs… or to make your design easier… or to make design for you… or to make more tools…
+
+!! Open communication
+
+It’s funny that this is so tech-burdened, because I didn’t mean that to be the point. What I am really after is open communication. Open communication between people, groups of physical people, virtual people, and even a single person … If your content is more available, it’s easier to communicate. The precepts can be applied directly to workflows, files, and technology, but it can also be applied to interactions.
+
+CAPE as technology doesn’t necessarily solve people communicating. It might make it easier for us to reuse each other’s documents and content in various ways, but it doesn’t make communication happen. CAPE adopted as a philosophy for interacting and for thinking about content might though. CAPE at its heart is just about sharing. Sharing time, sharing ideas, sharing solutions.
+
+!! See also
+
+* [[What is CAPE?]]
+* [[Towards Purer Content]]
+* [[From Indesign to Pure Content]]
+* [[Digital Literacy]]
+
+!! Sources
+
+* On NPR’s system: Daniel Jacobson, [[COPE: Create Once, Publish Everywhere|http://web.archive.org/web/20230130231626/https://www.programmableweb.com/news/cope-create-once-publish-everywhere/2009/10/13]], ProgrammableWeb, October 13, 2009
