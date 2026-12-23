@@ -137,6 +137,12 @@ The same run writes `~/Code/library/data/bjornpaedia.json`, each library book's 
 
 Run it after a new source tiddler or a library sync: `python3 sad2021tw/scripts/library-links.py` (add `--dry-run` to preview), then publish the wiki and commit `data/bjornpaedia.json` in the library repo. Both this script and `case-study-links.py` write through `sad2021tw/scripts/tidfields.py`, which uses the dev server when it's running and the .tid files when it isn't.
 
+### Links to the teaching site: the `teaching` field
+
+Each class project has a short tiddler here, `Project: …`, tagged `Assignment`: the idea in a sentence or two, and a link. Notion's Course Projects database is the list and teaching.kristianbjornard.com is where the brief lives. The tiddler names its project once, in a `teaching-slug` field, and `sad2021tw/scripts/teaching-links.py` turns that into the `teaching` field, which prints as a "Teaching" row.
+
+Run it after a teaching-site sync: `python3 sad2021tw/scripts/teaching-links.py` (add `--dry-run` to preview). It reports projects that have no tiddler yet, and moves a link to the project's own page once its brief is on the site.
+
 ### Conventions for quote and source tiddlers
 
 - A quote tiddler is titled with the quote (or a short form of it), tagged `Quote`, with the author in the `author` field as `[[Name]]`, any link in `url`, and a `year` when known. The body is the quote in a `<<<` block, with the source work after the closing `<<<`.

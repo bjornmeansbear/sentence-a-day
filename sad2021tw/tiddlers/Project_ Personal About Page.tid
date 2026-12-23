@@ -1,0 +1,11 @@
+created: 20261223172636000
+modified: 20261223172647000
+tags: Assignment
+teaching-slug: personal-about-page
+teaching: [[Personal About Page at teaching.kristianbjornard.com|https://teaching.kristianbjornard.com/projects/#personal-about-page]]
+title: Project: Personal About Page
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+An about page, built from basic HTML and CSS.

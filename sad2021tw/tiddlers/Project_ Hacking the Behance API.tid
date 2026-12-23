@@ -1,0 +1,11 @@
+created: 20261223172636000
+modified: 20261223172647000
+tags: Assignment
+teaching-slug: hacking-the-behance-api
+teaching: [[Hacking the Behance API at teaching.kristianbjornard.com|https://teaching.kristianbjornard.com/projects/#hacking-the-behance-api]]
+title: Project: Hacking the Behance API
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+Use Behance as the backend for your own portfolio site. Close to [[CAPE]].

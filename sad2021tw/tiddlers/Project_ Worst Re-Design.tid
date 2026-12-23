@@ -1,0 +1,13 @@
+created: 20261223172636000
+modified: 20261223172647000
+tags: Assignment
+teaching-slug: worst-re-design
+teaching: [[Worst Re-Design at teaching.kristianbjornard.com|https://teaching.kristianbjornard.com/projects/#worst-re-design]]
+title: Project: Worst Re-Design
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+Find a bad package and fix all of it: what it protects, what it says, how it ships, and where it goes after.
+
+See [[Protect, Inform, Sell]].

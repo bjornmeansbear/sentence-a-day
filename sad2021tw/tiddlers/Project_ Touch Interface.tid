@@ -1,0 +1,11 @@
+created: 20261223172636000
+modified: 20261223172647000
+tags: Assignment
+teaching-slug: touch-interface
+teaching: [[Touch Interface at teaching.kristianbjornard.com|https://teaching.kristianbjornard.com/projects/#touch-interface]]
+title: Project: Touch Interface
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+A full-screen picture gallery you move through by touch.

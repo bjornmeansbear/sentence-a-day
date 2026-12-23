@@ -1,0 +1,13 @@
+created: 20261223172636000
+modified: 20261223172647000
+tags: Assignment
+teaching-slug: the-best-package-ever
+teaching: [[The Best Package Ever at teaching.kristianbjornard.com|https://teaching.kristianbjornard.com/projects/#the-best-package-ever]]
+title: Project: The Best Package Ever
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+Design the whole system: who it’s for, how it ships, what it protects, what it’s made of, how it gets made.
+
+See [[Protect, Inform, Sell]].

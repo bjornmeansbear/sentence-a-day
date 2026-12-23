@@ -1,0 +1,13 @@
+created: 20261223172636000
+modified: 20261223172647000
+tags: Assignment
+teaching-slug: semantic-elements
+teaching: [[Semantic Elements at teaching.kristianbjornard.com|https://teaching.kristianbjornard.com/projects/#semantic-elements]]
+title: Project: Semantic Elements
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+Mark up plain content by hand, with tags that say what each thing is.
+
+See [[Pure Content]].

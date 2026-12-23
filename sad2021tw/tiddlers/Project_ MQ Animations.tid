@@ -1,0 +1,11 @@
+created: 20261223172636000
+modified: 20261223172647000
+tags: Assignment
+teaching-slug: mq-animations
+teaching: [[MQ Animations at teaching.kristianbjornard.com|https://teaching.kristianbjornard.com/projects/#mq-animations]]
+title: Project: MQ Animations
+type: text/vnd.tiddlywiki
+
+\rules except wikilink
+
+Use CSS media queries so that resizing the browser window plays the animation.
