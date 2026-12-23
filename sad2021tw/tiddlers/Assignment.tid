@@ -1,7 +1,12 @@
 created: 20261023200329000
 description: Project briefs from my classes. Free to borrow.
-modified: 20261023200329000
+modified: 20261223215724000
 title: Assignment
 type: text/vnd.tiddlywiki
 
 <<list-links "[tag[Assignment]sort[title]]">>
+
+!! See also
+
+* [[Syllabi]]
+* [[All the projects and assignments, A to Z|https://teaching.kristianbjornard.com/projects/]]
